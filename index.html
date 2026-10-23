@@ -6,9 +6,11 @@
     <meta name="theme-color" content="#8f2f26" />
     <title>玄箓行</title>
     <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="stylesheet" href="./src/ui/refined.css" />
+    <link rel="stylesheet" href="./src/ui/impactFeedback.css" />
   </head>
   <body>
-    <main id="app"></main>
-    <script type="module" src="./src/app/main.js"></script>
+    <main id="app"><section class="loading-state" role="status"><h1>玄箓行</h1><strong id="load-title">正在展开行旅</strong><p>首次载入需要片刻。若长时间没有进入，可以重新载入；已保存的行旅会保留。</p><button type="button" onclick="location.reload()">重新载入</button><noscript><p>此游戏需要浏览器支持 JavaScript。</p></noscript></section></main>
+    <script type="module" src="./src/app/main.js" onerror="document.getElementById('load-title').textContent='启动资源未能载入'"></script>
   </body>
 </html>

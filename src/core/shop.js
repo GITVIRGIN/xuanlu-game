@@ -1,8 +1,21 @@
+import { C6P1_RULES_VERSION, C7_RULES_VERSION, C7P1_RULES_VERSION, usesC8Rules, usesC6Regular, usesC9P3Rules, isOrdinaryCardForRun } from "./difficulties.js";
 import { cards, rarityInfo, relics, shopItems } from "./data.js";
 import { archetypeRewardWeight, recordCardArchetype, styleLabel } from "./archetypes.js";
 import { prepareRouteChoice } from "./nodes.js";
 import { shuffle, weightedChoice } from "./rng.js";
 import { addStatus, reduceStatus } from "./status.js";
+import { MIN_DECK_SIZE } from "./types.js";
+
+export function shopItemForRun(run,id) {
+  const item=shopItems[id];
+  if(!usesC9P3Rules(run)||!item)return item;
+  if(id==='spiritJade')return {...item,text:'最大能量 +1。聚灵玉为同一条成长路线，之后可补差价升级为大聚灵玉；两者合计最多 +2。'};
+  if(id==='greatSpiritJade'){
+    const value=run.bought_spiritJade?1:2;
+    return {...item,price:item.price-(run.bought_spiritJade?shopItems.spiritJade.price:0),text:`最大能量 +${value}。${run.bought_spiritJade?'补差价升级，原有的1点保留。':'完成聚灵玉成长。'}大小聚灵玉合计最多 +2。`,effects:[{type:'maxEnergy',value}]};
+  }
+  return item;
+}
 
 export function enterShop(state) {
   const run = state.run;
@@ -27,12 +40,32 @@ export function buyShopItem(state, itemId) {
   if (!run || state.phase !== "shop") return state;
 
   const stockItem = (run.shopStock ?? []).find((item) => item.id === itemId);
-  const item = shopItems[itemId];
+  const item = shopItemForRun(run,itemId);
   if (!stockItem || !item || stockItem.sold) return state;
+  if(usesC9P3Rules(run)&&(item.once&&run[`bought_${itemId}`]||itemId==='spiritJade'&&run.bought_greatSpiritJade))return state;
 
   if (run.gold < stockItem.price) {
     state.message = "金钱不足。";
     return state;
+  }
+
+  // V1.3: Secondary validation for purge items before deducting
+  if (item.effects?.some(e => e.type === "purgeCard")) {
+    const purgeEffect = item.effects.find(e => e.type === "purgeCard");
+    const filter = purgeEffect.filter || "any";
+    const required = filter === "twoWithCurse" ? 2 : 1;
+    const basicIds = ["strike", "guard", "yellowCharm", "meditate"];
+    const purgeable = (run.deck ?? []).filter(c => {
+      const def = cards[c.cardId];
+      if (!def) return false;
+      if (def.undeletable || def.isCurse) return false;
+      if (filter === "basic" && !basicIds.includes(c.cardId)) return false;
+      return true;
+    });
+    if (purgeable.length < required || run.deck.length <= MIN_DECK_SIZE) {
+      state.message = "当前牌组无法继续剔除。";
+      return state;
+    }
   }
 
   run.gold -= stockItem.price;
@@ -50,6 +83,12 @@ export function leaveShop(state) {
   const run = state.run;
   if (!run) return state;
 
+  // V1.3: Block leaving shop while pendingPurge active
+  if (run.pendingPurge) {
+    state.message = "请先完成当前剔除。";
+    return state;
+  }
+
   run.shopStock = [];
   run.currentNode = null;
   return prepareRouteChoice(state);
@@ -58,12 +97,39 @@ export function leaveShop(state) {
 function createShopStock(run) {
   const allItems = Object.values(shopItems).filter((item) => {
     if (item.once && run[`bought_${item.id}`]) return false;
+    if(usesC9P3Rules(run)&&['spiritJade','greatSpiritJade'].includes(item.id)){
+      if(run.bought_greatSpiritJade)return false;
+      if(item.id!==(run.floor>=11?'greatSpiritJade':'spiritJade'))return false;
+    }
+    if (item.trueMartial && !run.trueMartial) return false;
+    // Exclude purge items when no valid cards to delete
+    if (item.effects?.some(e => e.type === "purgeCard")) {
+      const purgeEffect = item.effects.find(e => e.type === "purgeCard");
+      const filter = purgeEffect.filter || "any";
+      const required = filter === "twoWithCurse" ? 2 : 1;
+      const purgeable = (run.deck ?? []).filter(c => {
+        const def = cards[c.cardId];
+        if (!def) return false;
+        if (def.undeletable || def.isCurse) return false;
+        if (filter === "basic") {
+          const basicIds = ["strike", "guard", "yellowCharm", "meditate"];
+          if (!basicIds.includes(c.cardId)) return false;
+        }
+        return true;
+      });
+      if (purgeable.length < required) return false;
+      if (run.deck.length <= MIN_DECK_SIZE) return false;
+    }
     return !item.effects.some((effect) => effect.type === "relic" && run.relics.includes(effect.value));
   });
-  const picked = shuffle(run, allItems).slice(0, 3);
+  const picked = shuffle(run, allItems).slice(0, 4);
+  if(usesC9P3Rules(run)){
+    const jade=allItems.find(item=>item.id===(run.floor>=11?'greatSpiritJade':'spiritJade'));
+    if(jade&&!picked.some(item=>item.id===jade.id))picked[Math.min(3,picked.length)]=jade;
+  }
   return picked.map((item) => ({
     id: item.id,
-    price: item.price + (run.currentNode?.tier ?? 1) * 4,
+    price: shopItemForRun(run,item.id).price + (run.currentNode?.tier ?? 1) * 4,
     sold: false,
   }));
 }
@@ -127,6 +193,29 @@ function applyShopEffects(run, item) {
         grantShopCard(run, notes);
       }
     }
+
+    // Purge card effects: enter card selection mode (no cancel, forced completion)
+    if (effect.type === "purgeCard") {
+      const filter = effect.filter || "any";
+      const remaining = filter === "twoWithCurse" ? 2 : 1;
+      run.pendingPurge = {
+        source: "shop",
+        filter,
+        remaining,
+        addCurseOnComplete: filter === "twoWithCurse",
+        removedNames: [],
+        finishNodeOnComplete: false,
+      };
+      notes.push(filter === "twoWithCurse"
+        ? "请选择要剔除的第一张牌（共需剔除2张）。"
+        : "请选择要剔除的卡牌。");
+    }
+
+    // Lose HP (for true martial shop items)
+    if (effect.type === "loseHpPlayer") {
+      run.hp = Math.max(1, run.hp - (effect.value ?? 0));
+      notes.push(`失去 ${effect.value} 点生命`);
+    }
   }
 
   if (item.id === "calmTea") {
@@ -145,7 +234,7 @@ function grantShopCard(run, notes) {
     return;
   }
 
-  const pool = Object.values(cards).filter((card) => card.rarity !== "common");
+  const pool = Object.values(cards).filter((card) => card.rarity !== "common" && isOrdinaryCardForRun(run,card));
   const card = weightedChoice(run, pool, (itemCard) => rarityInfo[itemCard.rarity].weight * archetypeRewardWeight(run, itemCard));
   const cardInstance = {
     uid: `card_shop_${run.nextUid + 1}`,
@@ -163,6 +252,20 @@ function grantShopCard(run, notes) {
 }
 
 function addShopCardToNextHand(run, cardInstance) {
+  const newMartial=run.trueMartial&&(run.rulesVersion===C7P1_RULES_VERSION||usesC8Rules(run));
+  if (newMartial || (([C6P1_RULES_VERSION,C7_RULES_VERSION,C7P1_RULES_VERSION].includes(run.rulesVersion)||usesC8Rules(run)) && usesC6Regular(run))) {
+    const opening=newMartial?6:5;
+    const limit = Math.min(opening, run.handLimit ?? 5);
+    const deckUids = new Set(run.deck.map(card => card.uid));
+    run.guaranteedNextHand = [...new Set(run.guaranteedNextHand ?? [])].filter(uid => deckUids.has(uid));
+    if (run.guaranteedNextHand.length < limit) {
+      run.guaranteedNextHand.push(cardInstance.uid);
+      return `下场优先抽到（计入${opening}张起手牌）`;
+    }
+    const compensation = 18;
+    run.gold += compensation;
+    return `下场${opening}张起手已排满，新牌加入牌组，补偿 ${compensation} 金`;
+  }
   run.retainedHand = run.retainedHand ?? [];
   const handLimit = run.handLimit ?? 5;
 

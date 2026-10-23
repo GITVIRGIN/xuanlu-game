@@ -1,5 +1,4 @@
+.pages/
+node_modules/
 dist/
-versions/
-deepseek/
-photo_*.jpg
-*.zip
+*.log

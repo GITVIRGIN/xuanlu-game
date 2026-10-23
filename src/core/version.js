@@ -1,8 +1,9 @@
 export const gameVersion = {
-  app: "0.26.0",
-  core: "0.24.0",
-  ui: "0.23.0",
-  data: "0.16.2",
-  save: "0.9.1",
-  label: "v0.26.0_core-0.24.0_ui-0.23.0_data-0.16.2",
+  app: "V3.13N-TM-T2A5F",
+  core: "V3.13N-TM-T2A5F",
+  ui: "0.7.0-REFACTOR-R19-C9P11",
+  data: "0.1.0",
+  save: "0.7.7",
+  label: "V3.13N-TM-T2A5F-REFACTOR-R19-C9P11",
 };
+

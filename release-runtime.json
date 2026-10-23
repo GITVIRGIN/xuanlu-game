@@ -1,0 +1,2359 @@
+{
+  "version": "R19-C9P11",
+  "rulesVersion": "four-difficulty-c9p11",
+  "frozenAt": "2026-10-23",
+  "files": [
+    {
+      "file": "src/app/gameStore.js",
+      "bytes": 3796,
+      "sha256": "f17a94859ef1bf1a1d4c5d7c9dfe6484e7488c2973f643a947146ab7d0d9dddc"
+    },
+    {
+      "file": "src/app/localBackup.js",
+      "bytes": 1051,
+      "sha256": "5c6788f2af183a7fce1464da6b13a16565655d4755e3664d5b2cb84d7b314374"
+    },
+    {
+      "file": "src/app/main.js",
+      "bytes": 113024,
+      "sha256": "68f8a58a28040c74f133f98cbf4b5332bc05c5d3ce864d8743fae56f50d649ed"
+    },
+    {
+      "file": "src/app/replayStorage.js",
+      "bytes": 1298,
+      "sha256": "8f9d9bf80a9fdee001f523e775243adfd20ef3e5733af5f3b91b8d2b8dc80468"
+    },
+    {
+      "file": "src/core/archetypes.js",
+      "bytes": 16277,
+      "sha256": "5287da693d53272125cd85a9f4471ab3299f91c2c975504ceb03c406e72754b5"
+    },
+    {
+      "file": "src/core/card-definition.js",
+      "bytes": 15203,
+      "sha256": "ac7b03a01503370d18fe9110dd9ef286a9033f8397e879a0dd90d30c88064196"
+    },
+    {
+      "file": "src/core/card-piles.js",
+      "bytes": 1262,
+      "sha256": "afcbadc19be69ddfec226a332c716bb0af08b4a207a4bfe94c4957b7c7259609"
+    },
+    {
+      "file": "src/core/cloud.js",
+      "bytes": 4780,
+      "sha256": "1732e9cf9ec1c00f38a5ce9d88fe9098da066ac41a167f0aca61f565575ece22"
+    },
+    {
+      "file": "src/core/combat-analysis.js",
+      "bytes": 3409,
+      "sha256": "34cbbad4f44ea43eb47aa4f93c798b9a3eeca00a9b8f7b5734d45e8174a70d8e"
+    },
+    {
+      "file": "src/core/combat-events.js",
+      "bytes": 866,
+      "sha256": "be101ddab3444be008154790b45fb68af6f84098b6b3eb24ca2a3773b2122c8c"
+    },
+    {
+      "file": "src/core/combat-settlement.js",
+      "bytes": 3444,
+      "sha256": "26f9fecfe6a2c86c34360964c2ddad775ffe7e3efed9424665136d7c88af7838"
+    },
+    {
+      "file": "src/core/combat.js",
+      "bytes": 59116,
+      "sha256": "4c3ae3b02db00e4b7fd084a30dec56b90d7bb0ac5e734ab9c2a524f79c027b6d"
+    },
+    {
+      "file": "src/core/data.js",
+      "bytes": 85078,
+      "sha256": "8a8b7b841efb5eec0aa737ca2463aa2a954f199f5f7c48b54e2e50a2148debd5"
+    },
+    {
+      "file": "src/core/difficulties.js",
+      "bytes": 24191,
+      "sha256": "09b9b5e50b4cf491e11167c6e7ca87f36785316e136ff4e6dbc82542f00f067e"
+    },
+    {
+      "file": "src/core/economy.js",
+      "bytes": 592,
+      "sha256": "40b81509297ddeeeaa70cdcad652bed3c52ff170cf1b7125164536027c313327"
+    },
+    {
+      "file": "src/core/effects.js",
+      "bytes": 49424,
+      "sha256": "aa357612f060919a088e590349032eab8758d6a4a200d09ad785e64dab3fe150"
+    },
+    {
+      "file": "src/core/enemy-control-rank.js",
+      "bytes": 486,
+      "sha256": "bf4764e07f4b69e2053e0399567f849c37ca79e392d43588e86ee4e85f0601bb"
+    },
+    {
+      "file": "src/core/formation-growth.js",
+      "bytes": 2043,
+      "sha256": "36608a47b30894d0cecfaf2df1da916123c94c447cb85e03bce86d5772c47881"
+    },
+    {
+      "file": "src/core/game-commands.js",
+      "bytes": 5962,
+      "sha256": "4091f9c70de74f329c7f418e8e6b5978a4ef9cf3d54246675b1a2eef310d210e"
+    },
+    {
+      "file": "src/core/goals.js",
+      "bytes": 5834,
+      "sha256": "8ecd5c93352401031cc1aecae13699882db2d27e6fe622505f64bc7f65e9176e"
+    },
+    {
+      "file": "src/core/hand-events.js",
+      "bytes": 1090,
+      "sha256": "c2fc833bec474dc9ca43811bd9f968fa67ea40f9d1f2df0f95dba067847619de"
+    },
+    {
+      "file": "src/core/hand-rhythm.js",
+      "bytes": 2523,
+      "sha256": "a89461804b57d734c1c3be00a25541f7db1e9c50032a3b0c75b0acaeeb28ba93"
+    },
+    {
+      "file": "src/core/heavenly-siege.js",
+      "bytes": 1444,
+      "sha256": "7eb6e142e4a08d34f54062eb44e742560948257ab7dc795969aa41d49ff244c7"
+    },
+    {
+      "file": "src/core/impact-events.js",
+      "bytes": 3227,
+      "sha256": "c6a9aa74463c7cc2dc98da4173cb4022589e3ea3f8a48ea7589beaa1badd88c2"
+    },
+    {
+      "file": "src/core/myth.js",
+      "bytes": 10674,
+      "sha256": "3c343919714ca76ec7050146daa4169ffcbb72e651fd448e850df5021e757288"
+    },
+    {
+      "file": "src/core/nodes.js",
+      "bytes": 6622,
+      "sha256": "fe92d7a9d5d166b78b5c6ad9ed1e79213a988340d1d337f203acd5d705d5ed94"
+    },
+    {
+      "file": "src/core/player-combatant.js",
+      "bytes": 745,
+      "sha256": "bf1aad78285b9442f447440548197cd6d6f1254dc79c699260fd40c3978d937d"
+    },
+    {
+      "file": "src/core/poison-guard-payment.js",
+      "bytes": 697,
+      "sha256": "3e455af8e2ee69895caa3ac96eedd49f0fbbb009543208eb5f951fca151882c9"
+    },
+    {
+      "file": "src/core/progression.js",
+      "bytes": 2585,
+      "sha256": "1940eb8dd04b8491ba113b6ba65cd90fcdda5dbbc4247d2ab903ec59fcc9a637"
+    },
+    {
+      "file": "src/core/reducer.js",
+      "bytes": 11965,
+      "sha256": "673a448221c151203874eb2e47727a40a688f1264f2415009edce401797e7df1"
+    },
+    {
+      "file": "src/core/relic-cost.js",
+      "bytes": 914,
+      "sha256": "5ac7685fa19fdc9efa61957495b8cd23207d878405343580ae08df93ab4ae3d4"
+    },
+    {
+      "file": "src/core/relic-triggers.js",
+      "bytes": 2693,
+      "sha256": "c8c22d1039b2fbeea1e860c6a72a87e9e2102315c1cd791c9a5eedf442864ef5"
+    },
+    {
+      "file": "src/core/replay.js",
+      "bytes": 2458,
+      "sha256": "7befdb7621592402a9a66c77ef1853e736b61dbbe0013ac9cd9596c117a6a8c7"
+    },
+    {
+      "file": "src/core/reward-outcome.js",
+      "bytes": 547,
+      "sha256": "945d6c40cda0daefd5ad3b06d0d813aa64fb583ce41a762a6a1697eda96a7ad6"
+    },
+    {
+      "file": "src/core/rewards.js",
+      "bytes": 32482,
+      "sha256": "8f5a3bd662f2e7b0e9b60830ad171702875e3598793a08525fed6f5efb26a21a"
+    },
+    {
+      "file": "src/core/rng.js",
+      "bytes": 976,
+      "sha256": "198c2a72c0c2c20844709b2791a49224e0ceaa09f6f72eb0881942244c40e1fb"
+    },
+    {
+      "file": "src/core/rules.js",
+      "bytes": 2676,
+      "sha256": "75acb3db7934a2c7d2ec62003046ec531bcfa1a166cdd0143d512db7eef64f39"
+    },
+    {
+      "file": "src/core/save-codec.js",
+      "bytes": 5137,
+      "sha256": "c9faf80f857ca8d567755641d166744465cc550d419403839b8d2d4f488310e6"
+    },
+    {
+      "file": "src/core/save-storage.js",
+      "bytes": 3520,
+      "sha256": "bb24664b7013838f4c3d6d2ff354c8693dcbcaddbeea3d214c8fb25d1477c2df"
+    },
+    {
+      "file": "src/core/save-validation.js",
+      "bytes": 6125,
+      "sha256": "f19f1e973e93510a640062472f4a169e156da3228bed197c140b719d75f6e565"
+    },
+    {
+      "file": "src/core/save.js",
+      "bytes": 116,
+      "sha256": "e0a6979ba6c2992243ee63c38be6f6664933801a456831af96fe27f8cf7fa4a6"
+    },
+    {
+      "file": "src/core/shop.js",
+      "bytes": 10282,
+      "sha256": "2f2d96085daa2d7c059ff4bde807400f5dfcb9a662b1dcb67d71d5bbfeafb8fa"
+    },
+    {
+      "file": "src/core/state.js",
+      "bytes": 5450,
+      "sha256": "e5fb61ca67d83f096c60ab58ada66a3dbf0a814da8286a2808aba73fed42e355"
+    },
+    {
+      "file": "src/core/status.js",
+      "bytes": 2949,
+      "sha256": "78cb73e4ee129a728eb7a6d2b87703d3728562f8431a63e0a044bfc8c004256e"
+    },
+    {
+      "file": "src/core/true-martial-encounters.js",
+      "bytes": 5383,
+      "sha256": "24acf4399804e10918d563da53fcce553c04157d105976fca713638287dd6b89"
+    },
+    {
+      "file": "src/core/types.js",
+      "bytes": 5445,
+      "sha256": "d81780c4e15c43c111b45ec17751155189d8f135db0b4286ba7f6feab82a2fd2"
+    },
+    {
+      "file": "src/core/version.js",
+      "bytes": 201,
+      "sha256": "673dfc51ac0be1be043b5c98e21ffa3b11b65d9d80bd6cad0055d78dce83ccbb"
+    },
+    {
+      "file": "src/styles.css",
+      "bytes": 113083,
+      "sha256": "bffee1a0057233bff5c0f6b2481a6ee4a73aeb2eaab850da38a586b2064ac6f5"
+    },
+    {
+      "file": "src/ui/assetPath.js",
+      "bytes": 1717,
+      "sha256": "181491d38762d824531bc64cf818740a615d4ade9daa1ca28afcebe25306a5fa"
+    },
+    {
+      "file": "src/ui/cardArtView.js",
+      "bytes": 1844,
+      "sha256": "9a09985cfe480eaa5839c27356e1220bb985a8613273f3b1f9a84240428adeff"
+    },
+    {
+      "file": "src/ui/cardGestures.js",
+      "bytes": 2733,
+      "sha256": "8fc528e5e10b87dbc6cb90b8aeed06e212612927c940690b977c2cb3bc4b6bd7"
+    },
+    {
+      "file": "src/ui/emptyStateView.js",
+      "bytes": 1253,
+      "sha256": "8a8ea026e3ca896846e1f680e30e64374d101c7d2cc102a27f91dfe81a21e7c4"
+    },
+    {
+      "file": "src/ui/entryPreview.js",
+      "bytes": 3669,
+      "sha256": "12e50be233e230f0bd4d58cbc854f5fe2ad49d351c5a38aa39d3152e6f4153c3"
+    },
+    {
+      "file": "src/ui/handMotion.js",
+      "bytes": 2927,
+      "sha256": "8ff9c5332b5ea40de7cb7b601aca4bf03136f97c3ff21924c8ec8b8276f41f5b"
+    },
+    {
+      "file": "src/ui/handView.js",
+      "bytes": 3890,
+      "sha256": "665f4d71c08c647906c773171f323a3bb211cba60f5a4245c76e195b4931416d"
+    },
+    {
+      "file": "src/ui/impactFeedback.css",
+      "bytes": 2265,
+      "sha256": "56dbc74191822a4e1ce7cb014c983ce5a1cad46214fb2af349fa2dad009285ef"
+    },
+    {
+      "file": "src/ui/impactFeedback.js",
+      "bytes": 7734,
+      "sha256": "9e90ab3c22d39a294a41cef94cfb2e62f3cfe35e88ae316d1d4cc726136b82e7"
+    },
+    {
+      "file": "src/ui/impactPresentation.js",
+      "bytes": 3808,
+      "sha256": "d32c28d47b049b68c6dac1d17207e43223a756d0cd940f9fec2fd5f8046ac830"
+    },
+    {
+      "file": "src/ui/recoveryView.js",
+      "bytes": 1535,
+      "sha256": "74ce787f106cde8f70e7178f8a30074b934cb05024d78694d9e6c378c623023f"
+    },
+    {
+      "file": "src/ui/refined.css",
+      "bytes": 78886,
+      "sha256": "8f6e5d8873f12915110bd66332baff215cd0a7934aa4d6cb483363364f4e829e"
+    },
+    {
+      "file": "src/ui/relicRewardPreview.js",
+      "bytes": 60,
+      "sha256": "3cf1695cb28fc915c87929a0bc27b9f910e79976529836eaf4c0f4aabf113154"
+    },
+    {
+      "file": "src/ui/relicText.js",
+      "bytes": 4646,
+      "sha256": "c922bbe240639244201b2039b09a7f70ed88b5c215317f3722868459fb862147"
+    },
+    {
+      "file": "src/ui/shopAvailability.js",
+      "bytes": 1604,
+      "sha256": "b1b8baaf203a0c961a6b6258b70a8daecfb79071ee2cd897a4cdf22410beb3c5"
+    },
+    {
+      "file": "src/ui/statusDetails.js",
+      "bytes": 144,
+      "sha256": "a199e2f72d6837b0dc4205af481b9afe33753b662efb21bab00713279b3f83fb"
+    },
+    {
+      "file": "src/ui/statusPresentation.js",
+      "bytes": 14991,
+      "sha256": "bff7e5dae647c72af6bcb95acf87d2afb8b8b3837f2073c1b35e81d6e7bd1185"
+    },
+    {
+      "file": "src/ui/statusView.js",
+      "bytes": 7775,
+      "sha256": "91b26d29e2e0835c274aa64fea6cada44627bc3c262d07bf3704534b2f5c8e09"
+    },
+    {
+      "file": "src/ui/symbols.js",
+      "bytes": 3577,
+      "sha256": "a0fee4616260949ea3ea4cbed26accbfd897b96b42f6441f1ea8cdc35f29f332"
+    },
+    {
+      "file": "src/ui/uiR3Assets.js",
+      "bytes": 7159,
+      "sha256": "0de90d808d932a37f34fa809fad337cef33e333cc036c49dbac5c776ce5c5d2b"
+    },
+    {
+      "file": "src/ui/uiR5Assets.js",
+      "bytes": 28260,
+      "sha256": "90e0d4838e43e85a9ee79ef62f0a290d25f2acc555de73d3cebd17d1fd35cf4e"
+    },
+    {
+      "file": "assets/seal.svg",
+      "bytes": 535,
+      "sha256": "1796689ca09db56a140aa4bcfcc9633736d1cf163970a04efc81219396e22376"
+    },
+    {
+      "file": "assets/ui-image-r1/card-frame-common.svg",
+      "bytes": 1575,
+      "sha256": "f31d5f21efb103967e553e1c35a741e6a493b7f8e3100c6ca0444e5f1494be86"
+    },
+    {
+      "file": "assets/ui-image-r1/card-frame-curse.svg",
+      "bytes": 1573,
+      "sha256": "b2eb773bb7255d0e0191b79237e3470cd3073b8079520be1ef1c3dcdd02aaced"
+    },
+    {
+      "file": "assets/ui-image-r1/card-frame-legendary.svg",
+      "bytes": 1581,
+      "sha256": "35a391c5abaad3937bc76999f85ea6ddc99b59302e899d11caafcdb2e2ee2e71"
+    },
+    {
+      "file": "assets/ui-image-r1/card-frame-rare.svg",
+      "bytes": 1571,
+      "sha256": "340ce19d78828298aaf0847c1244584fe6f2b91f8df6ffeb8c5930fbb498d95b"
+    },
+    {
+      "file": "assets/ui-image-r1/card-frame-uncommon.svg",
+      "bytes": 1579,
+      "sha256": "339c666f08f117368488ee7fab7b70ecced7d94493a19a62087f8b170f7f9e84"
+    },
+    {
+      "file": "assets/ui-image-r1/intent-attack.svg",
+      "bytes": 853,
+      "sha256": "27fe69fb290bd7c86670df42b42cfc8485d488dd76088343c19d728e8d5aa0ed"
+    },
+    {
+      "file": "assets/ui-image-r1/intent-block.svg",
+      "bytes": 861,
+      "sha256": "35bc726a89bb6aae7752ab385ea05b270429e3a4665b45d81d46e0a259086fee"
+    },
+    {
+      "file": "assets/ui-image-r1/status-bind.svg",
+      "bytes": 888,
+      "sha256": "9da09da75256e89f7134df8db7d62cce11d15190d2a26635daa80f67c633f1ec"
+    },
+    {
+      "file": "assets/ui-image-r1/status-bleed.svg",
+      "bytes": 895,
+      "sha256": "6be9d57bba9505f2489a8a0ea2170c9c25cd26255fea940ed70a81c4e04d12ed"
+    },
+    {
+      "file": "assets/ui-image-r1/status-burn.svg",
+      "bytes": 909,
+      "sha256": "34a20c3e20f571d1cd030950fb34f7119e915b31bc710985e532179286ddfcdd"
+    },
+    {
+      "file": "assets/ui-image-r1/status-poison.svg",
+      "bytes": 993,
+      "sha256": "819536902bb6c9f1aa815c6501ab405d95fb38d75b05eb33a878f9e47fe7da8e"
+    },
+    {
+      "file": "assets/ui-image-r1/status-shield.svg",
+      "bytes": 872,
+      "sha256": "7b036fa8965fc4a7fe66944b43fcfd72bb7bd117541d4f6f232a078a3f7936fc"
+    },
+    {
+      "file": "assets/ui-image-r1/status-thorn.svg",
+      "bytes": 995,
+      "sha256": "07645ac3729f080af0408fe3ae7bad034bdc48e29704de883c91fb7d9956ce20"
+    },
+    {
+      "file": "assets/ui-image-r1/status-thunder.svg",
+      "bytes": 860,
+      "sha256": "41438fbe15f459ecbe67fb8dc8c19a7442ef6c79c196ad03a4d1ce3b36775241"
+    },
+    {
+      "file": "assets/ui-image-r1/status-weak.svg",
+      "bytes": 826,
+      "sha256": "faff2bf5311154f1c17481d4375e7ab837945e924981b216e91f93f120f46c5e"
+    },
+    {
+      "file": "assets/ui-image-r1/ui-gold.svg",
+      "bytes": 908,
+      "sha256": "e0d3b41ca6050b3ed895c438eae761fc9c204c0a465f33e2d1f945cadd573b9f"
+    },
+    {
+      "file": "assets/ui-image-r1/ui-heart.svg",
+      "bytes": 824,
+      "sha256": "83705480fdf409bddf13daf15560f7f1009e6c8a054be46bafe56da03fa41175"
+    },
+    {
+      "file": "assets/ui-image-r1/ui-relic.svg",
+      "bytes": 909,
+      "sha256": "b7e44c36a8a83b7d9739153cc5409dba22486b7ae675d7675f1b1e42fb5a6568"
+    },
+    {
+      "file": "assets/ui-image-r1/ui-reward.svg",
+      "bytes": 940,
+      "sha256": "c9b6fb99145608f4b2df06bc3fadd772fb1ebf4ed391c60ede8d14973ddafb55"
+    },
+    {
+      "file": "assets/ui-image-r1/ui-scroll-hint.svg",
+      "bytes": 873,
+      "sha256": "d37bb765a76de7f65cda60ffcf9b6194779f4d9ae105db2086c2a581fa06de3c"
+    },
+    {
+      "file": "assets/ui-image-r2/xxt-wall-texture.svg",
+      "bytes": 1143,
+      "sha256": "8ccad3c03c919b8ed39dbf2007504427b1cb5efdab1432af56c087af2a83c4d5"
+    },
+    {
+      "file": "public/assets/refactor-r13p1/cards/core-three-atlas.png",
+      "bytes": 2937617,
+      "sha256": "84700bd09cc74f081a338e96b894782002cc244f0bc444f2e748ca0dd56f1a5f"
+    },
+    {
+      "file": "public/assets/refactor-r14/painted-impact-atlas.png",
+      "bytes": 2234832,
+      "sha256": "a787cf8eb6c455cddbd017663c66bd302a66f63a6b1bdc2fa0b5125fc9643025"
+    },
+    {
+      "file": "public/assets/refactor-r7/enemies/true-martial-atlas.png",
+      "bytes": 3412165,
+      "sha256": "a51006ccc0b58ecac40599bb16af6067c3cf342cce1153aca048567a9518bdf7"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-01.png",
+      "bytes": 3376734,
+      "sha256": "e099131d568213ea28a82b49a270164d76bb98599066af773d8c46176ef08c7e"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-02.png",
+      "bytes": 3395898,
+      "sha256": "dc68cbb3045392ed1a2f1bf64951ebd996108af7343c6fff4b1dc9f0239d8fc0"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-03.png",
+      "bytes": 3253435,
+      "sha256": "1ab846bf35c98ac44d347fd661fecfa2c6ce7d055ac2eeab702f8f86a4b1ef20"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-04.png",
+      "bytes": 3315354,
+      "sha256": "3bccbfbbf7cd44d8ebc13418801c05091f2f1df0bad834ca05f25b5ca6bfbb3a"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-05.png",
+      "bytes": 3453679,
+      "sha256": "449aa78d5b8eb33bacbb3b956a47e2425c2107b30b3e52ced29f39137ffbc3e0"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/atlas-06.png",
+      "bytes": 3375909,
+      "sha256": "e5a8cff4bb9f935f2f2129be7bf1e2e59e9f166c6ba2cecb1066c26d886aae53"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/echo-bell.png",
+      "bytes": 2783780,
+      "sha256": "de648e06bbacea6085d8ec4dfc1c835ae2648552c430c9ab501752c1e41d4bcb"
+    },
+    {
+      "file": "public/assets/refactor-r9/cards/xuan-armor-base.png",
+      "bytes": 3116712,
+      "sha256": "fae25e7cdd33a981ddcc4de8e16163a8967a14e3150a8b62f252019fcaa77487"
+    },
+    {
+      "file": "public/assets/ui-image-r1/card-frame-common.svg",
+      "bytes": 1575,
+      "sha256": "f31d5f21efb103967e553e1c35a741e6a493b7f8e3100c6ca0444e5f1494be86"
+    },
+    {
+      "file": "public/assets/ui-image-r1/card-frame-curse.svg",
+      "bytes": 1573,
+      "sha256": "b2eb773bb7255d0e0191b79237e3470cd3073b8079520be1ef1c3dcdd02aaced"
+    },
+    {
+      "file": "public/assets/ui-image-r1/card-frame-legendary.svg",
+      "bytes": 1581,
+      "sha256": "35a391c5abaad3937bc76999f85ea6ddc99b59302e899d11caafcdb2e2ee2e71"
+    },
+    {
+      "file": "public/assets/ui-image-r1/card-frame-rare.svg",
+      "bytes": 1571,
+      "sha256": "340ce19d78828298aaf0847c1244584fe6f2b91f8df6ffeb8c5930fbb498d95b"
+    },
+    {
+      "file": "public/assets/ui-image-r1/card-frame-uncommon.svg",
+      "bytes": 1579,
+      "sha256": "339c666f08f117368488ee7fab7b70ecced7d94493a19a62087f8b170f7f9e84"
+    },
+    {
+      "file": "public/assets/ui-image-r1/intent-attack.svg",
+      "bytes": 853,
+      "sha256": "27fe69fb290bd7c86670df42b42cfc8485d488dd76088343c19d728e8d5aa0ed"
+    },
+    {
+      "file": "public/assets/ui-image-r1/intent-block.svg",
+      "bytes": 861,
+      "sha256": "35bc726a89bb6aae7752ab385ea05b270429e3a4665b45d81d46e0a259086fee"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-bind.svg",
+      "bytes": 888,
+      "sha256": "9da09da75256e89f7134df8db7d62cce11d15190d2a26635daa80f67c633f1ec"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-bleed.svg",
+      "bytes": 895,
+      "sha256": "6be9d57bba9505f2489a8a0ea2170c9c25cd26255fea940ed70a81c4e04d12ed"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-burn.svg",
+      "bytes": 909,
+      "sha256": "34a20c3e20f571d1cd030950fb34f7119e915b31bc710985e532179286ddfcdd"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-poison.svg",
+      "bytes": 993,
+      "sha256": "819536902bb6c9f1aa815c6501ab405d95fb38d75b05eb33a878f9e47fe7da8e"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-shield.svg",
+      "bytes": 872,
+      "sha256": "7b036fa8965fc4a7fe66944b43fcfd72bb7bd117541d4f6f232a078a3f7936fc"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-thorn.svg",
+      "bytes": 995,
+      "sha256": "07645ac3729f080af0408fe3ae7bad034bdc48e29704de883c91fb7d9956ce20"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-thunder.svg",
+      "bytes": 860,
+      "sha256": "41438fbe15f459ecbe67fb8dc8c19a7442ef6c79c196ad03a4d1ce3b36775241"
+    },
+    {
+      "file": "public/assets/ui-image-r1/status-weak.svg",
+      "bytes": 826,
+      "sha256": "faff2bf5311154f1c17481d4375e7ab837945e924981b216e91f93f120f46c5e"
+    },
+    {
+      "file": "public/assets/ui-image-r1/ui-gold.svg",
+      "bytes": 908,
+      "sha256": "e0d3b41ca6050b3ed895c438eae761fc9c204c0a465f33e2d1f945cadd573b9f"
+    },
+    {
+      "file": "public/assets/ui-image-r1/ui-heart.svg",
+      "bytes": 824,
+      "sha256": "83705480fdf409bddf13daf15560f7f1009e6c8a054be46bafe56da03fa41175"
+    },
+    {
+      "file": "public/assets/ui-image-r1/ui-relic.svg",
+      "bytes": 909,
+      "sha256": "b7e44c36a8a83b7d9739153cc5409dba22486b7ae675d7675f1b1e42fb5a6568"
+    },
+    {
+      "file": "public/assets/ui-image-r1/ui-reward.svg",
+      "bytes": 940,
+      "sha256": "c9b6fb99145608f4b2df06bc3fadd772fb1ebf4ed391c60ede8d14973ddafb55"
+    },
+    {
+      "file": "public/assets/ui-image-r1/ui-scroll-hint.svg",
+      "bytes": 873,
+      "sha256": "d37bb765a76de7f65cda60ffcf9b6194779f4d9ae105db2086c2a581fa06de3c"
+    },
+    {
+      "file": "public/assets/ui-image-r2/xxt-wall-texture.svg",
+      "bytes": 1143,
+      "sha256": "8ccad3c03c919b8ed39dbf2007504427b1cb5efdab1432af56c087af2a83c4d5"
+    },
+    {
+      "file": "public/assets/ui-r3/backgrounds/bg_combat_xiaoxitian_hall.png",
+      "bytes": 231620,
+      "sha256": "fcc2689682828656d47160af1cf5e5c199286546b91f8e3b8a44a9f658510019"
+    },
+    {
+      "file": "public/assets/ui-r3/backgrounds/bg_gatherash_talisman_altar.png",
+      "bytes": 112925,
+      "sha256": "fa329c42680274ee31ae7e2dbcb434854b72e1f4b702f993868f744a6cf207d8"
+    },
+    {
+      "file": "public/assets/ui-r3/backgrounds/bg_reward_altar.png",
+      "bytes": 106087,
+      "sha256": "dff7e2de8951e0bbbf89c9428cdd4e95501f14878f436da17ab850b3e159a9cf"
+    },
+    {
+      "file": "public/assets/ui-r3/buttons/button_strip_xiaoxitian.png",
+      "bytes": 73486,
+      "sha256": "55e396c18152ec2889e37f7cc446c4b86621651dc0b47d71a6d5cb469ab6713c"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_attack_blood_shadow_sample.png",
+      "bytes": 62096,
+      "sha256": "f3e323f4bc9119f855dc558218162bce735bc9f68cf6c7bdcf01e7f85ab1ed51"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_attack_burn_sample.png",
+      "bytes": 63320,
+      "sha256": "be0bdd32f32d094a4a09264951440afec69369082a74c1729b95fb31eb9c6137"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_attack_sword_slash_sample.png",
+      "bytes": 66446,
+      "sha256": "43afa45eb88d7643c5b0f4848f0612beecc1cc0f5aa317a06f4d69fba65f5753"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_attack_thunder_mark_sample.png",
+      "bytes": 63652,
+      "sha256": "af5c19d384798b822c495698c5d0bf46650a167450afd7f8f967eaed444097e8"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_fusion_dual_sample.png",
+      "bytes": 65097,
+      "sha256": "6f6580845760e6babee260089b4841c1d45032b560dd3f041e9333125e79c732"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_fusion_triple_sample.png",
+      "bytes": 66320,
+      "sha256": "e640420ee8374bea87e402f9bfddab623c08c3a4c05c0c704ecf4e7677028827"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_poison_blade_sample.png",
+      "bytes": 61886,
+      "sha256": "8bbcc5689fba1ab26b16f0456abb5e945d23aaf92ddac756031dce40e64bad83"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_shadow_draw_sample.png",
+      "bytes": 63447,
+      "sha256": "e546a5d4afc1463f53afe745ed3a97e400af74ecf3b61d7ac166c7ee30f6a756"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_shield_guard_sample.png",
+      "bytes": 62744,
+      "sha256": "eb12cf089201d7f6977146524e69707e06344c53132244081021a3cbfa5e492b"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_thorn_guard_sample.png",
+      "bytes": 65578,
+      "sha256": "07679a3fc36eea41174c9e8f946ea9141f71ad53137697ebad87ec13bc580ed8"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_turtle_breath_sample.png",
+      "bytes": 62798,
+      "sha256": "3d4f920fabf51d2c267834bb098b6a1a63607bb17f78ad1ba17c5ae0f1754b5b"
+    },
+    {
+      "file": "public/assets/ui-r3/cards/card_skill_whirlwind_step_sample.png",
+      "bytes": 64721,
+      "sha256": "c7d091b5733a74c9b63f8035931c815bd65750470167dfbcb0ec49b5432f9db8"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_agility_icon.png",
+      "bytes": 13082,
+      "sha256": "702b5dfcb13adb9c150bd6b59337b2c2cd6f1b6b051031238c370347c8efc835"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_basic_attack_large.png",
+      "bytes": 36618,
+      "sha256": "d5840a0cea545d86ffd1bd56fcafd774a0cab4160a1210465576d837d63d9edc"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_bind_icon.png",
+      "bytes": 13103,
+      "sha256": "48125cad0f97db31f9cdc8948f4d7c7db356814a712dfb199b18e5d16413c75b"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_bleed_icon.png",
+      "bytes": 13279,
+      "sha256": "38838770cdf85057259c8318cfd727b621f07861f05980dcff4c3609d5754e38"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_block_icon.png",
+      "bytes": 13149,
+      "sha256": "d82d996f23b6807741c6944f6fd08d80dc42ab44bde1209565cbb164b39d1020"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_block_large.png",
+      "bytes": 36519,
+      "sha256": "ade1f6795114b157cf257186caf992520b7506cc0b13e10ccae418706e5a0cca"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_burn_icon.png",
+      "bytes": 14071,
+      "sha256": "5f00ffcdc80ce5a1e9d31004532bf0bc395082f165907f383a6b66101277daa6"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_burn_large.png",
+      "bytes": 32410,
+      "sha256": "28a3239cf50013506917dad969a29a662818485e849f59bbc413f0e911023992"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_discard_icon.png",
+      "bytes": 12806,
+      "sha256": "2cc40d4e345944330fc9cd484cf6399de7015ff5d5ac0f339cfdded769afad6c"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_draw_icon.png",
+      "bytes": 13166,
+      "sha256": "e4703dba9198f9b72678cfb47d06e05acf3e8aca763a283ac4c788146f793c7c"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_dual_fusion_a_icon.png",
+      "bytes": 14458,
+      "sha256": "b792ecdacb36cd46ba549de5dcd290b2caa8c550a8cc4697e2de8e5f19cfad3d"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_dual_fusion_b_icon.png",
+      "bytes": 14434,
+      "sha256": "4071fad0361a69967e329d2fdb89dcab0bdd62b931068c25dc43aac5e77d9038"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_gatherash_icon.png",
+      "bytes": 13315,
+      "sha256": "d012cb35e8b4bdc7f0047698ae53643a83167514bf2fd40377f5b9f4c710ab5e"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_poison_icon.png",
+      "bytes": 14212,
+      "sha256": "b3b7f0431aa0c3b568d895fa2ce305501917a2443dc2017315f04763bfaf0b09"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_poison_large.png",
+      "bytes": 35761,
+      "sha256": "b4e194cb007823752275fe5890f254cbaeec34251922c3989b21f09707827ea6"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_shield_icon.png",
+      "bytes": 13144,
+      "sha256": "495d7170d571bdc03938582c327074c83020260688f9816f7f7d6c22b216bcfe"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_strength_icon.png",
+      "bytes": 12839,
+      "sha256": "1345f05d033216bc6595bf025428eba23436352992cdb6147533b1d6b2d0aff4"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_thorn_icon.png",
+      "bytes": 13210,
+      "sha256": "24e2f7a2f211cf33b34dcacb81044c41e59f8357ab8a0991686f8f8d91c72ab8"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_thorn_large.png",
+      "bytes": 31526,
+      "sha256": "8684d04a24a8942fdea5445d37fb3d9254ef341af1ec0b1a91aa2e18ee14bcb1"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_thunder_icon.png",
+      "bytes": 13141,
+      "sha256": "9cfe107e4c60ee3e0d0dcb17b1821a01d91c9a6706d7eeb145b1a7612a1fcd0e"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_thunder_jie_icon.png",
+      "bytes": 13346,
+      "sha256": "3edd8e354e8701cad045fb24d8a82821d651f8949d78e280563aafb17c499991"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_thunder_large.png",
+      "bytes": 29696,
+      "sha256": "3c60757b530e89724b09f343390d73e16b2b10cddc3797fa3a3f3d314ae3d55b"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_triple_fusion_icon.png",
+      "bytes": 14379,
+      "sha256": "6328a98c1ff982d09eff1eae636658e9482d4c51ef74f4db4d8453edb285f0e4"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_true_martial_icon.png",
+      "bytes": 13599,
+      "sha256": "aac2f690574fcd459099ecbe7992c3130d2d2c1bef92082d67d1c12b9326ab22"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_vulnerable_icon.png",
+      "bytes": 13123,
+      "sha256": "62a0579361b4b5c4d3d281ecd4e3c07f1e0c43253f2297fa18ff6acc36c87f65"
+    },
+    {
+      "file": "public/assets/ui-r3/effects/effect_weak_icon.png",
+      "bytes": 12834,
+      "sha256": "88a7a03135caea946cdd6a0c0ef0486bae98d2b42dfa733fb8750868ec9ee7f8"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_bamboo_swordsman_portrait.png",
+      "bytes": 59524,
+      "sha256": "fb8567d6d1d7009b0a30b11fe3177e91394ab8c2485b47247af1e2fca4b36876"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_bronze_golem_portrait.png",
+      "bytes": 60211,
+      "sha256": "9a9b3864ac37c03af5ca15e2e0a74798a39d0a0f4c5445697b9c2ed0c7646b60"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_crane_spirit_portrait.png",
+      "bytes": 61797,
+      "sha256": "58cbe8327cae8a39d035b562a8b083d56c910443f0c5babc6bcc6584c7082ce9"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_demon_tiger_general_portrait.png",
+      "bytes": 61511,
+      "sha256": "cb0b3d11ebfa602a00bf1ff2042720e7c0591180b0cc840739ee789f9fc43d1e"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_ghost_cultivator_portrait.png",
+      "bytes": 57141,
+      "sha256": "bfd197d8b304f704c0bd710b8a68ad0e303387784bb63556b11e976b6f82b8c9"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_qinglong_spirit_portrait.png",
+      "bytes": 62498,
+      "sha256": "57e37be43ebbb6fbc1fdc0c171a7a5c8d282ec66ee289b9498202ec7760e34f4"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_serpent_spirit_portrait.png",
+      "bytes": 61413,
+      "sha256": "e9ce8fe323be3a1a2cf6cb6c1d0a13ae5106c122dd57a05cef2637fb1b6438cd"
+    },
+    {
+      "file": "public/assets/ui-r3/enemies/enemy_xiuluo_guardian_portrait.png",
+      "bytes": 62416,
+      "sha256": "ff91c60321cf80148fa057caece4dec0b55940900f8db837a1a571cdaa6d0995"
+    },
+    {
+      "file": "public/assets/ui-r3/panels/icon_strip_core_ui.png",
+      "bytes": 97066,
+      "sha256": "8becba2fcdbafa372213ae493246068b637c3c5cb0430053742203d22b70dfc7"
+    },
+    {
+      "file": "public/assets/ui-r3/panels/panel_battle_log_scroll.png",
+      "bytes": 82080,
+      "sha256": "1d86e9c50b9973b5e276674d0ecc3c9fd3716d5c55dd167850f10f88f3835dc0"
+    },
+    {
+      "file": "public/assets/ui-r3/panels/panel_gatherash_altar.png",
+      "bytes": 112925,
+      "sha256": "fa329c42680274ee31ae7e2dbcb434854b72e1f4b702f993868f744a6cf207d8"
+    },
+    {
+      "file": "public/assets/ui-r3/panels/panel_hand_area_card_slots.png",
+      "bytes": 56756,
+      "sha256": "e397067bff6ed47682e9b0a298515dbc369fbe6d214249ef90fbe2c4ee56a711"
+    },
+    {
+      "file": "public/assets/ui-r3/panels/panel_reward_shrine.png",
+      "bytes": 106087,
+      "sha256": "dff7e2de8951e0bbbf89c9428cdd4e95501f14878f436da17ab850b3e159a9cf"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_combat_xiaoxitian_hall.png",
+      "bytes": 337972,
+      "sha256": "4bdba6e97f422251e7c0e92e5852261c4cfb1bbcf6ebeb03fc1e25415f5de80a"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_combat_xiaoxitian_hall_batch2.png",
+      "bytes": 337972,
+      "sha256": "4bdba6e97f422251e7c0e92e5852261c4cfb1bbcf6ebeb03fc1e25415f5de80a"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_gameover_reincarnation.png",
+      "bytes": 336625,
+      "sha256": "466665490ec1a25317686053b2a9b5c7d734fa15f299fcad7d912c4c3931ec06"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_gatherash_talisman_altar.png",
+      "bytes": 338241,
+      "sha256": "c2738862c95ba453b8845520d26397a4b16362b86705dd0fd9bdfc7e63f97d60"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_home_mural_gate.png",
+      "bytes": 334853,
+      "sha256": "7fbb6ec48bb652283356983b9d190b9c04fe4069a0fcd7e81cdb6543addb6525"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_mode_select_gate.png",
+      "bytes": 332894,
+      "sha256": "adefb92e3f11341c0878356f82f04a493a4c0244e7f6d795fb52e8af0bca154a"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_reward_altar.png",
+      "bytes": 2033333,
+      "sha256": "5b3d30b0e1b22be4e8b76529c62373e33d987e3dc7be66b6b11260e5d1053446"
+    },
+    {
+      "file": "public/assets/ui-r5/backgrounds/bg_shop_cave.png",
+      "bytes": 337603,
+      "sha256": "e0ac25584dd185d557fc1e56f383d5fa4c4825206350b6aec8c6e64669d66339"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_abandon_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_cancel_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_choose_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_confirm_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_continue_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_cultivate_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/buttons/button_end_turn_xxt.png",
+      "bytes": 866,
+      "sha256": "5b080f0fc09cf8a3c0bb3ad30ca65cb8b804d3de42efccf3cf9b8cc221613a53"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_armor-blade-guard.png",
+      "bytes": 449975,
+      "sha256": "5fcfd0a41b5566dfbe61bc3b907b5824915a9c332f1157e8b498905944fcc965"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_armor-breaker.png",
+      "bytes": 552658,
+      "sha256": "6ca1bf014bdc75e08345c10e9aefde0c392f64ef5caad74aa00ad99aba6791cd"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_army-breaker.png",
+      "bytes": 511835,
+      "sha256": "4217d21c0954c88b4bab89eecf66253fa1b0719c4881e1cee3533f9be6c628ec"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_asura-blood.png",
+      "bytes": 561850,
+      "sha256": "e950982d98f5c1d11f824790baadc9b85e7d6b7ee34a55f354409e25d20ac9b7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_attract-thunder.png",
+      "bytes": 378247,
+      "sha256": "14d68218c86ef463c3211274d11223576a92918ac456b8c19a09e174e8e79ef7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_battle-cry.png",
+      "bytes": 483198,
+      "sha256": "daed19e7a6232bce65fa8b32db56bf2a5c02a040ef7b4f688837c980c82a9d22"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_binding-rope.png",
+      "bytes": 394334,
+      "sha256": "1256ad37d57fd649259dc1d36c09dbe25bdc12d20bf2c6e749c847fe46314237"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-demon-loop.png",
+      "bytes": 446227,
+      "sha256": "1906ca1331f5c78f940da6a1f9a024151529960c7a890b7f29208db6aaa2f271"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-fang.png",
+      "bytes": 388223,
+      "sha256": "bdd1b43d593e28a65761bdaf03af532b86ca896a58d365d2c5fb9ca8492a9456"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-monument.png",
+      "bytes": 484357,
+      "sha256": "71a1b87ee69a58f52a23a31adaf3d4f2732e27ac8ae681e19dba80613cd9ef5d"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-needle.png",
+      "bytes": 384566,
+      "sha256": "6c45db042448e264faad01f83dcd4234800d46258d62f6ed51993d20e45d39e9"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-net.png",
+      "bytes": 356126,
+      "sha256": "0c3412b3e709fcf89c0540ff19066770b857a97962894cb61120c85bf5f90d33"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-oath.png",
+      "bytes": 378994,
+      "sha256": "cd2a7b5332381aacf43fbb5fe527e001b69ec85e927ea3a06ff7b2ba63089099"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-recycle.png",
+      "bytes": 406865,
+      "sha256": "8e8dc00d4b63f75d134d35abd810bfbb61f6c761a4b0c944f695be15145a1a8b"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-river.png",
+      "bytes": 365726,
+      "sha256": "92084f1e821aa0fe0b9cbe51907ab2616e893e8e51486df6ad0f82da23d2f9df"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-surge.png",
+      "bytes": 422182,
+      "sha256": "e5bb4de5acd2949d5ba146d0e828de49dae5df83b15872087daa6973453ef9e3"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_blood-venom-bloom.png",
+      "bytes": 436856,
+      "sha256": "b4c9abd8a10efd47f00ddea24d25989f119b44d4b8e7895c5994e96aa3a94195"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_bone-dust.png",
+      "bytes": 425440,
+      "sha256": "3d11ead3bfb7b54fa37d3c23f18992fd3895417fadd4cb79ba115d4624886e50"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_bone-melt-miasma.png",
+      "bytes": 468657,
+      "sha256": "df63825602e6338e6da6cf7aaddd20a6fd4b25dfc7e322b85b2f475b8783865b"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_break-armor.png",
+      "bytes": 408201,
+      "sha256": "547399f10158169fe236613eb975dc5af21cdd0aca4e11830368944822990e0a"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_break-army-thunder-momentum.png",
+      "bytes": 434922,
+      "sha256": "c7fbbfc23d245a5eefe49e466d10e0d8b7ed56cb19498a1fadcac1d6a5ab5510"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_centipede-jar.png",
+      "bytes": 493195,
+      "sha256": "b0d5f9331bfded5b153e4e50a4129706f17f078168ab6fb42543603b734a11c8"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_chain-blade.png",
+      "bytes": 490558,
+      "sha256": "fa996debea4844d32b3d0b749d187b5e70c4d114fa91e17491ec77d0360f6643"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_curse-kill.png",
+      "bytes": 508719,
+      "sha256": "2b5f09e6c9ee7f493efc6342d9bc1cb2dda102915fdc2d1b9d2fc3898f2f660f"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_cycle-mandate.png",
+      "bytes": 509096,
+      "sha256": "60c346f32414adb7e99509f95119cd76920a86cf00aca848ef0aa61ff9caf5b4"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_demon-mirror.png",
+      "bytes": 349182,
+      "sha256": "63d1abc1cfabfd5a059ab66a369e548477a0774bbfaeee45f4bd3b0b58851d41"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_demon-suppress-xuan-armor.png",
+      "bytes": 416264,
+      "sha256": "25ebd800401b04682e9aff3959d16f5a7344c3867307eb78f8f3013ed86a8203"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_discord-charm.png",
+      "bytes": 395058,
+      "sha256": "fb3457622cfaa9672d020c0d3b60618023da2f5389339ddf284ae7cbe37b59c8"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_discord-loop.png",
+      "bytes": 545334,
+      "sha256": "8e8eec96628ac15c3424d6fd9496f4a293f43beb093fa4e90d674d6c59885913"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_doom-sutra.png",
+      "bytes": 548560,
+      "sha256": "ef8ef1bad856f94aeda42df6da4c933f9a721137e9d0fec192565e086f058062"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_dragon-rain.png",
+      "bytes": 463416,
+      "sha256": "e010a1106f9f0a9173d6a8e24eca5aad4241f2d224e86b0bcf623595c871bd93"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_east-bell.png",
+      "bytes": 566094,
+      "sha256": "8d616ee363662836458df1708f8c823a72bfa7ca4bbb5d43202b1fe778549b11"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_echo-bell.png",
+      "bytes": 429251,
+      "sha256": "76512e76bb2cf1d4c831984f72f4a2348d316c186d959af6934c418b71a05ecd"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_fire-rite.png",
+      "bytes": 390753,
+      "sha256": "d213a71948680695450904a49c83f7a1446505b4bbc044bf13a9aa7a93600458"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_five-thunder.png",
+      "bytes": 379338,
+      "sha256": "be72e0fb85a2a8574111ce35cb01824f860ecb188d5089b5d11790aaa9d4f4f7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_flame-talisman.png",
+      "bytes": 411084,
+      "sha256": "4afd9ab5199b6e062f1cf1c264db241d2c97fef40fac19ff09874e036f11ce6f"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_fox-fire.png",
+      "bytes": 375497,
+      "sha256": "b785d330e176c510f53ba590f1d658f8549931c65b1b3fe00dd256a338e0bea4"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_fury-slash.png",
+      "bytes": 534240,
+      "sha256": "4d5a2f6270c58d95c0b9bb550cd0bbb54f6cc328de5dc43db432a068f6f6a1a1"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gather-ash.png",
+      "bytes": 547069,
+      "sha256": "0a2cd2b6349c9eb02f14be02e6ba2d43c4e59d69c44b67be31661a14630a6c7d"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_ghost-needle.png",
+      "bytes": 385789,
+      "sha256": "dfa38432b6f9867480345db99d418a294efff7ce6680434e257d7a0794f3fd07"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-forbidden-array.png",
+      "bytes": 451569,
+      "sha256": "4e74b451f9b393ac250ed10256aefe2f6c3721be51e2716e49f976be72e184e5"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-forbidden-base.png",
+      "bytes": 355725,
+      "sha256": "23f9ba57c8ba7bcb2882b2552fcb15727512df83357802dd7af07b48e0c53eb9"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-forbidden-detonation.png",
+      "bytes": 494772,
+      "sha256": "edc25f98c9aefd89c7ffd5f4273c183440462fb21b6bd5a4cd930bc1d406c80c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-forbidden-sovereign.png",
+      "bytes": 461331,
+      "sha256": "f8e20b5b3af6d7af9ee30ea6797fdce5fe12ac852e28f9c52f956eae85c1b809"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-king.png",
+      "bytes": 525642,
+      "sha256": "5f9b6bb490205c0a9cf309f630cb095b0f7de5e683bec46323db0936d54d5d7f"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-lock-pulse.png",
+      "bytes": 461101,
+      "sha256": "037238a247a19cade3e404b204c1a27b8687bb53289e362c59c016c397b213d8"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_gu-prison-command.png",
+      "bytes": 410498,
+      "sha256": "619b38cb49c42a52f47d829b5766757ad99a3baa38d3659ad7a9a7b5c8fb5399"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_guard.png",
+      "bytes": 401876,
+      "sha256": "f576f2829d750cf6d2e6d3d72aacf25e459ddfe5751da9c05bc2690604c25a6b"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_heavenly-discord.png",
+      "bytes": 578788,
+      "sha256": "92e522e9e86e32d8318ed56bc02bcc3b257e3ef90f22145da54bf404b4f0bdfa"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_heavy-slash.png",
+      "bytes": 497166,
+      "sha256": "e8c1c6ebe408ce7e6817d436e55baad5101bb834bf53b457536779f7111bafe7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_hidden-archive.png",
+      "bytes": 540876,
+      "sha256": "67f7a63c197b513591e8554f324c57428247e409b90e330277631480952975d1"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_immovable-vajra.png",
+      "bytes": 371003,
+      "sha256": "778ac6ee828bdcb690ab2dc66ddd549d5faf1292ea90fef3cd473c54c36010ff"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_jiao-scale.png",
+      "bytes": 413907,
+      "sha256": "9b11afb7e8a1968b9c7fb72defff7463686ca918939608251e82d9b6217ff6e8"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_karma-curse.png",
+      "bytes": 523904,
+      "sha256": "b4802d395294994cdf39a0a5af8489c224042b993c24b726cabe682a77511124"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_killing-intent.png",
+      "bytes": 482053,
+      "sha256": "dc0ac81b1b7dcfba7f524d6e6c65754f730ea5b407a5ae2eaacf13e2ee986987"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_kunlun-breath.png",
+      "bytes": 373445,
+      "sha256": "1907a5b085a087caf8331d5a17f67d1fa89d0d2ad413fb089dddb862d2f0348a"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_meditate.png",
+      "bytes": 393061,
+      "sha256": "f88f50d30fea8cfffa2fed4ea27d5541c01389fd0f3571245c9d837e5aa5b7a3"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_miasma.png",
+      "bytes": 395542,
+      "sha256": "cfde654d7b1ca3a042ecfa70d3f3f6e39d594595a87cd636a0b09706a63488dc"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_mirror-mind.png",
+      "bytes": 504104,
+      "sha256": "b66bb186b6c8ada835daf19afb57ca49b1e2c16eded2f7f28c7e6dbc76851fb2"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_mountain-echo.png",
+      "bytes": 520196,
+      "sha256": "797505a7b177fdca947f2f9035e6e725813aa584ef55f2ea895f6d8d6727daf5"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_nine-heaven-tribulation.png",
+      "bytes": 508843,
+      "sha256": "dc5e331b0d1d415102ab55e644017e2368975df57e19493b0230a68915f7428b"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_numbing-thorn.png",
+      "bytes": 422447,
+      "sha256": "56aadc67ed0e2a2b96a2ce90a7026c4042537622d67e987234e91215f8add461"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_nuwa-stone.png",
+      "bytes": 542312,
+      "sha256": "8e89948a342433aa683bebd64ddb896cfc81645771bd160c7733c100174974f7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_pangu-mark.png",
+      "bytes": 560312,
+      "sha256": "102ddbacc3963825cefe97d335ab3441b7918d8bf906db13ab79b2705eb5039d"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_poison-burst.png",
+      "bytes": 463756,
+      "sha256": "48483ccba42f2c5e2bff774a143a87c486faad13ef947d49780c5a5de02e5101"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_poison-powder.png",
+      "bytes": 421234,
+      "sha256": "b8e5c3154ccc79204b2156b9984b7e9f59c52e38a214f053639d59bfda2fc1b6"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_prison-shell-rebound.png",
+      "bytes": 455957,
+      "sha256": "428c8dd7031cc3e6a5561e2a730e9bb538eb7ce5aec090694476937909305b25"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_prison-turtle-base.png",
+      "bytes": 391223,
+      "sha256": "e01e7a6f01559d2bd0c3bb5ac9c9ed3ef73c6c6819df086d86cb0d41315bfe66"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_prison-turtle-counter.png",
+      "bytes": 484963,
+      "sha256": "f031bc09d65b3e9996bde3fbaca2323e62f4783bd740e9dacc7d4784916e05e2"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_prison-turtle-sovereign.png",
+      "bytes": 464864,
+      "sha256": "b8b2b05f519240a71d20f649d908db1f6053bb416ca8922ede3a6ca550abe0f3"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_prison-xuan-turtle.png",
+      "bytes": 421283,
+      "sha256": "7bfc1d19cbf3aefa8e3cc7eb8641e7f2361b997c4e89a6479b92e45d508fc940"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_ready-stance.png",
+      "bytes": 517727,
+      "sha256": "e6d64e106d68e2fbaa2cf3202b081d357aeec29110b08a367628fbed12069c02"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_reflect-art.png",
+      "bytes": 402107,
+      "sha256": "ebb6ea9c77404125910f21a83b80cdb5a21911ca2b3e894d7d31d5df98987bb0"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_return-talisman.png",
+      "bytes": 499438,
+      "sha256": "2fdfce0c948703dc1f095d735f47c58eaccce2819079faf40566f69acffa15f4"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_rotten-blood-base.png",
+      "bytes": 353845,
+      "sha256": "c8bc284bbbab253db36b5a3d0249b6cc0734c118c198d6e1d5d61d1115be54e8"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_rotten-blood-gu-prison.png",
+      "bytes": 477792,
+      "sha256": "2f92ed414abed4f7f79b308140cd1b782888e0490ff0b60e705ba445c50848e7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_rotten-blood-sovereign.png",
+      "bytes": 468925,
+      "sha256": "3fb7899d9110ad9678c0687929bdd724d74eb7c54dfef8361be3f307ec4183d2"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_rotten-blood-venom-tide.png",
+      "bytes": 435779,
+      "sha256": "6025e516f83b941e46697a424c384970933ef02b2c05b0807701990ed0eea123"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_rotten-venom-siphon.png",
+      "bytes": 458195,
+      "sha256": "1885df743b40a9db4f72cd22b2f086e1085f7a812c4a4a40cca57d998814feb3"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_shan-hai-call.png",
+      "bytes": 605580,
+      "sha256": "b23c2eb459d7c50c37a4c40d868af164d2c0b1bb5039957117a49ec26ef3741f"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_shell-tap.png",
+      "bytes": 464727,
+      "sha256": "4d1971445170562335d8b1b69ef1d75fcc8bd013b40c233b67a8c0e43ac7205c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_sky-shell-mandate.png",
+      "bytes": 574994,
+      "sha256": "a6d63c5fa2b1831645350738037dfa1de200b37f41a4532f279e8b9b0a4d1e83"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_soft-bone-smoke.png",
+      "bytes": 422263,
+      "sha256": "2b0afe47d0f711ae4dacfe296bab037d5adcd6f4b1e6674cb9be6321520a8b60"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_star-fall.png",
+      "bytes": 496647,
+      "sha256": "d091de572848462185aa331531361c0852f6d23b5bd85c2164e7e8a5d917361c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_stasis-charm.png",
+      "bytes": 458235,
+      "sha256": "8713887f1a93739897c62663d2a9fc7a89617cca5f87c2505c7a187e36f0b91e"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_stone-shell.png",
+      "bytes": 369763,
+      "sha256": "f750e6111cd641e51f33cebd56c7e2ad1aa80e5db3e4f7057c6c0a3472a04d22"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_strike.png",
+      "bytes": 422608,
+      "sha256": "35c1590d06e9d7da0df06e751bc90cfc0429a04c8caa73f1eb9cb525a26b0418"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thorn-mail.png",
+      "bytes": 404416,
+      "sha256": "8ee676e624bfc7c8bd0eb44d666bc072658804341289863b1b3d2c271fc772d4"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thousand-venom.png",
+      "bytes": 472807,
+      "sha256": "264ad09a524340543c7fc4d331fab6d18323b6c85ad06fc1183801c46f6a9ed7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_three-calamity-blood-venom-tribulation.png",
+      "bytes": 468147,
+      "sha256": "723c5ed0156d185b6ff7e44b622e0ba720fe51c955fabdc1e7566f8078917e3b"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-army.png",
+      "bytes": 538011,
+      "sha256": "c8c001626b92ac8d053aae9bd91a3709e48b8ede98c18c197280025da93b1086"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blade-awakening.png",
+      "bytes": 377883,
+      "sha256": "7f4b8462b590c84793fe67dfd75a45134ed85646c7a95c705dc1b3c84547f6d7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-base.png",
+      "bytes": 390533,
+      "sha256": "742515f3aa6887d240fa1d2355e9677f70844226cd8690b4cce109120e31c890"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-break-army.png",
+      "bytes": 442737,
+      "sha256": "bef1e7ff5146904929520479ae9c746b193cc9084e000c9a22ccbee8e5674ede"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-chain.png",
+      "bytes": 476593,
+      "sha256": "0978421eaccde885e213210cb9d0f67d8a633b3e2c578ecebf30f15e876b4129"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-execution.png",
+      "bytes": 464254,
+      "sha256": "9b9eb14e737d1b23cdf483e3890a8bf5dd605877a98a7bf2424f959452597075"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-judgement.png",
+      "bytes": 464605,
+      "sha256": "50c5322597b32a62fbc4a3dc462a249d4e4dfefe48f658a75efa513c1d224f93"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-pulse.png",
+      "bytes": 469800,
+      "sha256": "0dba63d5369fb1a8959d97c165663217c45353068f4b7c30bc772b4db3b1eec2"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-blood-sovereign.png",
+      "bytes": 460016,
+      "sha256": "1e02dd99986446d07d6d016da12d8306b03499b14bb6445866c9a0d212f6efdf"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-break-army-base.png",
+      "bytes": 454723,
+      "sha256": "8e0bd33243db9c2e1ec2b408e5e26d5cd0be1ab3d0bf793b4fe1e539918f01fa"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-break-army.png",
+      "bytes": 398514,
+      "sha256": "4976235eb747de8a56ba9e00679b61338cdc4122f372b0a2fbef82a36ec7fc34"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-burst.png",
+      "bytes": 512417,
+      "sha256": "ff9effef6cebb8596a04e66063852b36fb6c7d4695d59d905970034380ec42a9"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-call.png",
+      "bytes": 435800,
+      "sha256": "66ba816ad03e0fab9255016ad16d3749803e097295d9f48c78b76f5075427a52"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-charm.png",
+      "bytes": 402759,
+      "sha256": "0d86c43458c41822a17082b9b0358b6fe5ad8276dcfbc8d51ed383f2d8a63c58"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-lord-break-army.png",
+      "bytes": 464862,
+      "sha256": "f7b9d214a99923688d82a4c6e88bf34d20d4d544af70c3d052d0a80cc0a3d309"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-pool.png",
+      "bytes": 469974,
+      "sha256": "4b6ec61cf9c4638c7397c7ce50499bd8a1e1377069a8494c907a10960e3131aa"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_thunder-war-god-slash.png",
+      "bytes": 444953,
+      "sha256": "ab7fee6fc96f0a599c0a667e6e6fb01e43d95295a5c31ba9e277e5bb0e1b2645"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_tiangang-break.png",
+      "bytes": 535328,
+      "sha256": "88a573af1344bc5a6f6bda03605868ffb3ea5e09af0006c27d3d98fb807c76e7"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trace-cutter.png",
+      "bytes": 487667,
+      "sha256": "130c0feff164234a2cc6884c70432b450dcbe6bea83ad975809bbbffd904f89c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-demon-suppress-armor.png",
+      "bytes": 435290,
+      "sha256": "d21c95c19f4203a19c677f99a10de51acf816a4018f1a8ed48b199baf065cb16"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-rotten-gu-prison.png",
+      "bytes": 446238,
+      "sha256": "15587f0e4be1abb08d80e744c5a990e9f3e4686842e03e8399df72a27281618a"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-three-calamity-tribulation.png",
+      "bytes": 444727,
+      "sha256": "0d5b93a46342ad3e25704158e2d0880a0abbca7a20d2cc9210d3b22c1a1a9f48"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-thunder-blood-break-army.png",
+      "bytes": 438409,
+      "sha256": "641a183d70ed07f1af3ed047041e93dfdecda6709e4a43252d9817e213bc018c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-xuan-gu-prison.png",
+      "bytes": 462498,
+      "sha256": "a9425b569adb8aff2ee180eeda31b4a9c73fdfb6fc930596a4806562ce44d481"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_trigger-xuan-thunder-army.png",
+      "bytes": 449131,
+      "sha256": "30bb0a98d29fb30577952dd84e9df90276ac265deb50fc33d791cebae36a155d"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_turtle-crush.png",
+      "bytes": 415847,
+      "sha256": "9d78e26743bf2ca6fe63e1d91aac76977992254f7712efb465d5cf16fd01e7cc"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_turtle-seal-guard.png",
+      "bytes": 461181,
+      "sha256": "578589f92788e653b8d8ed748f825b2f7ac0536d6a15b2756ca74fb7f5fa6bb1"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_underworld-pen.png",
+      "bytes": 505633,
+      "sha256": "9c6e39484b410bb292ca0c792dbd3be09ff5b5d261d0a2fa9c441791cdd038e5"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_venom-blood-pulse.png",
+      "bytes": 469708,
+      "sha256": "0c187630281d6593040274aa5a2115190676f29d7166022f51018f599a0b236e"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_venom-fang.png",
+      "bytes": 411665,
+      "sha256": "7c5e0a99259bf4cd04ef5099c6ddb1299376303f8b11734dcd1ea933f6d01e7c"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_venom-incense.png",
+      "bytes": 448261,
+      "sha256": "12d63e3fecce8bc7b15841ba1afba4ef87d12d1218f0f08f06feb75405f0acf5"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_war-god-strike.png",
+      "bytes": 549527,
+      "sha256": "2899af8160c1f0ac37a107daf44c269ba2356fb291924e4bc2c4e1c6c7bbd306"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xingtian-cleave.png",
+      "bytes": 470347,
+      "sha256": "ccedb212ea76958e10f0d83fe5d83ff765c0fad7f85f8cf445682fd158c8241d"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-armor-base.png",
+      "bytes": 406027,
+      "sha256": "88842fdab52bc6a57db5fab7efdd3c19396754235d0007b62a1d67498a85a7ce"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-armor-break-army.png",
+      "bytes": 459095,
+      "sha256": "681165762cf7c5fea15264f7ad1d9df434727fc77fc8a4ff5d5fc2084afd5128"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-armor-god-break.png",
+      "bytes": 466872,
+      "sha256": "4257664b25229e992994284132b15f2862a16a16df05fe284d0672bf6a994997"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-armor-sovereign.png",
+      "bytes": 462825,
+      "sha256": "edab971f7b9903e11ddf8e937703a0095792b0b5f902662d73bd6cc45fa6ff36"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-armor-war-momentum.png",
+      "bytes": 446370,
+      "sha256": "cb2f600c01be1d463e6c06579dcf5729f63a7f6f63a384104b0d6fb332b62795"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-gu-prison-suppress.png",
+      "bytes": 452339,
+      "sha256": "494a9af2d83f7d78d644ce57ac8a095eb2e474c36fc1b328488ff3652d984116"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuan-thunder-break-army.png",
+      "bytes": 464481,
+      "sha256": "cd3dc94d7cd8cf5630813fec4c93df0edd2de8dd548ad8df55d175ecc76debb6"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_xuanwu-prison.png",
+      "bytes": 523432,
+      "sha256": "fcdd291d148c7adbb1bfcffa70c1d0e42a70d4d014a26cc8ee27401e29227398"
+    },
+    {
+      "file": "public/assets/ui-r5/cards/card_yellow-charm.png",
+      "bytes": 380464,
+      "sha256": "03b4426c7bb4e6c5048f4e15d1d22866d1bddb3a5a5072bf6e3b7cd20537bf04"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_attack_impact_mural_crack_r5_256.png",
+      "bytes": 149243,
+      "sha256": "8deafe44b8760ea1876553e7448a50c1e1ca0ab285a79b9aa27c5937426248c3"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_battleIntent_icon.png",
+      "bytes": 10267,
+      "sha256": "d01f298e7875115380ed8d8501b57e54cb6b429765b3a4c3dab3093806641ac6"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_battleIntent_large.png",
+      "bytes": 181445,
+      "sha256": "4c5fbd0d91ca2d4322feb581cf11d967fd0028d2371ffb1726b2ff28fcca8fad"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bind_icon.png",
+      "bytes": 9920,
+      "sha256": "8438b7ee81a6d6b75725453ec9d9a7f481a91c8cc3f7c545c5704ce1cebbdbf8"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bind_large.png",
+      "bytes": 178770,
+      "sha256": "63571130237cd412c899891dddeb3eb660bea2de056cdf09854697fa4ad562a9"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bind_talisman_lock_r5_256.png",
+      "bytes": 198592,
+      "sha256": "c9b60e18b6274b7b3964cc0fccbe700f53f1170d4e3e5305212f45e98970485a"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bleedSiphon_icon.png",
+      "bytes": 9478,
+      "sha256": "fb7bdba9d0218aa17f4c35af7032b809d116856d2341c262844db2a263b46552"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bleedSiphon_large.png",
+      "bytes": 176095,
+      "sha256": "b0eeefe02bcecbd02bb533d6be76823f3db7d6138ee19dcfba30df8a707bc202"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bleed_icon.png",
+      "bytes": 9575,
+      "sha256": "1915fd77d006a51e3315878ca651f27d7f43e4b32091881dccacd092b843a6d4"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_bleed_large.png",
+      "bytes": 176337,
+      "sha256": "2310944c5053304517fc9af17999f8e36b954d98bb7fd24ffcdb1903fcdb3f43"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_blockShield_icon.png",
+      "bytes": 9511,
+      "sha256": "7820811dfc46a9dd3c84b6cee057d19e7b2f5b634efe6090654b59bc4bf54674"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_blockShield_large.png",
+      "bytes": 176685,
+      "sha256": "21918781ba5eb2101c7d66cf0394adce76a184d20896703b644020443fcd8af8"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_block_guardian_shield_r5_256.png",
+      "bytes": 139658,
+      "sha256": "1d53fabbd9cc03c66f088aee5d73209861cb4441401f2007616b49c48cc2f1c2"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_brittle_icon.png",
+      "bytes": 10244,
+      "sha256": "f6e65cd039343b65c97b7f93ed71984af2084184bba783d6c1c0618915f437f0"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_brittle_large.png",
+      "bytes": 181495,
+      "sha256": "6dff4abf9b04f09866ce857b05012effbff4b900c1b577a062356d9ed341c591"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_burn_flame_eruption_r5_256.png",
+      "bytes": 140774,
+      "sha256": "9a98f1759c038f6c2e54712934ca1870a4af29f0f54e59a713445e99faae7415"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_burn_icon.png",
+      "bytes": 9435,
+      "sha256": "62ce79922c846aa46d79fd612b6e0e35075b54f714dd61485ec157f673652826"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_burn_large.png",
+      "bytes": 177066,
+      "sha256": "88a6ede9898fe81d85d3487adcd0ca7b8f666b642d403335faab68a8ff899b34"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_chaos_icon.png",
+      "bytes": 9979,
+      "sha256": "c27a6b8f81a3328f1e7d25e968302c17a222c743d341e4738c8c0a9f3ee75509"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_chaos_large.png",
+      "bytes": 178477,
+      "sha256": "907244af77c832c8c06debb96e805575b3a0a595c597e09fb8a38017e67e86cb"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_clearMind_icon.png",
+      "bytes": 10283,
+      "sha256": "ecfa31235cbf5eab028001231c2fce3769a31bad21acfbd3ce447be397c415e0"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_clearMind_large.png",
+      "bytes": 181260,
+      "sha256": "0b0675e6083955c84b72136654c738f13188d73aa0f9e86e26dc6f13f99c6f5e"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_controlResist_icon.png",
+      "bytes": 9986,
+      "sha256": "bd1adc1f8b5251ed304db6ff7f9fd129d32c8db4a64a61487c07d7a76b144dc4"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_controlResist_large.png",
+      "bytes": 178529,
+      "sha256": "fb2bd898208036c8b24b89adaf111121f3460f0c9e3b25457a192722312d85ec"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_curse_icon.png",
+      "bytes": 9871,
+      "sha256": "4acd1e17f2bfec95b144fdf46acc4ee6b78d01a8b689c21f7f095100e10ceea6"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_curse_large.png",
+      "bytes": 178467,
+      "sha256": "447ed1841d3f2b89388ebfe53322a653f4d052ddadcc2fb1da08e01a96baabd9"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_dualFusion_icon.png",
+      "bytes": 10170,
+      "sha256": "168127d4002b24e52bf41407149da81a213e9556aa73ca56aac4c55307ccea0d"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_dualFusion_large.png",
+      "bytes": 181303,
+      "sha256": "56582b236117ef7b30e81e896a7b13a2ffdfb269a8c8420fc37fb0928cb49203"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_feedback_attack_hit_batch2.png",
+      "bytes": 181445,
+      "sha256": "4c5fbd0d91ca2d4322feb581cf11d967fd0028d2371ffb1726b2ff28fcca8fad"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_feedback_block_batch2.png",
+      "bytes": 176685,
+      "sha256": "21918781ba5eb2101c7d66cf0394adce76a184d20896703b644020443fcd8af8"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_feedback_status_burn_batch2.png",
+      "bytes": 177066,
+      "sha256": "88a6ede9898fe81d85d3487adcd0ca7b8f666b642d403335faab68a8ff899b34"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_feedback_status_thunder_batch2.png",
+      "bytes": 176883,
+      "sha256": "c8116553366af0830d6d6f9acf64a7e27e098509091402db6caa2f1d3dc98eac"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_mindCollapse_icon.png",
+      "bytes": 10253,
+      "sha256": "289789aba404127b82cc00d54d60e0fb2164de81ba70428e28c62665e4d09847"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_mindCollapse_large.png",
+      "bytes": 181152,
+      "sha256": "40f92ec76fb0df7c7c8822d6396b4568f7ce23eec7d35ea334df7e1e2a39ddec"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_nineSkyThunder_icon.png",
+      "bytes": 9595,
+      "sha256": "6ded93a63c59598c3f807a37b86a3fd317daf8c962706a48d59283b1b1dadf15"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_nineSkyThunder_large.png",
+      "bytes": 177316,
+      "sha256": "bd6870fc6267f8ba68d6404207563ff9c712787dc879ce8fee7e02fad90384bb"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_poison_icon.png",
+      "bytes": 10451,
+      "sha256": "8574c57bb0d1c8b174c91d6043cee06cf35b3f0ba21df6e9e1a055b3fe4760c7"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_poison_large.png",
+      "bytes": 181807,
+      "sha256": "87d55561ce3957c4363b9fbfb315fcfa4667e7ca7c3e3c5584ef6efe5e2602a0"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_poison_toxic_cloud_r5_256.png",
+      "bytes": 169106,
+      "sha256": "929d9c5f56b878e850c06872daa47eae5fef6e4614422623b4b632deccea26b7"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_shellReflect_icon.png",
+      "bytes": 10121,
+      "sha256": "1b8e2b277f90b670b84bf8d16ecf69b615347055ced7c3ed8dd741f670947ea4"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_shellReflect_large.png",
+      "bytes": 180562,
+      "sha256": "aa6c0fb4c3d8716a660da43ad7e5878c6f43267251f436ecb8188bd8b32cd276"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spikeBurst_icon.png",
+      "bytes": 9733,
+      "sha256": "7c0fda74039ca37a54800695c8713bba099b4155556de6ccd18919dafabac3b0"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spikeBurst_large.png",
+      "bytes": 176604,
+      "sha256": "6edf18f4b1cf21768cdff78929b7357d05ce535a2b6ffed7e02d0553ada37908"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spikes_icon.png",
+      "bytes": 9728,
+      "sha256": "4d0fde060aedd0ccf01abb3268d15b7c60af6f75cf028abfea5d1ff7ed2f6737"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spikes_large.png",
+      "bytes": 176791,
+      "sha256": "dc1fd491751193a15fdd22b0a76c1591b4b45e7293ad90c9fd11d857564cf4e8"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spirit_icon.png",
+      "bytes": 10265,
+      "sha256": "fbbae28a78b15acbf81fa1b804c0ffb4a2929f43824c3c55389cdea7a3c5e5d2"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_spirit_large.png",
+      "bytes": 181130,
+      "sha256": "6ea3066eb7d9d04ea9f38cdf3071117b07eb619aed0696ef0b143827a8d5dd53"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_stasis_icon.png",
+      "bytes": 10027,
+      "sha256": "f2dfe6659ac15f061cabf414f8c33399be98a05c89b5968b42823ef0b3705ba4"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_stasis_large.png",
+      "bytes": 178718,
+      "sha256": "267789cd7bd20c8088e9beb05518853aa75d51cec1844b3acb509081cf8b42c0"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_stun_icon.png",
+      "bytes": 9987,
+      "sha256": "e3daf16f3c2e8005ec20b4034d1e2ee3231704d9ec2c78a56d5bef87a7af1fab"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_stun_large.png",
+      "bytes": 178348,
+      "sha256": "58704ab5dc1d1598534a313b1586431d31bf010f1799c167910184532fc8376b"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderFireMark_icon.png",
+      "bytes": 9747,
+      "sha256": "ac89eaf28a2dc79df5ae4db3beeb78651714ed7e5fbf8e832b99be63b4fe23fa"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderFireMark_large.png",
+      "bytes": 178327,
+      "sha256": "b7deaad3a9861d25e416605c71d8f05ed754d410a63d61a1b6a1d752650ff35c"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderFireResonance_icon.png",
+      "bytes": 9856,
+      "sha256": "d226e290096fdf89285e885b924ba380270007de06dba3357e54fa7030e90237"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderFireResonance_large.png",
+      "bytes": 177901,
+      "sha256": "10f0a729722809d3c65fff91ffce6dd4108a8370d7b1df6720fca7c2c6dce187"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderMark_icon.png",
+      "bytes": 9575,
+      "sha256": "f55cbec3930de68f2567b417a8232e1073747ea571fb61ccc8649618cf0f37f8"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderMark_large.png",
+      "bytes": 176883,
+      "sha256": "c8116553366af0830d6d6f9acf64a7e27e098509091402db6caa2f1d3dc98eac"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderTribulation_icon.png",
+      "bytes": 9790,
+      "sha256": "5358bb6aaba8560ab8721a5522a52d3bca88a11877ea12c523680dbaf4595b7f"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunderTribulation_large.png",
+      "bytes": 177819,
+      "sha256": "dfca4f7be11483f86825fdc8820b6b57a7ebcc4fbe1559b27c147020586448af"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_thunder_lightning_strike_r5_256.png",
+      "bytes": 111177,
+      "sha256": "0e9cd9522daadf7e5fe62bb0f7c8a0ba4a9cfd08f7ee3915933621bad0dcb11d"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_tripleFusion_icon.png",
+      "bytes": 10283,
+      "sha256": "91c8c698d61dbddaa83d25a5a5fa7e5648e92b82a92ee406cd4acb0f1712a2d3"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_tripleFusion_large.png",
+      "bytes": 181005,
+      "sha256": "9d22bfe042d69e0d4b57fd073076e6a37e73a892869b1f9924455ba23fc5839e"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_turn_log_soft_wash_r5.png",
+      "bytes": 360534,
+      "sha256": "f322b67ec308b0ff9557bd5ef8cca82fade91a14555f30a67f493e5e009bdf5f"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_ward_icon.png",
+      "bytes": 9521,
+      "sha256": "6a4c1b05a5b032f9004cf8c4eada73fd228c6a97a88008a3a3c0b1a5725cc30d"
+    },
+    {
+      "file": "public/assets/ui-r5/effects/effect_ward_large.png",
+      "bytes": 176531,
+      "sha256": "d421d324af8a82500cfd40d3b22268f81a45ffa7074f1358a34ab1e6ec08dfed"
+    },
+    {
+      "file": "public/assets/ui-r5/effects$f",
+      "bytes": 198592,
+      "sha256": "c9b60e18b6274b7b3964cc0fccbe700f53f1170d4e3e5305212f45e98970485a"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_blackMountain_battle.png",
+      "bytes": 345473,
+      "sha256": "0230b1f8c41c7f05c26fa5784a6963ec670adb27a7435a5b0aa45cde0dc7f0b6"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_blackMountain_portrait.png",
+      "bytes": 251321,
+      "sha256": "fe495088f578658231a09a3764dc5d67d70ff1d8db6e88ca1c422fb1b25304e0"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_foxYao_battle.png",
+      "bytes": 392420,
+      "sha256": "9eab0e4ab9a65ff04db9b86cfbe1773669d3f5eb193c124a07e366fb40d3126e"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_foxYao_portrait.png",
+      "bytes": 279874,
+      "sha256": "80f098d1495e254b3fbe9efbee43ed481ee4b482fdbcede5e1044fd0ce0d809a"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_guiJiang_battle.png",
+      "bytes": 369240,
+      "sha256": "82086d9d02a23f890e1138a7f8deaacbe2dd91c63c292cac82f0cb49c05ce8aa"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_guiJiang_portrait.png",
+      "bytes": 282863,
+      "sha256": "79dae226a2d70382330d3468a9cbc6070286cad6a5ffea69471b1e6d370c0c3f"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_ironCorpse_battle.png",
+      "bytes": 373080,
+      "sha256": "4296adb5557121d36365203cea7a3f66589f3320b1642e99f7ebaaffe6349a59"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_ironCorpse_portrait.png",
+      "bytes": 275723,
+      "sha256": "8c7303988d0a43dce69c9582c06ea4c5a6d4d011600ce4a8316aec4d29a8f4d3"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_littleYao_battle.png",
+      "bytes": 401757,
+      "sha256": "2a65f4525c572147f0641a1c9af928404dcee11f254d99b4cbe1382af6a48552"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_littleYao_portrait.png",
+      "bytes": 248035,
+      "sha256": "67f7986baa713acac4f676091c07733611091488f042c470b1d0ba43aa9444d7"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_moZun_battle.png",
+      "bytes": 366361,
+      "sha256": "927365534ecaf704a942dc0f2daf8db5c87a773c609841ad5d4f44db808ada7f"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_moZun_portrait.png",
+      "bytes": 249408,
+      "sha256": "7534112e5135a4ae37a39a64b1d894790a8494989bb9ad96706be8c304222b00"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_panGuan_battle.png",
+      "bytes": 355781,
+      "sha256": "d62ab551a22e5e36e38e3cc95f33ebd8f1afafe355c0135b6e97029f42317029"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_panGuan_portrait.png",
+      "bytes": 243106,
+      "sha256": "010524a7b38a658452da397b887fcdcf2e1cb0db6d2eb5416c016fffed6f4610"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_shanJun_battle.png",
+      "bytes": 400015,
+      "sha256": "31c42bd24b4802c6f6fba5a9cd4dc78667b9822a0af97eedd70ac215081781dc"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_shanJun_portrait.png",
+      "bytes": 279906,
+      "sha256": "2bdff8ad3627ca5781b56e87ef548b974263d3043d1326c85d40eb324004bda5"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_shanxiao_battle.png",
+      "bytes": 391386,
+      "sha256": "d2af54ffbd23badb1bff26a77cedae8241b9714672b7c2f2451550d6fe303997"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_shanxiao_portrait.png",
+      "bytes": 285724,
+      "sha256": "863ea645ba0f12010e2693d04d1baacf7147530a6a67d529b7a079603f579365"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_waterGhost_battle.png",
+      "bytes": 398025,
+      "sha256": "72f88a6030aa9004277c892a31f16390e3307ebf46582e6f57cb2c6561e7d8e5"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_waterGhost_portrait.png",
+      "bytes": 280192,
+      "sha256": "54654c19a9917c62793a65111066a272a9a6b3f2cd5de51d04f6ece3de4704df"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_yaoJiang_battle.png",
+      "bytes": 396361,
+      "sha256": "c8e8fa81e290e2f64ec2d3deed56f3f81d1a426ba3c972bb910ed78063dcbb60"
+    },
+    {
+      "file": "public/assets/ui-r5/enemies/enemy_yaoJiang_portrait.png",
+      "bytes": 280075,
+      "sha256": "3e7809b7ee21b11e0227ca6f5f35d159f7a83cf608b5ef8979e78e8a00469b63"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_attack_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_bleed_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_common_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_control_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_defense_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_epic_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_fusion_dual_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_fusion_triple_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_legendary_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_poison_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_rare_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_skill_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_spell_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_true_martial_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/frames/frame_card_uncommon_xxt.png",
+      "bytes": 2072,
+      "sha256": "1dc3ba4df5cc6d72443e658d454ff880720125e63a059e25e115d8c2241ae3d0"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_deck.png",
+      "bytes": 742,
+      "sha256": "18c1f9373bf96d2baeed46423d0a12b7ce4a5d1d2876691c29bee9c3040a7662"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_discard.png",
+      "bytes": 742,
+      "sha256": "18c1f9373bf96d2baeed46423d0a12b7ce4a5d1d2876691c29bee9c3040a7662"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_gold.png",
+      "bytes": 994,
+      "sha256": "1f6bc0e0869dbdde86898c0e5fa9ba78769a4ce1c3d24884cea7b3123d3a9a49"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_hp.png",
+      "bytes": 837,
+      "sha256": "5124f80bbf4ce15e80eeda0b4e74019d6f58ec0613553f762e6db461b58047d8"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_lock.png",
+      "bytes": 777,
+      "sha256": "ca1e1d4db639b22ba94c4c3e0f5c0c6909ef7bb28ddaaa70c4231f159b864ae7"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_plus.png",
+      "bytes": 655,
+      "sha256": "8c1c4d511b08c0fd1aac6558d3ff83b2231ea19ac7cd28ce97b51135898a6185"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_relic.png",
+      "bytes": 829,
+      "sha256": "10b6845dee9317142758cea1007816e9da02706a7d5093800803d91539e92580"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_scroll.png",
+      "bytes": 787,
+      "sha256": "a2ab2b5fde83b15186e839d43815fb9bef745c9cae48cef660c9c4aab436a97a"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_settings.png",
+      "bytes": 997,
+      "sha256": "1520db0ad39f8205cb4d9cf56f47374acd285ebfcc233b4333466a4b565fa799"
+    },
+    {
+      "file": "public/assets/ui-r5/icons/icon_target.png",
+      "bytes": 1028,
+      "sha256": "73e4dbccdf69a747007ab87da766dc732b22fff92f5c68341d61025f8584d279"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_01_shanmenwai_initial_runtime_candidate_1920x1080.png",
+      "bytes": 2297833,
+      "sha256": "8dcb45ab7da60eab4abc156159b0062c0d92859a70cbff0ed130e8625d7cfbdb"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_02_shanjian_gudao_runtime_candidate_1920x1080.png",
+      "bytes": 2240298,
+      "sha256": "577a70a2b9e2c3a9eee940f90792cd43f77fae4cb3c2206fb1c04796c4266773"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_03_duanya_zhandao_runtime_candidate_1920x1080.png",
+      "bytes": 2126152,
+      "sha256": "6aa1a5b5cfab8f6b5c50630f7c3de1cfb49a6937312ed2503bad9975359500f8"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_04_yaoqi_miman_runtime_candidate_1920x1080.png",
+      "bytes": 1910207,
+      "sha256": "49e7ce0a2510042913a1a966a4fc5d73962185b42ccd7522f2e2851ad99f9382"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_05_gumiao_yizhi_runtime_candidate_1920x1080.png",
+      "bytes": 2011650,
+      "sha256": "adc6ac9ac0f2db4174306c21e0547126794726715a9d3bf60875eb5ac1aa4f5a"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_06_xuankong_guantai_runtime_candidate_1920x1080.png",
+      "bytes": 2078921,
+      "sha256": "453a49a1bc2bf35dce6fffc132f4119ca1d231682478d758e01472103967d68a"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_07_lingquan_mijing_runtime_candidate_1920x1080.png",
+      "bytes": 2152193,
+      "sha256": "792dc65fa238d0bdc16a421b1b29bdc25f78c837ccb986fe2e66e93de35fab54"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_08_tianxiang_yibian_runtime_candidate_1920x1080.png",
+      "bytes": 1775686,
+      "sha256": "fac3476f310487c2502cefc0dfdc8decece650ff1036f829e030e95a83ea7add"
+    },
+    {
+      "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_09_yougu_mizong_runtime_candidate_1920x1080.png",
+      "bytes": 1849034,
+      "sha256": "201e1eed9546888592c0ae6125932c9cd00f0fda567d64ac91e8d997d8b2a6fe"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_battle_log_scroll.png",
+      "bytes": 6748,
+      "sha256": "fc85eb661b779f90ba1ecf18d187726f3a71ec7ed51fb2b34846e2671cc1e02d"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_battle_log_scroll_r5_refined.png",
+      "bytes": 403889,
+      "sha256": "fbf1e825aa54de87498a5c631382ce726340fa64fc5f6e912bcc4b7bac94c722"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_card_reward.png",
+      "bytes": 6908,
+      "sha256": "647c7d9d94929dcf8866f21c151c33a684c2cd2a761cac493ead570b974befa5"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_card_text_parchment.png",
+      "bytes": 6472,
+      "sha256": "e7640d80f2b690f1842472583746fb2d1215fc0701f53c2395e853532992ef04"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_discard_draw_bar.png",
+      "bytes": 4852,
+      "sha256": "d1280d39eb2282d8a9c1d81c899afaeb59e43c5a8c3796b6a28a98d2e0f2493f"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_enemy_niche.png",
+      "bytes": 508051,
+      "sha256": "a5d9ec2a02a56a59db8c6d499f014a1e459b04cd376a7b49003078711692eb54"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_enemy_niche_selected.png",
+      "bytes": 508332,
+      "sha256": "099ac317d0efd4710e6469927b756fc535c82aa5224b6244ed313c94abcdd03b"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_enemy_standee_motif.png",
+      "bytes": 48806,
+      "sha256": "c024d1bb0e1faa1508be301aef734d8a0e61c4d8d03b757028b05c10e2eda73d"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_hand_area_card_slots.png",
+      "bytes": 6672,
+      "sha256": "bc56e32d674e2a588e5de1a2842e3b1102b1e9d2e40273630e107a6c03826d46"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_hand_area_scroll.png",
+      "bytes": 6558,
+      "sha256": "179527aa445288631a46d75d754fc086564e778119ec2aeb7dd83adb1a13ea15"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_myth_cultivation.png",
+      "bytes": 6390,
+      "sha256": "8f611c2235a27377092c98c7f2694b12b6841798ba0e4086e286cc513f792e68"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_player_status_row.png",
+      "bytes": 6466,
+      "sha256": "f5dc5806127ecad2ae002eca5ad6cbff4127bc281f410c1ba124faef638ab943"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_relic_select.png",
+      "bytes": 6821,
+      "sha256": "230f2dad1b95cad4c5450e74e6fd3c1ed5cdddf3acf9d15ec2a80183070e36de"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_reward_shrine.png",
+      "bytes": 6662,
+      "sha256": "c0ea44c94514340d76d37114f50333921191427e7c97715a70a8857375b288f2"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_status_tooltip.png",
+      "bytes": 6503,
+      "sha256": "360ee3e78dba2b3bbce2abd74f301261db6c41c264af19389403476548fa3a18"
+    },
+    {
+      "file": "public/assets/ui-r5/panels/panel_top_status_wood_gold.png",
+      "bytes": 6222,
+      "sha256": "ceccdb655713d5b8afb0f5dbde1b8ab5f829548df878a060963e3be0577a5e28"
+    },
+    {
+      "file": "public/assets/ui-r5/tokens/cost_token_bagua.svg",
+      "bytes": 1597,
+      "sha256": "fc01f61d2afd3b519b84cb511d1234abe057d6b2d1170af16624eba7c053726a"
+    },
+    {
+      "file": "public/assets/ui-r5/tokens/cost_token_octagon_128.png",
+      "bytes": 903,
+      "sha256": "f3d1147e4188703836def31c5ac2e6ca32f06c8d6bcd8052750721faa127bd76"
+    },
+    {
+      "file": "public/assets/ui-r5/tokens/cost_token_octagon_64.png",
+      "bytes": 541,
+      "sha256": "cf21760da0a15639d817195744b4308d25876f99d2532711245a5303660ceed0"
+    },
+    {
+      "file": "public/assets/ui-r5/tokens/cost_token_octagon_96.png",
+      "bytes": 750,
+      "sha256": "49d15ac34d1c33091744d3bc604317087b39e39c9f4a3869e90b9e85166e185e"
+    },
+    {
+      "file": "index.html",
+      "bytes": 1009,
+      "sha256": "e90937c9dd575c7805c90b7fab67c3e09d84715cd13b5032f3f0aecc0741769d"
+    },
+    {
+      "file": "scripts/serve.mjs",
+      "bytes": 1866,
+      "sha256": "40145e613a4b5e99aa483d4b152433a911bb79a824b540b9da1be4eb31dc2773"
+    }
+  ],
+  "publicationFixes": [
+    {
+      "file": "src/ui/assetPath.js",
+      "originalSHA256": "c62669cfd1a3431b5e2b27968e8abed723a883aac55213b51515ea014eace6cf",
+      "reason": "Resolve image paths relative to the hosted module for GitHub project Pages. Gameplay files unchanged."
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import {cardDefinitionForRun} from './card-definition.js';
+
 export const MYTH_FACTIONS = ["人间", "昆仑", "妖", "幽冥", "山海", "龙宫", "天庭", "洪荒"];
 export const MYTH_MASTERY_MAX = 5;
 export const MYTH_MASTERY_TOTAL = MYTH_FACTIONS.length * MYTH_MASTERY_MAX;
@@ -13,7 +15,7 @@ export const MYTH_MASTERY_PERKS = {
 };
 
 const MIN_DOMINANT_SCORE = 3;
-const BOOSTED_EFFECT_TYPES = new Set(["damage", "execute", "block", "heal", "status", "amplifyDebuffs", "thunderMark", "bleedSiphon", "shellReflect"]);
+const BOOSTED_EFFECT_TYPES = new Set(["damage", "execute", "intentCleave", "block", "heal", "status", "amplifyDebuffs", "thunderMark", "bleedSiphon", "shellReflect"]);
 const STARTER_IMPRINT_CARD_IDS = new Set(["strike", "guard", "meditate"]);
 const RARITY_IMPRINT_WEIGHT = {
   common: 0.35,
@@ -179,23 +181,37 @@ export function applyMythCombatStartBonuses(run) {
 }
 
 export function effectiveCardCost(run, card) {
-  const baseCost = card?.cost ?? 0;
-  const isHonghuangCard = card?.mythTags?.includes("洪荒");
+  const hasModeCost = run?.trueMartial && card?.trueMartial?.cost !== undefined;
+  const definition = run ? cardDefinitionForRun(run,card) : card;
+  const baseCost = definition?.cost ?? 0;
   const combat = run?.combat;
-
-  if (!isHonghuangCard || !hasMythMasteryPerk(run, "洪荒")) {
-    return { cost: baseCost, baseCost, reduced: 0, firstFree: false };
+  const perTurn = definition?.energyDiscountPerTurn;
+  const usage = combat?.flags.intrinsicDiscountsUsed;
+  const used = usage?.turn === combat?.turn ? usage?.byCard[card.id] ?? 0 : 0;
+  // A card's intrinsic energy discount does not change its printed cost,
+  // spirit capacity, reward weighting or faction progression contribution.
+  const discount = perTurn !== undefined && used >= perTurn ? 0 : definition?.energyDiscount ?? 0;
+  const discountedCost = Math.max(0, baseCost - discount);
+  const intrinsic = baseCost > discountedCost ? { intrinsicReduced: baseCost - discountedCost } : {};
+  if (perTurn !== undefined && baseCost > discountedCost) intrinsic.intrinsicDiscountCardId = card.id;
+  const isHonghuangCard = card?.mythTags?.includes("洪荒");
+  if (hasModeCost || !isHonghuangCard || !hasMythMasteryPerk(run, "洪荒")) {
+    return { cost: discountedCost, baseCost, reduced: baseCost - discountedCost, firstFree: false, ...intrinsic };
   }
-
-  if (combat && !combat.flags.honghuangFirstFreeUsed && baseCost > 0) {
-    return { cost: 0, baseCost, reduced: baseCost, firstFree: true };
+  if (combat && !combat.flags.honghuangFirstFreeUsed && discountedCost > 0) {
+    return { cost: 0, baseCost, reduced: baseCost, firstFree: true, ...intrinsic };
   }
-
-  const cost = Math.max(0, baseCost - 1);
-  return { cost, baseCost, reduced: baseCost - cost, firstFree: false };
+  const cost = Math.max(0, discountedCost - 1);
+  return { cost, baseCost, reduced: baseCost - cost, firstFree: false, ...intrinsic };
 }
 
 export function commitEffectiveCardCost(run, costInfo) {
+  if (costInfo?.intrinsicDiscountCardId && run?.combat) {
+    const combat = run.combat;
+    if (combat.flags.intrinsicDiscountsUsed?.turn !== combat.turn) combat.flags.intrinsicDiscountsUsed = { turn: combat.turn, byCard: {} };
+    const byCard = combat.flags.intrinsicDiscountsUsed.byCard;
+    byCard[costInfo.intrinsicDiscountCardId] = (byCard[costInfo.intrinsicDiscountCardId] ?? 0) + 1;
+  }
   if (costInfo?.firstFree && run?.combat) {
     run.combat.flags.honghuangFirstFreeUsed = true;
   }

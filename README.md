@@ -1,51 +1,19 @@
 # 玄箓行
 
-神话杂糅文字肉鸽卡牌游戏。支持桌面端和手机端浏览器游玩。
+国风构筑卡牌游戏。围绕物理、法术、流血、中毒、控制、龟壳六条路线，逐步构筑双流派，再迎来三流派天尊。
 
-## 游玩
+**[在线游玩](https://gitvirgin.github.io/xuanlu-game/)** · [游玩指南](docs/PLAYER-GUIDE.md) · [发布记录](RELEASE_NOTES.md)
 
-打开 GitHub Pages 发布地址即可游玩。普通存档保存在浏览器本地；云存档需要玩家使用自己的 GitHub Token 连接，并选择玩家ID。
+当前冻结基线为 **R19-C9P11**，规则版本为 four-difficulty-c9p11。本次发布保留 P34/P35 实机验收的战斗和成长代码；仅修复 GitHub 子目录资源寻址；成型后的高强度是构筑奖励，不以固定胜率为削弱目标。
 
-## 云存档
+天尊成长路径提前提供阶段奖励。晚成型且战斗数量不足时，魔物会在最终首领前追加围堵，让天尊有战斗可以发挥；早成型已经打够战斗时直接走向首领。
 
-云存档会写入玩家自己 GitHub 账号下的私有 Gist。不同玩家ID对应不同存档。
+P35 的 120 局实机记录完整保留：66 胜、54 负，98 局三流派成型。围堵完整体验仍有样本限制，见 [验收说明](docs/RELEASE-VALIDATION.md)。
 
-安全建议：
+## 本地运行
 
-- 不要在云存档里填写 GitHub 密码。
-- 使用 GitHub Token，并只授予 Gist 相关权限。
-- 如果 Token 泄露，立即在 GitHub 设置中撤销。
+安装 Node.js 22 或更新版本，在此目录执行 npm run serve，打开 http://127.0.0.1:5173/ 。无需安装第三方运行依赖。请通过 HTTP 访问，不要直接双击 index.html。
 
-## 本地开发
+执行 npm run check 运行回归检查，npm run verify:release 校验冻结运行文件，npm run build:pages 生成唯一的 .pages 静态发布目录。Pages 工作流只上传该目录。
 
-```bash
-node scripts/serve.mjs 5173
-```
-
-## 打包
-
-```bash
-node scripts/simulate-runs.mjs --runs=100
-node scripts/build-release.mjs
-```
-
-发布前必须先跑 100 局自动模拟，并根据胜率、平均层数、流派出牌和状态峰值做一次节奏评估；流派专项变更还要追加对应 profile，例如：
-
-```bash
-node scripts/simulate-runs.mjs --runs=100 --profile=bleed
-```
-
-中毒、龟壳等专项也可以指定对应 profile：
-
-```bash
-node scripts/simulate-runs.mjs --runs=100 --profile=poison
-node scripts/simulate-runs.mjs --runs=100 --profile=shell
-node scripts/simulate-runs.mjs --runs=100 --profile=spell
-node scripts/simulate-runs.mjs --runs=100 --profile=control
-```
-
-连续失败补偿类改动需要额外指定失败次数，例如：
-
-```bash
-node scripts/simulate-runs.mjs --runs=100 --profile=shell --lossStreak=3
-```
+存档由浏览器保存在当前站点；不同域名或本地端口的存档相互独立。换设备或地址前，请使用游戏内导出存档功能，目标地址再导入；旧局继续按原规则完成。

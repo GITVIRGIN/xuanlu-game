@@ -1,0 +1,269 @@
+{
+  "source": "Unmodified R14-C4 engine before C5 patch; naturally earned mature fixture",
+  "cases": [
+    {
+      "mode": "beginner",
+      "profile": "physical",
+      "seed": 61591003,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "122dabc47969af7be4e7f734d6490765c3dc9c9a4a4ac44745a40462c7a31678",
+      "won": true,
+      "floor": 18,
+      "actions": 201
+    },
+    {
+      "mode": "beginner",
+      "profile": "spell",
+      "seed": 61594796,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "3e80374503b309ac61cb114c2885e0b19fa81e9f92a3afae5fcb6bf8b9810028",
+      "won": true,
+      "floor": 18,
+      "actions": 250
+    },
+    {
+      "mode": "beginner",
+      "profile": "bleed",
+      "seed": 61598589,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "2c540c2a9aa020879833a6c608640b9ded0b840c9c620d09ce6b19bbd223cd94",
+      "won": true,
+      "floor": 18,
+      "actions": 272
+    },
+    {
+      "mode": "beginner",
+      "profile": "poison",
+      "seed": 61602382,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "4e5b74b20295bf34efe00e84b38dc47a08ed4e6df1e92cabf9b2b9f2f9b48ec9",
+      "won": true,
+      "floor": 18,
+      "actions": 208
+    },
+    {
+      "mode": "beginner",
+      "profile": "control",
+      "seed": 61606175,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "54f990d53f0db93bfd4c4aa1951ecbd97e49c21fe1aac6147d84626a3691f052",
+      "won": true,
+      "floor": 18,
+      "actions": 245
+    },
+    {
+      "mode": "beginner",
+      "profile": "shell",
+      "seed": 61609968,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "2f45e40a2fa9f578768778776fb46dd7c41180fa85636f7bc872c538ac3966f6",
+      "won": true,
+      "floor": 18,
+      "actions": 300
+    },
+    {
+      "mode": "regular",
+      "profile": "physical",
+      "seed": 61591003,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "0311752ebd3c82549c550e22bfa2ad5a140281c694ff2c9281ab8cfefc1eeeb1",
+      "won": true,
+      "floor": 18,
+      "actions": 246
+    },
+    {
+      "mode": "regular",
+      "profile": "spell",
+      "seed": 61594796,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "6434909b6483320571c1ea29539a90b17cf40c1ac69417f1df9a41dc3de8f262",
+      "won": true,
+      "floor": 18,
+      "actions": 241
+    },
+    {
+      "mode": "regular",
+      "profile": "bleed",
+      "seed": 61598589,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "804b34e8b7c654b3b3816d9c3b1225f532ba1b6c61ce79cdfd9a3e7c762288c8",
+      "won": true,
+      "floor": 18,
+      "actions": 333
+    },
+    {
+      "mode": "regular",
+      "profile": "poison",
+      "seed": 61602382,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "5b67ca7cb6ab4b9927cad3c22b167f57dc56f43b4ff3d5dc0ef5f79d8c7a21a7",
+      "won": true,
+      "floor": 18,
+      "actions": 436
+    },
+    {
+      "mode": "regular",
+      "profile": "control",
+      "seed": 61606175,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "45dfab5d901e394e6e1a03dc26c39a038a4bd6be32429eb2389a3728dae15169",
+      "won": true,
+      "floor": 18,
+      "actions": 429
+    },
+    {
+      "mode": "regular",
+      "profile": "shell",
+      "seed": 61609968,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "1f8543aaf6f92f84dd86933eb36693489c8ee05dd98fec330117a9b12a924d89",
+      "won": true,
+      "floor": 18,
+      "actions": 412
+    },
+    {
+      "mode": "hard",
+      "profile": "physical",
+      "seed": 61591003,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "0ebac0324ff1b9f1973244146ff22ce258bbc411bb78fa2376861c974fc3b916",
+      "won": true,
+      "floor": 18,
+      "actions": 387
+    },
+    {
+      "mode": "hard",
+      "profile": "spell",
+      "seed": 61594796,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "62728a1d9bd803cbe23471765a4ac2b96f068f470bfb827ca7fe054b196abd0e",
+      "won": true,
+      "floor": 18,
+      "actions": 265
+    },
+    {
+      "mode": "hard",
+      "profile": "bleed",
+      "seed": 61598589,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "58bdc5ff76fcbe62dbd393c012fa5111a911bf6302df0872cc5853d691ac79b5",
+      "won": true,
+      "floor": 18,
+      "actions": 372
+    },
+    {
+      "mode": "hard",
+      "profile": "poison",
+      "seed": 61602382,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "98745ec8b9dbd9fa16db1d3fbb1731684d05a2d197bc866c7031cfcff8c81910",
+      "won": true,
+      "floor": 18,
+      "actions": 388
+    },
+    {
+      "mode": "hard",
+      "profile": "control",
+      "seed": 61606175,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "22ee13afe76cc944e7ceab7d3cc3b33f4ca2d4ca571fe50994b6bf8c498ad1db",
+      "won": true,
+      "floor": 18,
+      "actions": 534
+    },
+    {
+      "mode": "hard",
+      "profile": "shell",
+      "seed": 61609968,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "b6a56b85133f2d2336037bc97551dd9c0a3400e3b99f6f10d0ae1669577923d7",
+      "won": true,
+      "floor": 18,
+      "actions": 389
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "physical",
+      "seed": 61591003,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "d94e8733bcc79502d995b61e156e44def650018852b4f746d82977a617a5678e",
+      "won": false,
+      "floor": 16,
+      "actions": 199
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "spell",
+      "seed": 61594796,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "e0deca55897b6ab7568c9ab378ddf90acf94e5d0d64cba5553ad0f3a7645339e",
+      "won": false,
+      "floor": 21,
+      "actions": 211
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "bleed",
+      "seed": 61598589,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "4b0a39bd83c73c06e329d9549bd66cb39717afcad0cd05caceb5b644a47315b8",
+      "won": false,
+      "floor": 16,
+      "actions": 296
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "poison",
+      "seed": 61602382,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "2342de14ae373dd02130a4a5218ae98a685ed57a392da10d87e8ec0d99ff7ef8",
+      "won": false,
+      "floor": 12,
+      "actions": 165
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "control",
+      "seed": 61606175,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "adf0d2a2fb956d7874a416522345c72764d2268e751c0be680ee14b5d39e77bc",
+      "won": false,
+      "floor": 16,
+      "actions": 390
+    },
+    {
+      "mode": "trueMartial",
+      "profile": "shell",
+      "seed": 61609968,
+      "strategy": "visibleTactical",
+      "rulesVersion": "four-difficulty-c4",
+      "sha256": "c6d266922d84a3b871f26db40ed02d85df095fc9d325821e9c58b1d843027c11",
+      "won": false,
+      "floor": 22,
+      "actions": 587
+    }
+  ]
+}

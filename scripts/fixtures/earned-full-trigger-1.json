@@ -1,0 +1,326 @@
+{
+  "source": {
+    "witness": "earned-baseline/witnesses/first-unlock-trueMartial-basic-balanced-bleed-5.json",
+    "command": 452,
+    "floor": 21,
+    "mode": "trueMartial",
+    "card": "triggerThreeCalamityTribulation",
+    "goldDelta": 0,
+    "message": "选择下一步行程。"
+  },
+  "initialState": {
+    "phase": "reward",
+    "run": {
+      "seed": 337387521,
+      "nextUid": 71,
+      "floor": 20,
+      "goal": {
+        "targetMinutes": "20-25",
+        "main": {
+          "id": "defeatFinalBoss",
+          "title": "击败关底 Boss",
+          "text": "在 25 层击败虚渊主宰。"
+        },
+        "special": {
+          "id": "completeXuanlu",
+          "title": "补全玄箓",
+          "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+          "requiredFragments": 2,
+          "chance": 10,
+          "active": false,
+          "fragments": 0,
+          "startingRelics": []
+        },
+        "completedBy": null
+      },
+      "nodeChoices": [],
+      "currentNode": {
+        "id": "main_20",
+        "type": "main",
+        "tier": 4,
+        "title": "阶段 Boss",
+        "text": "真正的考验到了。",
+        "rewardText": "丰厚奖励",
+        "rewardKind": "bossPremium"
+      },
+      "archetypeAffinity": {
+        "physical": 0,
+        "spell": 0,
+        "bleed": 59,
+        "shell": 0,
+        "poison": 99,
+        "control": 5
+      },
+      "completedSideTiers": {
+        "1": 1,
+        "3": 1,
+        "4": 1
+      },
+      "finalSideCompleted": false,
+      "shopTiers": [
+        1,
+        2,
+        3
+      ],
+      "visitedShopTiers": [
+        2,
+        3
+      ],
+      "finalShopVisited": false,
+      "shopStock": [],
+      "pendingChoice": null,
+      "guaranteedNextHand": [],
+      "retainedHand": [
+        {
+          "uid": "card_69",
+          "cardId": "rottenBloodGuPrison",
+          "acquiredFloor": 19
+        },
+        {
+          "uid": "card_42",
+          "cardId": "rottenBloodVenomTide",
+          "acquiredFloor": 11
+        }
+      ],
+      "lastGoldDrop": 30,
+      "hp": 64,
+      "maxHp": 64,
+      "gold": 372,
+      "energy": 0,
+      "maxEnergy": 6,
+      "handLimit": 8,
+      "deckLimit": 30,
+      "deck": [
+        {
+          "uid": "card_1",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_2",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_3",
+          "cardId": "bloodNeedle"
+        },
+        {
+          "uid": "card_4",
+          "cardId": "bloodNeedle"
+        },
+        {
+          "uid": "card_5",
+          "cardId": "ghostNeedle"
+        },
+        {
+          "uid": "card_6",
+          "cardId": "bloodNet"
+        },
+        {
+          "uid": "card_7",
+          "cardId": "bloodSurge"
+        },
+        {
+          "uid": "card_8",
+          "cardId": "bloodRecycle"
+        },
+        {
+          "uid": "card_9",
+          "cardId": "bloodFang"
+        },
+        {
+          "uid": "card_10",
+          "cardId": "bloodFang"
+        },
+        {
+          "uid": "card_11",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_13",
+          "cardId": "venomFang"
+        },
+        {
+          "uid": "card_17",
+          "cardId": "venomFang"
+        },
+        {
+          "uid": "card_19",
+          "cardId": "bloodFang"
+        },
+        {
+          "uid": "card_21",
+          "cardId": "venomFang"
+        },
+        {
+          "uid": "card_25",
+          "cardId": "bloodFang"
+        },
+        {
+          "uid": "card_28",
+          "cardId": "poisonBurst"
+        },
+        {
+          "uid": "card_31",
+          "cardId": "rottenBloodBase",
+          "acquiredFloor": 8
+        },
+        {
+          "uid": "card_34",
+          "cardId": "softBoneSmoke"
+        },
+        {
+          "uid": "card_36",
+          "cardId": "venomBloodPulse",
+          "acquiredFloor": 10
+        },
+        {
+          "uid": "card_42",
+          "cardId": "rottenBloodVenomTide",
+          "acquiredFloor": 11
+        },
+        {
+          "uid": "card_46",
+          "cardId": "rottenBloodVenomTide",
+          "acquiredFloor": 12
+        },
+        {
+          "uid": "card_50",
+          "cardId": "bloodFang"
+        },
+        {
+          "uid": "card_54",
+          "cardId": "venomBloodPulse",
+          "acquiredFloor": 14
+        },
+        {
+          "uid": "card_shop_55",
+          "cardId": "centipedeJar"
+        },
+        {
+          "uid": "card_57",
+          "cardId": "rottenBloodSovereign",
+          "acquiredFloor": 15
+        },
+        {
+          "uid": "card_60",
+          "cardId": "bloodRiver"
+        },
+        {
+          "uid": "card_63",
+          "cardId": "rottenVenomSiphon",
+          "acquiredFloor": 17
+        },
+        {
+          "uid": "card_66",
+          "cardId": "venomBloodPulse",
+          "acquiredFloor": 18
+        },
+        {
+          "uid": "card_69",
+          "cardId": "rottenBloodGuPrison",
+          "acquiredFloor": 19
+        }
+      ],
+      "relics": [
+        "asuraHeart",
+        "bloodGourd",
+        "jadeRuyi",
+        "bloodContract"
+      ],
+      "statuses": [
+        {
+          "id": "curse",
+          "stacks": 10,
+          "fresh": 0
+        }
+      ],
+      "combat": null,
+      "rewards": [
+        {
+          "id": "reward_fusion_trigger_20_triggerThreeCalamityTribulation",
+          "type": "card",
+          "value": "triggerThreeCalamityTribulation"
+        },
+        {
+          "id": "reward_card_1_bloodRecycle",
+          "type": "card",
+          "value": "bloodRecycle"
+        },
+        {
+          "id": "reward_relic_thunderSeal",
+          "type": "relic",
+          "value": "thunderSeal"
+        }
+      ],
+      "finished": false,
+      "factionAffinity": {},
+      "trueMartial": true,
+      "trueMartialStyle": "bleed",
+      "difficulty": "trueMartial",
+      "rollsUsed": 0,
+      "rollsMax": 5,
+      "mythMastery": {
+        "人间": 2,
+        "昆仑": 2,
+        "妖": 2,
+        "幽冥": 2,
+        "山海": 5,
+        "龙宫": 2,
+        "天庭": 3,
+        "洪荒": 3
+      },
+      "mythStats": {
+        "lastAward": null,
+        "plays": {
+          "幽冥": 248.7,
+          "山海": 266.1
+        }
+      },
+      "lossStreak": 0,
+      "routeCooldown": false,
+      "bought_greatSpiritJade": true,
+      "bought_spiritJade": true,
+      "firstHeavenlyTriggerPickedFloor": 19,
+      "firstHeavenlyTriggerCardId": "triggerRottenGuPrison",
+      "firstTripleFusionFloor": 19,
+      "firstTripleFusionCardId": "rottenBloodGuPrison",
+      "heavenlyTriggerPickCount": 1
+    },
+    "meta": {
+      "soul": 94,
+      "totalRuns": 14,
+      "wins": 8,
+      "lossStreak": 0,
+      "talents": {
+        "body": 5,
+        "purse": 5,
+        "hand": 3,
+        "bloodGourd": 1
+      },
+      "mythMastery": {
+        "人间": 2,
+        "昆仑": 2,
+        "妖": 2,
+        "幽冥": 2,
+        "山海": 5,
+        "龙宫": 2,
+        "天庭": 3,
+        "洪荒": 3
+      },
+      "collectedRelics": [
+        "thunderSeal",
+        "bloodGourd",
+        "jadeRuyi",
+        "ghostLantern",
+        "chaosFragment"
+      ]
+    },
+    "message": "战斗胜利，择一份机缘。"
+  },
+  "action": {
+    "type": "chooseReward",
+    "rewardId": "reward_fusion_trigger_20_triggerThreeCalamityTribulation",
+    "simReason": "reward"
+  },
+  "oldGoldDelta": 0
+}

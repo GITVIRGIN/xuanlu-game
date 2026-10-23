@@ -1,0 +1,273 @@
+{
+  "phase": "gameOver",
+  "run": {
+    "seed": 4182060764,
+    "nextUid": 70,
+    "floor": 18,
+    "goal": {
+      "targetMinutes": "20-25",
+      "main": {
+        "id": "defeatFinalBoss",
+        "title": "击败关底 Boss",
+        "text": "在 18 层击败黑山老妖。"
+      },
+      "special": {
+        "id": "completeXuanlu",
+        "title": "补全玄箓",
+        "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+        "requiredFragments": 2,
+        "chance": 10,
+        "active": false,
+        "fragments": 0,
+        "startingRelics": [
+          "bloodGourd"
+        ]
+      },
+      "completedBy": "boss"
+    },
+    "nodeChoices": [],
+    "currentNode": {
+      "id": "main_18",
+      "type": "main",
+      "tier": 3,
+      "title": "阶段 Boss",
+      "text": "真正的考验到了。",
+      "rewardText": "丰厚奖励",
+      "rewardKind": "bossPremium"
+    },
+    "archetypeAffinity": {
+      "physical": 0,
+      "spell": 65,
+      "bleed": 0,
+      "shell": 0,
+      "poison": 0,
+      "control": 0
+    },
+    "mythMastery": {
+      "人间": 5,
+      "昆仑": 5,
+      "妖": 5,
+      "幽冥": 5,
+      "山海": 5,
+      "龙宫": 5,
+      "天庭": 5,
+      "洪荒": 5
+    },
+    "mythStats": {
+      "plays": {
+        "人间": 2.8,
+        "妖": 7.2,
+        "天庭": 71.9,
+        "昆仑": 80
+      },
+      "lastAward": {
+        "result": "boss",
+        "points": 2,
+        "dominant": {
+          "tag": "昆仑",
+          "score": 80
+        },
+        "allocations": [
+          {
+            "tag": "洪荒",
+            "before": 4,
+            "after": 5
+          }
+        ],
+        "tag": "洪荒",
+        "score": 80
+      }
+    },
+    "lossStreak": 0,
+    "completedSideTiers": {
+      "1": 1,
+      "2": 2,
+      "3": 1
+    },
+    "finalSideCompleted": true,
+    "shopTiers": [
+      1
+    ],
+    "visitedShopTiers": [
+      1,
+      3
+    ],
+    "finalShopVisited": true,
+    "shopStock": [],
+    "pendingChoice": null,
+    "guaranteedNextHand": [],
+    "retainedHand": [],
+    "lastGoldDrop": 45,
+    "hp": 109,
+    "maxHp": 109,
+    "gold": 166,
+    "energy": 3,
+    "maxEnergy": 6,
+    "handLimit": 10,
+    "deckLimit": 35,
+    "deck": [
+      {
+        "uid": "card_1",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_2",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_3",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_4",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_5",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_7",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_8",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_9",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_10",
+        "cardId": "meditate"
+      },
+      {
+        "uid": "card_12",
+        "cardId": "yellowCharm"
+      },
+      {
+        "uid": "card_17",
+        "cardId": "foxFire"
+      },
+      {
+        "uid": "card_shop_19",
+        "cardId": "returnTalisman"
+      },
+      {
+        "uid": "card_21",
+        "cardId": "thunderCharm"
+      },
+      {
+        "uid": "card_23",
+        "cardId": "meditate"
+      },
+      {
+        "uid": "card_30",
+        "cardId": "returnTalisman"
+      },
+      {
+        "uid": "card_34",
+        "cardId": "thunderCharm"
+      },
+      {
+        "uid": "card_37",
+        "cardId": "fiveThunder"
+      },
+      {
+        "uid": "card_41",
+        "cardId": "returnTalisman"
+      },
+      {
+        "uid": "card_44",
+        "cardId": "thunderPool"
+      },
+      {
+        "uid": "card_46",
+        "cardId": "returnTalisman"
+      },
+      {
+        "uid": "card_50",
+        "cardId": "fiveThunder"
+      },
+      {
+        "uid": "card_55",
+        "cardId": "starFall"
+      },
+      {
+        "uid": "card_57",
+        "cardId": "starFall"
+      },
+      {
+        "uid": "card_62",
+        "cardId": "nineHeavenTribulation"
+      },
+      {
+        "uid": "card_66",
+        "cardId": "fiveThunder"
+      },
+      {
+        "uid": "card_shop_68",
+        "cardId": "foxFire"
+      },
+      {
+        "uid": "card_shop_69",
+        "cardId": "foxFire"
+      }
+    ],
+    "relics": [
+      "bloodGourd",
+      "thunderSeal",
+      "jadeRuyi",
+      "ghostLantern",
+      "chaosFragment"
+    ],
+    "statuses": [
+      {
+        "id": "spirit",
+        "stacks": 9,
+        "fresh": 9
+      }
+    ],
+    "combat": null,
+    "rewards": [],
+    "finished": true,
+    "difficulty": "beginner",
+    "rollsUsed": 0,
+    "rollsMax": 3,
+    "routeCooldown": true,
+    "bought_spiritJade": true,
+    "bought_greatSpiritJade": true,
+    "pendingPurge": null
+  },
+  "meta": {
+    "soul": 486,
+    "totalRuns": 26,
+    "wins": 15,
+    "lossStreak": 0,
+    "talents": {
+      "body": 5,
+      "purse": 5,
+      "hand": 3,
+      "bloodGourd": 1
+    },
+    "mythMastery": {
+      "人间": 5,
+      "昆仑": 5,
+      "妖": 5,
+      "幽冥": 5,
+      "山海": 5,
+      "龙宫": 5,
+      "天庭": 5,
+      "洪荒": 5
+    },
+    "collectedRelics": [
+      "thunderSeal",
+      "bloodGourd",
+      "jadeRuyi",
+      "ghostLantern",
+      "chaosFragment"
+    ]
+  },
+  "message": "黑山崩裂，残箓归一。你击败了关底 Boss。你已集齐所有遗物。 派系箓印：洪荒 +1（5/5）。"
+}

@@ -1,0 +1,1974 @@
+[
+  {
+    "state": {
+      "phase": "combat",
+      "run": {
+        "seed": 2011616897,
+        "nextUid": 82,
+        "floor": 21,
+        "goal": {
+          "targetMinutes": "20-25",
+          "main": {
+            "id": "defeatFinalBoss",
+            "title": "击败关底 Boss",
+            "text": "在 25 层击败虚渊主宰。"
+          },
+          "special": {
+            "id": "completeXuanlu",
+            "title": "补全玄箓",
+            "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+            "requiredFragments": 2,
+            "chance": 10,
+            "active": false,
+            "fragments": 0,
+            "startingRelics": []
+          },
+          "completedBy": null
+        },
+        "nodeChoices": [],
+        "currentNode": {
+          "id": "main_21",
+          "type": "main",
+          "tier": 5,
+          "title": "主线 21/25",
+          "text": "问武 的主线战斗，推进通关进度。",
+          "rewardText": "卡牌奖励",
+          "rewardKind": "normal"
+        },
+        "archetypeAffinity": {
+          "physical": 3,
+          "spell": 10,
+          "bleed": 11,
+          "shell": 0,
+          "poison": 51,
+          "control": 47
+        },
+        "mythMastery": {
+          "人间": 5,
+          "昆仑": 5,
+          "妖": 5,
+          "幽冥": 5,
+          "山海": 5,
+          "龙宫": 5,
+          "天庭": 5,
+          "洪荒": 5
+        },
+        "mythStats": {
+          "plays": {
+            "山海": 451.1,
+            "人间": 20,
+            "昆仑": 52.9,
+            "幽冥": 11.2,
+            "天庭": 22.8,
+            "洪荒": 4.5
+          },
+          "lastAward": null
+        },
+        "lossStreak": 43,
+        "completedSideTiers": {
+          "1": 1,
+          "3": 1
+        },
+        "finalSideCompleted": false,
+        "shopTiers": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "visitedShopTiers": [
+          2,
+          3
+        ],
+        "finalShopVisited": false,
+        "shopStock": [],
+        "pendingChoice": null,
+        "guaranteedNextHand": [],
+        "retainedHand": [],
+        "lastGoldDrop": 30,
+        "hp": 52,
+        "maxHp": 88,
+        "gold": 302,
+        "energy": 2,
+        "maxEnergy": 5,
+        "handLimit": 10,
+        "deckLimit": 30,
+        "deck": [
+          {
+            "uid": "card_3",
+            "cardId": "poisonPowder"
+          },
+          {
+            "uid": "card_4",
+            "cardId": "poisonPowder"
+          },
+          {
+            "uid": "card_5",
+            "cardId": "miasma"
+          },
+          {
+            "uid": "card_6",
+            "cardId": "centipedeJar"
+          },
+          {
+            "uid": "card_7",
+            "cardId": "poisonBurst"
+          },
+          {
+            "uid": "card_8",
+            "cardId": "boneDust"
+          },
+          {
+            "uid": "card_9",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_10",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_11",
+            "cardId": "guard"
+          },
+          {
+            "uid": "card_14",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_19",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_22",
+            "cardId": "bloodFang"
+          },
+          {
+            "uid": "card_25",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_27",
+            "cardId": "furySlash"
+          },
+          {
+            "uid": "card_30",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_33",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_36",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_40",
+            "cardId": "guForbiddenBase",
+            "acquiredFloor": 9
+          },
+          {
+            "uid": "card_42",
+            "cardId": "guLockPulse",
+            "acquiredFloor": 10
+          },
+          {
+            "uid": "card_49",
+            "cardId": "guForbiddenArray",
+            "acquiredFloor": 11
+          },
+          {
+            "uid": "card_53",
+            "cardId": "rottenBloodBase",
+            "acquiredFloor": 12
+          },
+          {
+            "uid": "card_60",
+            "cardId": "nineHeavenTribulation"
+          },
+          {
+            "uid": "card_62",
+            "cardId": "guForbiddenDetonation",
+            "acquiredFloor": 15
+          },
+          {
+            "uid": "card_66",
+            "cardId": "curseKill"
+          },
+          {
+            "uid": "card_70",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_74",
+            "cardId": "guPrisonCommand",
+            "acquiredFloor": 18
+          },
+          {
+            "uid": "card_78",
+            "cardId": "doomSutra"
+          }
+        ],
+        "relics": [
+          "venomScripture",
+          "bloodGourd",
+          "bloodContract",
+          "thunderSeal",
+          "soulFurnace"
+        ],
+        "statuses": [
+          {
+            "id": "curse",
+            "stacks": 6,
+            "fresh": 0
+          },
+          {
+            "id": "spirit",
+            "stacks": 3,
+            "fresh": 3
+          }
+        ],
+        "combat": {
+          "turn": 1,
+          "enemies": [
+            {
+              "uid": "enemy_80",
+              "enemyId": "trueDemon",
+              "name": "真魔",
+              "hp": 316,
+              "maxHp": 365,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 36,
+                  "fresh": 36
+                },
+                {
+                  "id": "bind",
+                  "stacks": 4,
+                  "fresh": 4
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 1,
+                  "fresh": 1
+                }
+              ],
+              "intent": {
+                "type": "attack",
+                "value": 26,
+                "text": "灭道 26"
+              },
+              "formationSlot": 0
+            },
+            {
+              "uid": "enemy_81",
+              "enemyId": "venomSerpent",
+              "name": "毒蟒",
+              "hp": 212,
+              "maxHp": 212,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 9,
+                  "fresh": 9
+                },
+                {
+                  "id": "bind",
+                  "stacks": 3,
+                  "fresh": 3
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 2,
+                  "fresh": 2
+                }
+              ],
+              "intent": {
+                "type": "status",
+                "status": "poison",
+                "stacks": 3,
+                "text": "剧毒 3"
+              },
+              "formationSlot": 1
+            },
+            {
+              "uid": "enemy_82",
+              "enemyId": "mindEater",
+              "name": "噬心魔",
+              "hp": 261,
+              "maxHp": 261,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 9,
+                  "fresh": 9
+                },
+                {
+                  "id": "bind",
+                  "stacks": 3,
+                  "fresh": 3
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 2,
+                  "fresh": 2
+                }
+              ],
+              "intent": {
+                "type": "block",
+                "value": 10,
+                "text": "心壁 10"
+              },
+              "formationSlot": 2
+            }
+          ],
+          "hand": [
+            {
+              "uid": "card_30",
+              "cardId": "echoBell"
+            },
+            {
+              "uid": "card_78",
+              "cardId": "doomSutra"
+            },
+            {
+              "uid": "card_11",
+              "cardId": "guard"
+            }
+          ],
+          "drawPile": [
+            {
+              "uid": "card_36",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_60",
+              "cardId": "nineHeavenTribulation"
+            },
+            {
+              "uid": "card_25",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_62",
+              "cardId": "guForbiddenDetonation",
+              "acquiredFloor": 15
+            },
+            {
+              "uid": "card_7",
+              "cardId": "poisonBurst"
+            },
+            {
+              "uid": "card_9",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_27",
+              "cardId": "furySlash"
+            },
+            {
+              "uid": "card_8",
+              "cardId": "boneDust"
+            },
+            {
+              "uid": "card_49",
+              "cardId": "guForbiddenArray",
+              "acquiredFloor": 11
+            },
+            {
+              "uid": "card_6",
+              "cardId": "centipedeJar"
+            },
+            {
+              "uid": "card_5",
+              "cardId": "miasma"
+            },
+            {
+              "uid": "card_19",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_40",
+              "cardId": "guForbiddenBase",
+              "acquiredFloor": 9
+            },
+            {
+              "uid": "card_22",
+              "cardId": "bloodFang"
+            },
+            {
+              "uid": "card_70",
+              "cardId": "echoBell"
+            },
+            {
+              "uid": "card_14",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_10",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_4",
+              "cardId": "poisonPowder"
+            },
+            {
+              "uid": "card_53",
+              "cardId": "rottenBloodBase",
+              "acquiredFloor": 12
+            },
+            {
+              "uid": "card_33",
+              "cardId": "echoBell"
+            }
+          ],
+          "discardPile": [
+            {
+              "uid": "card_74",
+              "cardId": "guPrisonCommand",
+              "acquiredFloor": 18
+            },
+            {
+              "uid": "card_66",
+              "cardId": "curseKill"
+            },
+            {
+              "uid": "card_42",
+              "cardId": "guLockPulse",
+              "acquiredFloor": 10
+            },
+            {
+              "uid": "card_3",
+              "cardId": "poisonPowder"
+            }
+          ],
+          "block": 5,
+          "log": [
+            "主线 21/25，妖气逼近。",
+            "天庭箓印满级：开局灵气 +3。",
+            "山海箓印满级：开局格挡 +5。",
+            "第 1 回合开始。",
+            "万毒真经：最前方敌人获得8层毒瘴，其他目标需要卡牌铺毒。",
+            "魂炉点燃，本场能量上限 +1，但炽焰灼身，失去 8 点生命。",
+            "你打出 蛊狱敕令。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 9。",
+            "毒蟒 获得 毒瘴 9。",
+            "噬心魔 获得 毒瘴 9。",
+            "真魔 获得 禁锢 3。",
+            "毒蟒 获得 禁锢 3。",
+            "噬心魔 获得 禁锢 3。",
+            "获得 1 点能量。",
+            "你打出 咒杀术。",
+            "幽冥箓印 5 生效。",
+            "控势咒杀，追击受控目标额外 17 点伤害。",
+            "妖箓印满级：首击追加 12 点伤害。",
+            "雷部印 追加 4 点雷伤。",
+            "对 真魔 造成 49 点伤害。",
+            "你打出 蛊锁生瘴。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 8。",
+            "真魔 凭定力抵消 2 层控制。",
+            "真魔 获得 禁锢 1。",
+            "抽 1 张牌。",
+            "你打出 毒粉。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 11。"
+          ],
+          "flags": {
+            "trueMartialFormation": {
+              "stage": "final",
+              "pressure": 0,
+              "anchorUid": null,
+              "triggeredTurns": [],
+              "id": "voidDomain",
+              "name": "虚渊领域"
+            },
+            "reshufflesThisTurn": 0,
+            "energyBankBonus": 0,
+            "bankedEnergy": 0,
+            "exchangeReplacementUids": [],
+            "retainedCardUids": [
+              "card_30",
+              "card_78"
+            ],
+            "exchangedCardUids": [],
+            "bloodHarvestTargets": [],
+            "thunderSealUsed": true,
+            "discardedThisTurn": false,
+            "mythStartPerksApplied": true,
+            "soulFurnaceBonus": 1,
+            "handDisplayOrder": [
+              "card_11",
+              "card_30",
+              "card_78"
+            ],
+            "demonFirstStrikeUsed": true
+          }
+        },
+        "rewards": [],
+        "finished": false,
+        "difficulty": "trueMartial",
+        "rollsUsed": 5,
+        "rollsMax": 5,
+        "factionAffinity": {},
+        "trueMartial": true,
+        "trueMartialStyle": "poison",
+        "rulesVersion": "four-difficulty-c9p1",
+        "routeCooldown": false,
+        "bought_greatSpiritJade": true,
+        "pendingPurge": null,
+        "bought_thunderTalisman": true,
+        "trueMartialGuForbiddenTriggers": {
+          "12:1:card_49:guForbiddenArray:guForbidden:enemy_50|enemy_51|enemy_52": true,
+          "12:1:card_49:guForbiddenArray:guForbidden": true,
+          "12:3:card_49:guForbiddenArray:guForbidden:enemy_51|enemy_52": true,
+          "12:3:card_49:guForbiddenArray:guForbidden": true,
+          "13:1:card_49:guForbiddenArray:guForbidden:enemy_54|enemy_55|enemy_56": true,
+          "13:1:card_49:guForbiddenArray:guForbidden": true,
+          "13:5:card_49:guForbiddenArray:guForbidden:enemy_56": true,
+          "13:5:card_49:guForbiddenArray:guForbidden": true,
+          "14:3:card_49:guForbiddenArray:guForbidden:enemy_57|enemy_58|enemy_59": true,
+          "14:3:card_49:guForbiddenArray:guForbidden": true,
+          "14:5:card_49:guForbiddenArray:guForbidden:enemy_59": true,
+          "14:5:card_49:guForbiddenArray:guForbidden": true,
+          "15:3:card_49:guForbiddenArray:guForbidden:enemy_61": true,
+          "15:3:card_49:guForbiddenArray:guForbidden": true,
+          "16:4:card_49:guForbiddenArray:guForbidden:enemy_63|enemy_64|enemy_65": true,
+          "16:4:card_49:guForbiddenArray:guForbidden": true,
+          "16:5:card_62:guForbiddenDetonation:guForbidden:enemy_64|enemy_65": true,
+          "16:5:card_62:guForbiddenDetonation:guForbidden": true,
+          "17:1:card_62:guForbiddenDetonation:guForbidden:enemy_67|enemy_68|enemy_69": true,
+          "17:1:card_62:guForbiddenDetonation:guForbidden": true,
+          "17:4:card_49:guForbiddenArray:guForbidden:enemy_68|enemy_69": true,
+          "17:4:card_49:guForbiddenArray:guForbidden": true,
+          "17:5:card_62:guForbiddenDetonation:guForbidden:enemy_68|enemy_69": true,
+          "17:5:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:1:card_62:guForbiddenDetonation:guForbidden:enemy_71|enemy_72|enemy_73": true,
+          "18:1:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:4:card_62:guForbiddenDetonation:guForbidden:enemy_71|enemy_72|enemy_73": true,
+          "18:4:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:4:card_49:guForbiddenArray:guForbidden:enemy_72|enemy_73": true,
+          "18:4:card_49:guForbiddenArray:guForbidden": true,
+          "19:3:card_62:guForbiddenDetonation:guForbidden:enemy_75|enemy_76|enemy_77": true,
+          "19:3:card_62:guForbiddenDetonation:guForbidden": true,
+          "19:5:card_49:guForbiddenArray:guForbidden:enemy_76|enemy_77": true,
+          "19:5:card_49:guForbiddenArray:guForbidden": true,
+          "20:2:card_62:guForbiddenDetonation:guForbidden:enemy_79": true,
+          "20:2:card_62:guForbiddenDetonation:guForbidden": true,
+          "20:2:card_49:guForbiddenArray:guForbidden:enemy_79": true,
+          "20:2:card_49:guForbiddenArray:guForbidden": true,
+          "20:4:card_62:guForbiddenDetonation:guForbidden:enemy_79": true,
+          "20:4:card_62:guForbiddenDetonation:guForbidden": true,
+          "20:4:card_49:guForbiddenArray:guForbidden:enemy_79": true,
+          "20:4:card_49:guForbiddenArray:guForbidden": true
+        }
+      },
+      "meta": {
+        "soul": 78412,
+        "totalRuns": 2540,
+        "wins": 1410,
+        "lossStreak": 43,
+        "collectedRelics": [
+          "thunderSeal",
+          "jadeRuyi",
+          "ghostLantern",
+          "bloodGourd",
+          "chaosFragment",
+          "nineSkyTribulation",
+          "venomousCauldron",
+          "inverseScaleArmor",
+          "soulFurnace",
+          "cursedMirror",
+          "bloodContract",
+          "turtleShell",
+          "venomScripture",
+          "asuraHeart",
+          "infernoLotus",
+          "poJunLing",
+          "chaosTreasure",
+          "berserkBrand",
+          "chaosBell",
+          "bloodPrisonOath"
+        ],
+        "talents": {
+          "body": 5,
+          "purse": 5,
+          "hand": 3,
+          "bloodGourd": 1
+        },
+        "mythMastery": {
+          "人间": 5,
+          "昆仑": 5,
+          "妖": 5,
+          "幽冥": 5,
+          "山海": 5,
+          "龙宫": 5,
+          "天庭": 5,
+          "洪荒": 5
+        }
+      },
+      "message": "选择下一步行程。"
+    },
+    "view": {
+      "specialGoal": null,
+      "rollsRemaining": 0,
+      "rhythm": {
+        "harvested": [],
+        "kept": [
+          "card_30",
+          "card_78"
+        ],
+        "exchangeCount": 1,
+        "baseEnergy": 6
+      },
+      "phase": "combat",
+      "floor": 21,
+      "turn": 1,
+      "hp": [
+        52,
+        88
+      ],
+      "energy": [
+        2,
+        6
+      ],
+      "block": 5,
+      "gold": 302,
+      "deck": [
+        27,
+        30
+      ],
+      "statusMap": {
+        "curse": 6,
+        "spirit": 3
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "uid": "enemy_80",
+          "name": "真魔",
+          "hp": [
+            316,
+            365
+          ],
+          "block": 0,
+          "selected": true,
+          "statusMap": {
+            "controlTolerance": 2,
+            "poison": 36,
+            "bind": 4,
+            "controlResist": 1
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "attack",
+          "attack": 0
+        },
+        {
+          "index": 1,
+          "uid": "enemy_81",
+          "name": "毒蟒",
+          "hp": [
+            212,
+            212
+          ],
+          "block": 0,
+          "selected": false,
+          "statusMap": {
+            "controlTolerance": 3,
+            "poison": 9,
+            "bind": 3,
+            "controlResist": 2
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "status",
+          "attack": 0
+        },
+        {
+          "index": 2,
+          "uid": "enemy_82",
+          "name": "噬心魔",
+          "hp": [
+            261,
+            261
+          ],
+          "block": 0,
+          "selected": false,
+          "statusMap": {
+            "controlTolerance": 2,
+            "poison": 9,
+            "bind": 3,
+            "controlResist": 2
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "block",
+          "attack": 0
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "uid": "card_11",
+          "id": "guard",
+          "name": "护身咒",
+          "body": "获得 6 点格挡。",
+          "text": "护身咒 获得 6 点格挡。 龟壳",
+          "rarity": "common",
+          "cost": 1,
+          "printedCost": 1,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": false,
+          "retained": false
+        },
+        {
+          "index": 1,
+          "uid": "card_30",
+          "id": "echoBell",
+          "name": "回心铃",
+          "body": "对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整）",
+          "text": "回心铃 对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整） 控制",
+          "rarity": "uncommon",
+          "cost": 2,
+          "printedCost": 2,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": true,
+          "retained": true
+        },
+        {
+          "index": 2,
+          "uid": "card_78",
+          "id": "doomSutra",
+          "name": "劫数留形",
+          "body": "对所有敌人施加 4 层凝滞，并使已有负面状态各增加 4 层。",
+          "text": "劫数留形 对所有敌人施加 4 层凝滞，并使已有负面状态各增加 4 层。 法术",
+          "rarity": "legendary",
+          "cost": 0,
+          "printedCost": 3,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": true,
+          "retained": true
+        }
+      ],
+      "rewards": [],
+      "otherRewards": [],
+      "purge": false,
+      "purgeCards": [],
+      "recovery": false,
+      "recoveryCards": [],
+      "routes": [],
+      "shop": []
+    },
+    "memory": {
+      "number": 49,
+      "gameRunNumber": 2540,
+      "profile": "中毒",
+      "styleId": "poison",
+      "startedAt": "2026-10-16T05:37:34.224Z",
+      "startMeta": {
+        "soul": 78412,
+        "runs": 2539,
+        "wins": 1410
+      },
+      "inputs": 995,
+      "observationInputs": 46,
+      "rewards": {
+        "venomFang": 4,
+        "bloodFang": 1,
+        "furySlash": 1,
+        "echoBell": 3,
+        "guForbiddenBase": 1,
+        "guLockPulse": 1,
+        "guForbiddenArray": 1,
+        "rottenBloodBase": 1,
+        "nineHeavenTribulation": 1,
+        "guForbiddenDetonation": 1,
+        "curseKill": 1,
+        "guPrisonCommand": 1,
+        "doomSutra": 1
+      },
+      "pickedRoles": {
+        "defense": 7,
+        "heal": 1
+      },
+      "visited": {
+        "1": [
+          "main"
+        ],
+        "2": [
+          "side",
+          "main"
+        ],
+        "3": [
+          "main"
+        ],
+        "4": [
+          "main"
+        ],
+        "5": [
+          "main"
+        ],
+        "6": [
+          "main"
+        ],
+        "7": [
+          "main"
+        ],
+        "8": [
+          "main"
+        ],
+        "9": [
+          "shop",
+          "main"
+        ],
+        "10": [
+          "main"
+        ],
+        "11": [
+          "side",
+          "main"
+        ],
+        "12": [
+          "shop",
+          "main"
+        ],
+        "13": [
+          "main"
+        ],
+        "14": [
+          "main"
+        ],
+        "15": [
+          "main"
+        ],
+        "16": [
+          "main"
+        ],
+        "17": [
+          "main"
+        ],
+        "18": [
+          "main"
+        ],
+        "19": [
+          "main"
+        ],
+        "20": [
+          "main"
+        ],
+        "21": [
+          "main"
+        ]
+      },
+      "relicIds": [
+        "bloodGourd",
+        "venomScripture",
+        "bloodContract",
+        "thunderSeal",
+        "soulFurnace"
+      ],
+      "relicNames": [
+        "血葫芦",
+        "万毒真经",
+        "血契",
+        "雷部印",
+        "魂炉"
+      ],
+      "deckCounts": {
+        "poisonBurst": 1,
+        "venomFang": 6,
+        "guard": 1,
+        "echoBell": 3,
+        "furySlash": 1,
+        "centipedeJar": 1,
+        "curseKill": 1,
+        "poisonPowder": 2,
+        "miasma": 1,
+        "rottenBloodBase": 1,
+        "guForbiddenBase": 1,
+        "guLockPulse": 1,
+        "guPrisonCommand": 1,
+        "bloodFang": 1,
+        "guForbiddenArray": 1,
+        "guForbiddenDetonation": 1,
+        "boneDust": 1,
+        "doomSutra": 1,
+        "nineHeavenTribulation": 1
+      },
+      "needsDeckScan": false,
+      "reloadDone": true,
+      "startHP": [
+        109,
+        109
+      ],
+      "rhythmTurn": "21:enemy_80,enemy_81,enemy_82:4",
+      "harvested": [],
+      "baseEnergy": 6,
+      "rerolls": 5,
+      "endedAt": "2026-10-16T05:44:43.699Z",
+      "won": false,
+      "ending": "残魂归来\n此行暂歇，再续前路\n本局：真武模式\n中毒起手 · 当前牌组：中毒\n\n你倒在山道上，残箓化作微光。\n\n层数\n21/25\n生命\n0/88\n牌组\n27\n遗物\n5\n入门难度\n正常难度\n困难难度\n真武模式\n清除存档",
+      "finalMeta": {
+        "soul": 78454,
+        "runs": 2540,
+        "wins": 1410
+      },
+      "finalHP": [
+        0,
+        88
+      ],
+      "finalFloor": 21,
+      "viewport": {
+        "height": 884,
+        "scrollWidth": 1290,
+        "width": 1290
+      },
+      "screenshot": "049-ending.png",
+      "replay": "049-replay.json",
+      "replayCommands": 956
+    },
+    "options": {
+      "c8": true,
+      "c8p1": true,
+      "rulesVersion": "four-difficulty-c9p1",
+      "draftMode": "generous",
+      "styleCommitment": false,
+      "difficulty": "trueMartial",
+      "profile": "poison",
+      "mode": "costAware",
+      "mature": true
+    },
+    "source": {
+      "run": 49,
+      "command": 937
+    }
+  },
+  {
+    "state": {
+      "phase": "combat",
+      "run": {
+        "seed": 3965895615,
+        "nextUid": 82,
+        "floor": 21,
+        "goal": {
+          "targetMinutes": "20-25",
+          "main": {
+            "id": "defeatFinalBoss",
+            "title": "击败关底 Boss",
+            "text": "在 25 层击败虚渊主宰。"
+          },
+          "special": {
+            "id": "completeXuanlu",
+            "title": "补全玄箓",
+            "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+            "requiredFragments": 2,
+            "chance": 10,
+            "active": false,
+            "fragments": 0,
+            "startingRelics": []
+          },
+          "completedBy": null
+        },
+        "nodeChoices": [],
+        "currentNode": {
+          "id": "main_21",
+          "type": "main",
+          "tier": 5,
+          "title": "主线 21/25",
+          "text": "问武 的主线战斗，推进通关进度。",
+          "rewardText": "卡牌奖励",
+          "rewardKind": "normal"
+        },
+        "archetypeAffinity": {
+          "physical": 3,
+          "spell": 10,
+          "bleed": 11,
+          "shell": 0,
+          "poison": 51,
+          "control": 47
+        },
+        "mythMastery": {
+          "人间": 5,
+          "昆仑": 5,
+          "妖": 5,
+          "幽冥": 5,
+          "山海": 5,
+          "龙宫": 5,
+          "天庭": 5,
+          "洪荒": 5
+        },
+        "mythStats": {
+          "plays": {
+            "山海": 452.1,
+            "人间": 20,
+            "昆仑": 52.9,
+            "幽冥": 11.2,
+            "天庭": 22.8,
+            "洪荒": 4.5
+          },
+          "lastAward": null
+        },
+        "lossStreak": 43,
+        "completedSideTiers": {
+          "1": 1,
+          "3": 1
+        },
+        "finalSideCompleted": false,
+        "shopTiers": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "visitedShopTiers": [
+          2,
+          3
+        ],
+        "finalShopVisited": false,
+        "shopStock": [],
+        "pendingChoice": null,
+        "guaranteedNextHand": [],
+        "retainedHand": [],
+        "lastGoldDrop": 30,
+        "hp": 52,
+        "maxHp": 88,
+        "gold": 302,
+        "energy": 6,
+        "maxEnergy": 5,
+        "handLimit": 10,
+        "deckLimit": 30,
+        "deck": [
+          {
+            "uid": "card_3",
+            "cardId": "poisonPowder"
+          },
+          {
+            "uid": "card_4",
+            "cardId": "poisonPowder"
+          },
+          {
+            "uid": "card_5",
+            "cardId": "miasma"
+          },
+          {
+            "uid": "card_6",
+            "cardId": "centipedeJar"
+          },
+          {
+            "uid": "card_7",
+            "cardId": "poisonBurst"
+          },
+          {
+            "uid": "card_8",
+            "cardId": "boneDust"
+          },
+          {
+            "uid": "card_9",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_10",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_11",
+            "cardId": "guard"
+          },
+          {
+            "uid": "card_14",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_19",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_22",
+            "cardId": "bloodFang"
+          },
+          {
+            "uid": "card_25",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_27",
+            "cardId": "furySlash"
+          },
+          {
+            "uid": "card_30",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_33",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_36",
+            "cardId": "venomFang"
+          },
+          {
+            "uid": "card_40",
+            "cardId": "guForbiddenBase",
+            "acquiredFloor": 9
+          },
+          {
+            "uid": "card_42",
+            "cardId": "guLockPulse",
+            "acquiredFloor": 10
+          },
+          {
+            "uid": "card_49",
+            "cardId": "guForbiddenArray",
+            "acquiredFloor": 11
+          },
+          {
+            "uid": "card_53",
+            "cardId": "rottenBloodBase",
+            "acquiredFloor": 12
+          },
+          {
+            "uid": "card_60",
+            "cardId": "nineHeavenTribulation"
+          },
+          {
+            "uid": "card_62",
+            "cardId": "guForbiddenDetonation",
+            "acquiredFloor": 15
+          },
+          {
+            "uid": "card_66",
+            "cardId": "curseKill"
+          },
+          {
+            "uid": "card_70",
+            "cardId": "echoBell"
+          },
+          {
+            "uid": "card_74",
+            "cardId": "guPrisonCommand",
+            "acquiredFloor": 18
+          },
+          {
+            "uid": "card_78",
+            "cardId": "doomSutra"
+          }
+        ],
+        "relics": [
+          "venomScripture",
+          "bloodGourd",
+          "bloodContract",
+          "thunderSeal",
+          "soulFurnace"
+        ],
+        "statuses": [
+          {
+            "id": "curse",
+            "stacks": 5,
+            "fresh": 0
+          },
+          {
+            "id": "spirit",
+            "stacks": 3,
+            "fresh": 0
+          }
+        ],
+        "combat": {
+          "turn": 2,
+          "enemies": [
+            {
+              "uid": "enemy_80",
+              "enemyId": "trueDemon",
+              "name": "真魔",
+              "hp": 241,
+              "maxHp": 365,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 46,
+                  "fresh": 46
+                },
+                {
+                  "id": "bind",
+                  "stacks": 3,
+                  "fresh": 3
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 2,
+                  "fresh": 2
+                }
+              ],
+              "intent": {
+                "type": "attack",
+                "value": 26,
+                "text": "灭道 26"
+              },
+              "formationSlot": 0,
+              "controlSkipStreak": 1
+            },
+            {
+              "uid": "enemy_81",
+              "enemyId": "venomSerpent",
+              "name": "毒蟒",
+              "hp": 191,
+              "maxHp": 212,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 8,
+                  "fresh": 8
+                },
+                {
+                  "id": "bind",
+                  "stacks": 2,
+                  "fresh": 2
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 2,
+                  "fresh": 2
+                }
+              ],
+              "intent": {
+                "type": "status",
+                "status": "poison",
+                "stacks": 3,
+                "text": "剧毒 3"
+              },
+              "formationSlot": 1,
+              "controlSkipStreak": 1
+            },
+            {
+              "uid": "enemy_82",
+              "enemyId": "mindEater",
+              "name": "噬心魔",
+              "hp": 250,
+              "maxHp": 261,
+              "block": 0,
+              "statuses": [
+                {
+                  "id": "poison",
+                  "stacks": 8,
+                  "fresh": 8
+                },
+                {
+                  "id": "bind",
+                  "stacks": 2,
+                  "fresh": 2
+                },
+                {
+                  "id": "controlResist",
+                  "stacks": 2,
+                  "fresh": 2
+                }
+              ],
+              "intent": {
+                "type": "attack",
+                "value": 13,
+                "text": "噬心 13"
+              },
+              "formationSlot": 2
+            }
+          ],
+          "hand": [
+            {
+              "uid": "card_30",
+              "cardId": "echoBell"
+            },
+            {
+              "uid": "card_78",
+              "cardId": "doomSutra"
+            },
+            {
+              "uid": "card_33",
+              "cardId": "echoBell"
+            },
+            {
+              "uid": "card_53",
+              "cardId": "rottenBloodBase",
+              "acquiredFloor": 12
+            },
+            {
+              "uid": "card_14",
+              "cardId": "venomFang"
+            }
+          ],
+          "drawPile": [
+            {
+              "uid": "card_36",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_60",
+              "cardId": "nineHeavenTribulation"
+            },
+            {
+              "uid": "card_25",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_62",
+              "cardId": "guForbiddenDetonation",
+              "acquiredFloor": 15
+            },
+            {
+              "uid": "card_7",
+              "cardId": "poisonBurst"
+            },
+            {
+              "uid": "card_9",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_27",
+              "cardId": "furySlash"
+            },
+            {
+              "uid": "card_8",
+              "cardId": "boneDust"
+            },
+            {
+              "uid": "card_49",
+              "cardId": "guForbiddenArray",
+              "acquiredFloor": 11
+            },
+            {
+              "uid": "card_6",
+              "cardId": "centipedeJar"
+            },
+            {
+              "uid": "card_5",
+              "cardId": "miasma"
+            },
+            {
+              "uid": "card_19",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_40",
+              "cardId": "guForbiddenBase",
+              "acquiredFloor": 9
+            },
+            {
+              "uid": "card_22",
+              "cardId": "bloodFang"
+            },
+            {
+              "uid": "card_70",
+              "cardId": "echoBell"
+            }
+          ],
+          "discardPile": [
+            {
+              "uid": "card_74",
+              "cardId": "guPrisonCommand",
+              "acquiredFloor": 18
+            },
+            {
+              "uid": "card_66",
+              "cardId": "curseKill"
+            },
+            {
+              "uid": "card_42",
+              "cardId": "guLockPulse",
+              "acquiredFloor": 10
+            },
+            {
+              "uid": "card_3",
+              "cardId": "poisonPowder"
+            },
+            {
+              "uid": "card_11",
+              "cardId": "guard"
+            },
+            {
+              "uid": "card_10",
+              "cardId": "venomFang"
+            },
+            {
+              "uid": "card_4",
+              "cardId": "poisonPowder"
+            }
+          ],
+          "block": 4,
+          "log": [
+            "主线 21/25，妖气逼近。",
+            "天庭箓印满级：开局灵气 +3。",
+            "山海箓印满级：开局格挡 +5。",
+            "第 1 回合开始。",
+            "万毒真经：最前方敌人获得8层毒瘴，其他目标需要卡牌铺毒。",
+            "魂炉点燃，本场能量上限 +1，但炽焰灼身，失去 8 点生命。",
+            "你打出 蛊狱敕令。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 9。",
+            "毒蟒 获得 毒瘴 9。",
+            "噬心魔 获得 毒瘴 9。",
+            "真魔 获得 禁锢 3。",
+            "毒蟒 获得 禁锢 3。",
+            "噬心魔 获得 禁锢 3。",
+            "获得 1 点能量。",
+            "你打出 咒杀术。",
+            "幽冥箓印 5 生效。",
+            "控势咒杀，追击受控目标额外 17 点伤害。",
+            "妖箓印满级：首击追加 12 点伤害。",
+            "雷部印 追加 4 点雷伤。",
+            "对 真魔 造成 49 点伤害。",
+            "你打出 蛊锁生瘴。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 8。",
+            "真魔 凭定力抵消 2 层控制。",
+            "真魔 获得 禁锢 1。",
+            "抽 1 张牌。",
+            "你打出 毒粉。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 11。",
+            "收手：保留 2 张，其余进入弃牌堆；蓄能 1，仅供下一回合。",
+            "敌人行动。",
+            "真魔 被禁锢封住攻击和术法，空过了这一回合。",
+            "毒蟒 被禁锢封住攻击和术法，空过了这一回合。",
+            "噬心魔 被禁锢压住攻势，但仍获得 10 点格挡。",
+            "万毒真经生效，毒瘴伤害翻倍。",
+            "真魔 受到 毒瘴 75 点伤害。",
+            "万毒真经生效，毒瘴伤害翻倍。",
+            "毒蟒 受到 毒瘴 21 点伤害。",
+            "万毒真经生效，毒瘴伤害翻倍。",
+            "噬心魔 受到 毒瘴 11 点伤害，格挡抵消 10 点。",
+            "临时状态随回合流逝减少。",
+            "格挡自然衰减 1。",
+            "第 2 回合开始。",
+            "主动弃置 毒牙，抽 1 张牌。",
+            "你打出 毒粉。",
+            "山海箓印 5 生效。",
+            "真魔 获得 毒瘴 11。"
+          ],
+          "flags": {
+            "trueMartialFormation": {
+              "stage": "final",
+              "pressure": 0,
+              "anchorUid": null,
+              "triggeredTurns": [
+                1
+              ],
+              "id": "voidDomain",
+              "name": "虚渊领域"
+            },
+            "reshufflesThisTurn": 0,
+            "energyBankBonus": 1,
+            "bankedEnergy": 0,
+            "exchangeReplacementUids": [
+              "card_14"
+            ],
+            "retainedCardUids": [
+              "card_53",
+              "card_78"
+            ],
+            "exchangedCardUids": [
+              "card_10"
+            ],
+            "bloodHarvestTargets": [],
+            "thunderSealUsed": false,
+            "discardedThisTurn": false,
+            "mythStartPerksApplied": true,
+            "soulFurnaceBonus": 1,
+            "handDisplayOrder": [
+              "card_14",
+              "card_33",
+              "card_53",
+              "card_30",
+              "card_78"
+            ],
+            "demonFirstStrikeUsed": true
+          }
+        },
+        "rewards": [],
+        "finished": false,
+        "difficulty": "trueMartial",
+        "rollsUsed": 5,
+        "rollsMax": 5,
+        "factionAffinity": {},
+        "trueMartial": true,
+        "trueMartialStyle": "poison",
+        "rulesVersion": "four-difficulty-c9p1",
+        "routeCooldown": false,
+        "bought_greatSpiritJade": true,
+        "pendingPurge": null,
+        "bought_thunderTalisman": true,
+        "trueMartialGuForbiddenTriggers": {
+          "12:1:card_49:guForbiddenArray:guForbidden:enemy_50|enemy_51|enemy_52": true,
+          "12:1:card_49:guForbiddenArray:guForbidden": true,
+          "12:3:card_49:guForbiddenArray:guForbidden:enemy_51|enemy_52": true,
+          "12:3:card_49:guForbiddenArray:guForbidden": true,
+          "13:1:card_49:guForbiddenArray:guForbidden:enemy_54|enemy_55|enemy_56": true,
+          "13:1:card_49:guForbiddenArray:guForbidden": true,
+          "13:5:card_49:guForbiddenArray:guForbidden:enemy_56": true,
+          "13:5:card_49:guForbiddenArray:guForbidden": true,
+          "14:3:card_49:guForbiddenArray:guForbidden:enemy_57|enemy_58|enemy_59": true,
+          "14:3:card_49:guForbiddenArray:guForbidden": true,
+          "14:5:card_49:guForbiddenArray:guForbidden:enemy_59": true,
+          "14:5:card_49:guForbiddenArray:guForbidden": true,
+          "15:3:card_49:guForbiddenArray:guForbidden:enemy_61": true,
+          "15:3:card_49:guForbiddenArray:guForbidden": true,
+          "16:4:card_49:guForbiddenArray:guForbidden:enemy_63|enemy_64|enemy_65": true,
+          "16:4:card_49:guForbiddenArray:guForbidden": true,
+          "16:5:card_62:guForbiddenDetonation:guForbidden:enemy_64|enemy_65": true,
+          "16:5:card_62:guForbiddenDetonation:guForbidden": true,
+          "17:1:card_62:guForbiddenDetonation:guForbidden:enemy_67|enemy_68|enemy_69": true,
+          "17:1:card_62:guForbiddenDetonation:guForbidden": true,
+          "17:4:card_49:guForbiddenArray:guForbidden:enemy_68|enemy_69": true,
+          "17:4:card_49:guForbiddenArray:guForbidden": true,
+          "17:5:card_62:guForbiddenDetonation:guForbidden:enemy_68|enemy_69": true,
+          "17:5:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:1:card_62:guForbiddenDetonation:guForbidden:enemy_71|enemy_72|enemy_73": true,
+          "18:1:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:4:card_62:guForbiddenDetonation:guForbidden:enemy_71|enemy_72|enemy_73": true,
+          "18:4:card_62:guForbiddenDetonation:guForbidden": true,
+          "18:4:card_49:guForbiddenArray:guForbidden:enemy_72|enemy_73": true,
+          "18:4:card_49:guForbiddenArray:guForbidden": true,
+          "19:3:card_62:guForbiddenDetonation:guForbidden:enemy_75|enemy_76|enemy_77": true,
+          "19:3:card_62:guForbiddenDetonation:guForbidden": true,
+          "19:5:card_49:guForbiddenArray:guForbidden:enemy_76|enemy_77": true,
+          "19:5:card_49:guForbiddenArray:guForbidden": true,
+          "20:2:card_62:guForbiddenDetonation:guForbidden:enemy_79": true,
+          "20:2:card_62:guForbiddenDetonation:guForbidden": true,
+          "20:2:card_49:guForbiddenArray:guForbidden:enemy_79": true,
+          "20:2:card_49:guForbiddenArray:guForbidden": true,
+          "20:4:card_62:guForbiddenDetonation:guForbidden:enemy_79": true,
+          "20:4:card_62:guForbiddenDetonation:guForbidden": true,
+          "20:4:card_49:guForbiddenArray:guForbidden:enemy_79": true,
+          "20:4:card_49:guForbiddenArray:guForbidden": true
+        }
+      },
+      "meta": {
+        "soul": 78412,
+        "totalRuns": 2540,
+        "wins": 1410,
+        "lossStreak": 43,
+        "collectedRelics": [
+          "thunderSeal",
+          "jadeRuyi",
+          "ghostLantern",
+          "bloodGourd",
+          "chaosFragment",
+          "nineSkyTribulation",
+          "venomousCauldron",
+          "inverseScaleArmor",
+          "soulFurnace",
+          "cursedMirror",
+          "bloodContract",
+          "turtleShell",
+          "venomScripture",
+          "asuraHeart",
+          "infernoLotus",
+          "poJunLing",
+          "chaosTreasure",
+          "berserkBrand",
+          "chaosBell",
+          "bloodPrisonOath"
+        ],
+        "talents": {
+          "body": 5,
+          "purse": 5,
+          "hand": 3,
+          "bloodGourd": 1
+        },
+        "mythMastery": {
+          "人间": 5,
+          "昆仑": 5,
+          "妖": 5,
+          "幽冥": 5,
+          "山海": 5,
+          "龙宫": 5,
+          "天庭": 5,
+          "洪荒": 5
+        }
+      },
+      "message": "选择下一步行程。"
+    },
+    "view": {
+      "specialGoal": null,
+      "rollsRemaining": 0,
+      "rhythm": {
+        "harvested": [],
+        "kept": [
+          "card_53",
+          "card_78"
+        ],
+        "exchangeCount": 2,
+        "baseEnergy": 6
+      },
+      "phase": "combat",
+      "floor": 21,
+      "turn": 2,
+      "hp": [
+        52,
+        88
+      ],
+      "energy": [
+        6,
+        7
+      ],
+      "block": 4,
+      "gold": 302,
+      "deck": [
+        27,
+        30
+      ],
+      "statusMap": {
+        "curse": 5,
+        "spirit": 3
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "uid": "enemy_80",
+          "name": "真魔",
+          "hp": [
+            241,
+            365
+          ],
+          "block": 0,
+          "selected": true,
+          "statusMap": {
+            "controlTolerance": 1,
+            "poison": 46,
+            "bind": 3,
+            "controlResist": 2
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "attack",
+          "attack": 0
+        },
+        {
+          "index": 1,
+          "uid": "enemy_81",
+          "name": "毒蟒",
+          "hp": [
+            191,
+            212
+          ],
+          "block": 0,
+          "selected": false,
+          "statusMap": {
+            "controlTolerance": 2,
+            "poison": 8,
+            "bind": 2,
+            "controlResist": 2
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "status",
+          "attack": 0
+        },
+        {
+          "index": 2,
+          "uid": "enemy_82",
+          "name": "噬心魔",
+          "hp": [
+            250,
+            261
+          ],
+          "block": 0,
+          "selected": false,
+          "statusMap": {
+            "controlTolerance": 2,
+            "poison": 8,
+            "bind": 2,
+            "controlResist": 2
+          },
+          "anchor": false,
+          "followup": null,
+          "intentType": "attack",
+          "attack": 0
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "uid": "card_14",
+          "id": "venomFang",
+          "name": "毒牙",
+          "body": "目标有至少6层毒瘴时：消耗6层毒瘴，获得9点格挡，不再补毒。否则：只施加6层毒瘴，不获得格挡。两种效果择一，凝滞不免耗。真武专属。",
+          "text": "毒牙 目标有至少6层毒瘴时：消耗6层毒瘴，获得9点格挡，不再补毒。否则：只施加6层毒瘴，不获得格挡。两种效果择一，凝滞不免耗。真武专属。 中毒",
+          "rarity": "common",
+          "cost": 1,
+          "printedCost": 1,
+          "boost": 5,
+          "disabled": false,
+          "discard": false,
+          "retain": false,
+          "retained": false
+        },
+        {
+          "index": 1,
+          "uid": "card_33",
+          "id": "echoBell",
+          "name": "回心铃",
+          "body": "对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整）",
+          "text": "回心铃 对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整） 控制",
+          "rarity": "uncommon",
+          "cost": 2,
+          "printedCost": 2,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": false,
+          "retained": false
+        },
+        {
+          "index": 2,
+          "uid": "card_53",
+          "id": "rottenBloodBase",
+          "name": "腐血引",
+          "body": "【真武双合流·入门】毒血互催，持续伤害和续航。施加 4 层流血和 4 层毒瘴。",
+          "text": "腐血引 【真武双合流·入门】毒血互催，持续伤害和续航。施加 4 层流血和 4 层毒瘴。 流血 流血 中毒",
+          "rarity": "uncommon",
+          "cost": 1,
+          "printedCost": 1,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": true,
+          "retained": true
+        },
+        {
+          "index": 3,
+          "uid": "card_30",
+          "id": "echoBell",
+          "name": "回心铃",
+          "body": "对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整）",
+          "text": "回心铃 对所有敌人施加 1 层禁锢，获得 6 点格挡。（真武调整） 控制",
+          "rarity": "uncommon",
+          "cost": 2,
+          "printedCost": 2,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": false,
+          "retained": false
+        },
+        {
+          "index": 4,
+          "uid": "card_78",
+          "id": "doomSutra",
+          "name": "劫数留形",
+          "body": "对所有敌人施加 4 层凝滞，并使已有负面状态各增加 4 层。",
+          "text": "劫数留形 对所有敌人施加 4 层凝滞，并使已有负面状态各增加 4 层。 法术",
+          "rarity": "legendary",
+          "cost": 0,
+          "printedCost": 3,
+          "boost": 5,
+          "disabled": false,
+          "discard": true,
+          "retain": true,
+          "retained": true
+        }
+      ],
+      "rewards": [],
+      "otherRewards": [],
+      "purge": false,
+      "purgeCards": [],
+      "recovery": false,
+      "recoveryCards": [],
+      "routes": [],
+      "shop": []
+    },
+    "memory": {
+      "number": 49,
+      "gameRunNumber": 2540,
+      "profile": "中毒",
+      "styleId": "poison",
+      "startedAt": "2026-10-16T05:37:34.224Z",
+      "startMeta": {
+        "soul": 78412,
+        "runs": 2539,
+        "wins": 1410
+      },
+      "inputs": 995,
+      "observationInputs": 46,
+      "rewards": {
+        "venomFang": 4,
+        "bloodFang": 1,
+        "furySlash": 1,
+        "echoBell": 3,
+        "guForbiddenBase": 1,
+        "guLockPulse": 1,
+        "guForbiddenArray": 1,
+        "rottenBloodBase": 1,
+        "nineHeavenTribulation": 1,
+        "guForbiddenDetonation": 1,
+        "curseKill": 1,
+        "guPrisonCommand": 1,
+        "doomSutra": 1
+      },
+      "pickedRoles": {
+        "defense": 7,
+        "heal": 1
+      },
+      "visited": {
+        "1": [
+          "main"
+        ],
+        "2": [
+          "side",
+          "main"
+        ],
+        "3": [
+          "main"
+        ],
+        "4": [
+          "main"
+        ],
+        "5": [
+          "main"
+        ],
+        "6": [
+          "main"
+        ],
+        "7": [
+          "main"
+        ],
+        "8": [
+          "main"
+        ],
+        "9": [
+          "shop",
+          "main"
+        ],
+        "10": [
+          "main"
+        ],
+        "11": [
+          "side",
+          "main"
+        ],
+        "12": [
+          "shop",
+          "main"
+        ],
+        "13": [
+          "main"
+        ],
+        "14": [
+          "main"
+        ],
+        "15": [
+          "main"
+        ],
+        "16": [
+          "main"
+        ],
+        "17": [
+          "main"
+        ],
+        "18": [
+          "main"
+        ],
+        "19": [
+          "main"
+        ],
+        "20": [
+          "main"
+        ],
+        "21": [
+          "main"
+        ]
+      },
+      "relicIds": [
+        "bloodGourd",
+        "venomScripture",
+        "bloodContract",
+        "thunderSeal",
+        "soulFurnace"
+      ],
+      "relicNames": [
+        "血葫芦",
+        "万毒真经",
+        "血契",
+        "雷部印",
+        "魂炉"
+      ],
+      "deckCounts": {
+        "poisonBurst": 1,
+        "venomFang": 6,
+        "guard": 1,
+        "echoBell": 3,
+        "furySlash": 1,
+        "centipedeJar": 1,
+        "curseKill": 1,
+        "poisonPowder": 2,
+        "miasma": 1,
+        "rottenBloodBase": 1,
+        "guForbiddenBase": 1,
+        "guLockPulse": 1,
+        "guPrisonCommand": 1,
+        "bloodFang": 1,
+        "guForbiddenArray": 1,
+        "guForbiddenDetonation": 1,
+        "boneDust": 1,
+        "doomSutra": 1,
+        "nineHeavenTribulation": 1
+      },
+      "needsDeckScan": false,
+      "reloadDone": true,
+      "startHP": [
+        109,
+        109
+      ],
+      "rhythmTurn": "21:enemy_80,enemy_81,enemy_82:4",
+      "harvested": [],
+      "baseEnergy": 6,
+      "rerolls": 5,
+      "endedAt": "2026-10-16T05:44:43.699Z",
+      "won": false,
+      "ending": "残魂归来\n此行暂歇，再续前路\n本局：真武模式\n中毒起手 · 当前牌组：中毒\n\n你倒在山道上，残箓化作微光。\n\n层数\n21/25\n生命\n0/88\n牌组\n27\n遗物\n5\n入门难度\n正常难度\n困难难度\n真武模式\n清除存档",
+      "finalMeta": {
+        "soul": 78454,
+        "runs": 2540,
+        "wins": 1410
+      },
+      "finalHP": [
+        0,
+        88
+      ],
+      "finalFloor": 21,
+      "viewport": {
+        "height": 884,
+        "scrollWidth": 1290,
+        "width": 1290
+      },
+      "screenshot": "049-ending.png",
+      "replay": "049-replay.json",
+      "replayCommands": 956
+    },
+    "options": {
+      "c8": true,
+      "c8p1": true,
+      "rulesVersion": "four-difficulty-c9p1",
+      "draftMode": "generous",
+      "styleCommitment": false,
+      "difficulty": "trueMartial",
+      "profile": "poison",
+      "mode": "costAware",
+      "mature": true
+    },
+    "source": {
+      "run": 49,
+      "command": 942
+    }
+  }
+]

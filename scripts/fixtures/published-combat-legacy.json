@@ -1,0 +1,245 @@
+{
+  "phase": "combat",
+  "run": {
+    "seed": 621485290,
+    "nextUid": 12,
+    "floor": 1,
+    "goal": {
+      "targetMinutes": "20-25",
+      "main": {
+        "id": "defeatFinalBoss",
+        "title": "击败关底 Boss",
+        "text": "在 18 层击败黑山老妖。"
+      },
+      "special": {
+        "id": "completeXuanlu",
+        "title": "补全玄箓",
+        "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+        "requiredFragments": 2,
+        "chance": 10,
+        "active": false,
+        "fragments": 0,
+        "startingRelics": []
+      },
+      "completedBy": null
+    },
+    "nodeChoices": [],
+    "currentNode": {
+      "id": "main_1",
+      "type": "main",
+      "tier": 1,
+      "title": "主线 1/18",
+      "text": "山门外 的主线战斗，推进通关进度。",
+      "rewardText": "卡牌奖励",
+      "rewardKind": "normal"
+    },
+    "archetypeAffinity": {
+      "physical": 0,
+      "spell": 0,
+      "bleed": 0,
+      "shell": 0,
+      "poison": 0,
+      "control": 0
+    },
+    "mythMastery": {
+      "人间": 0,
+      "昆仑": 0,
+      "妖": 0,
+      "幽冥": 0,
+      "山海": 0,
+      "龙宫": 0,
+      "天庭": 0,
+      "洪荒": 0
+    },
+    "mythStats": {
+      "plays": {},
+      "lastAward": null
+    },
+    "lossStreak": 0,
+    "completedSideTiers": {},
+    "finalSideCompleted": false,
+    "shopTiers": [
+      1,
+      2,
+      3
+    ],
+    "visitedShopTiers": [],
+    "finalShopVisited": false,
+    "shopStock": [],
+    "pendingChoice": null,
+    "guaranteedNextHand": [],
+    "retainedHand": [],
+    "lastGoldDrop": 0,
+    "hp": 72,
+    "maxHp": 72,
+    "gold": 0,
+    "energy": 3,
+    "maxEnergy": 3,
+    "handLimit": 5,
+    "deckLimit": 30,
+    "deck": [
+      {
+        "uid": "card_1",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_2",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_3",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_4",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_5",
+        "cardId": "strike"
+      },
+      {
+        "uid": "card_6",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_7",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_8",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_9",
+        "cardId": "guard"
+      },
+      {
+        "uid": "card_10",
+        "cardId": "meditate"
+      }
+    ],
+    "relics": [],
+    "statuses": [],
+    "combat": {
+      "turn": 1,
+      "enemies": [
+        {
+          "uid": "enemy_11",
+          "enemyId": "foxYao",
+          "name": "狐妖",
+          "hp": 26,
+          "maxHp": 26,
+          "block": 0,
+          "statuses": [],
+          "intent": {
+            "type": "status",
+            "status": "burn",
+            "stacks": 3,
+            "text": "狐火 3"
+          }
+        },
+        {
+          "uid": "enemy_12",
+          "enemyId": "waterGhost",
+          "name": "水鬼",
+          "hp": 28,
+          "maxHp": 28,
+          "block": 0,
+          "statuses": [],
+          "intent": {
+            "type": "attack",
+            "value": 6,
+            "text": "拖拽 6"
+          }
+        }
+      ],
+      "hand": [
+        {
+          "uid": "card_8",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_4",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_9",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_1",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_7",
+          "cardId": "guard"
+        }
+      ],
+      "drawPile": [
+        {
+          "uid": "card_5",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_6",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_3",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_2",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_10",
+          "cardId": "meditate"
+        }
+      ],
+      "discardPile": [],
+      "block": 6,
+      "log": [
+        "主线 1/18，妖气逼近。",
+        "第 1 回合开始。",
+        "行旅符微光护身，获得 6 点格挡。"
+      ],
+      "flags": {
+        "thunderSealUsed": false,
+        "discardedThisTurn": false,
+        "mythStartPerksApplied": true,
+        "travelBlessingApplied": true
+      }
+    },
+    "rewards": [],
+    "finished": false,
+    "difficulty": "beginner",
+    "rollsUsed": 0,
+    "rollsMax": 3,
+    "routeCooldown": false
+  },
+  "meta": {
+    "soul": 0,
+    "totalRuns": 1,
+    "wins": 0,
+    "lossStreak": 0,
+    "talents": {
+      "body": 0,
+      "purse": 0,
+      "hand": 0,
+      "bloodGourd": 0
+    },
+    "mythMastery": {
+      "人间": 0,
+      "昆仑": 0,
+      "妖": 0,
+      "幽冥": 0,
+      "山海": 0,
+      "龙宫": 0,
+      "天庭": 0,
+      "洪荒": 0
+    }
+  },
+  "message": "选择下一步行程。"
+}

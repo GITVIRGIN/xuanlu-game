@@ -41,6 +41,7 @@ export function migrateMeta(meta = {}) {
   next.totalRuns = next.totalRuns ?? 0;
   next.wins = next.wins ?? 0;
   next.lossStreak = next.lossStreak ?? 0;
+  next.collectedRelics = next.collectedRelics ?? [];
   next.talents = next.talents ?? {};
   migrateMythMastery(next);
 
@@ -52,7 +53,8 @@ export function migrateMeta(meta = {}) {
 }
 
 export function talentLevel(meta, talentId) {
-  return migrateMeta(meta).talents[talentId] ?? 0;
+  // Selectors must not migrate/write the snapshot while a view is rendering.
+  return meta?.talents?.[talentId] ?? 0;
 }
 
 export function talentCost(definition, level) {

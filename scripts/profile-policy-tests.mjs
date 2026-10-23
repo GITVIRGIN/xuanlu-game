@@ -1,0 +1,14 @@
+import test from'node:test';import assert from'node:assert/strict';import{createProfilePolicy}from'./profile-policy.mjs';
+const p=createProfilePolicy({difficulty:'regular',profile:'physical',mature:false});
+const view={hp:[60,100],energy:[3,3],statusMap:{},block:0,hand:[],deck:[10,30],floor:12,enemies:[]};
+const target={uid:'enemy',hp:[44,100],block:100,statusMap:{},attack:12};
+test('two-hit text without the word consecutive counts both hits',()=>{const c={id:'armyBreaker',body:'造成 20 点伤害两次，施加 4 层诅咒。',text:'物理',cost:2,boost:0};assert.equal(p.facts(c).hits,2);assert.equal(p.estimate(c,view,target).damage,40);});
+test('45 percent inclusive execute is valued as lethal through block',()=>{const c={id:'xingtianCleave',body:'若目标生命不高于 45%，无视格挡斩杀；否则造成 36 点伤害。',text:'物理',cost:3,boost:0};assert.equal(p.estimate(c,view,{...target,hp:[45,100]}).damage,145);assert.equal(p.estimate(c,view,{...target,hp:[46,100]}).damage,36);});
+test('ordinary tribulation is valued at the displayed 60 damage',()=>{const c={id:'attractThunder',body:'施加 5 层雷痕，获得 1 点灵气。',text:'法术',cost:0,boost:0};assert.equal(p.estimate(c,view,{...target,statusMap:{thunderMark:3}}).damage,60);});
+test('victory quotas and future information cannot change a decision',()=>{const c={id:'chainBlade',uid:'c1',index:0,body:'连续造成 8 点伤害两次。',text:'物理',cost:1,boost:0};const v={...view,phase:'combat',turn:1,enemies:[{...target,index:0,selected:true}],hand:[c]};const a=createProfilePolicy({difficulty:'regular',profile:'physical'}),b=createProfilePolicy({difficulty:'regular',profile:'physical'});assert.deepEqual(a.decide(v),b.decide({...v,seed:999,nextDraws:['win'],wins:99,targetWins:2}));});
+test('C8P7 blood oath values its newly applied stacks before its siphon, rather than reading one point as the entire heal',()=>{const b=createProfilePolicy({difficulty:'regular',profile:'bleed',mature:true,rulesVersion:'four-difficulty-c8p7'});const c={id:'bloodOath',body:'失去 3 点生命。施加 7 层流血，然后每 2 层目标流血回复 1 点生命，再造成 9 点伤害。',text:'流血',cost:1,boost:5};const e={...target,statusMap:{bleed:9}};assert.equal(b.facts(c).siphon,true);assert.equal(b.estimate(c,view,e).heal,14);b.memory.relicNames.push('修罗心');assert.equal(b.estimate(c,view,e).heal,28);});
+test('exchange happens before spending energy and protects a full-energy recovery card',()=>{
+ const p=createProfilePolicy({difficulty:'regular',profile:'physical',mature:false}),c=(id,index,body,cost,disabled=false)=>({id,uid:'c'+index,index,body,text:body,cost,printedCost:cost,boost:0,disabled,discard:true});
+ const v={...view,phase:'combat',turn:1,enemies:[{...target,hp:[300,300],block:0,index:0,selected:true}],hand:[c('meditate',0,'回复 1 点能量。能量已满时无法打出。',0,true),c('strike',1,'造成 7 点伤害。',1),c('guard',2,'获得 6 点格挡。',1),c('heavySlash',3,'造成 22 点伤害。',2),c('yellowCharm',4,'造成 5 点伤害。',1)]};
+ const d=p.decide(v);assert.equal(d.kind,'discard');assert.notEqual(d.card.id,'meditate');assert.equal(d.reason,'exchange-before-spending-energy');
+});

@@ -1,0 +1,342 @@
+{
+  "source": {
+    "witness": "earned-baseline/witnesses/first-unlock-trueMartial-styleAware-main-spell-18.json",
+    "command": 156,
+    "floor": 23,
+    "mode": "trueMartial",
+    "card": "triggerThreeCalamityTribulation",
+    "goldDelta": 0,
+    "message": "选择下一步行程。"
+  },
+  "initialState": {
+    "phase": "reward",
+    "run": {
+      "seed": 2991428922,
+      "nextUid": 72,
+      "floor": 22,
+      "goal": {
+        "targetMinutes": "20-25",
+        "main": {
+          "id": "defeatFinalBoss",
+          "title": "击败关底 Boss",
+          "text": "在 25 层击败虚渊主宰。"
+        },
+        "special": {
+          "id": "completeXuanlu",
+          "title": "补全玄箓",
+          "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+          "requiredFragments": 2,
+          "chance": 10,
+          "active": false,
+          "fragments": 0,
+          "startingRelics": []
+        },
+        "completedBy": null
+      },
+      "nodeChoices": [],
+      "currentNode": {
+        "id": "main_22",
+        "type": "main",
+        "tier": 5,
+        "title": "主线 22/25",
+        "text": "问武 的主线战斗，推进通关进度。",
+        "rewardText": "卡牌奖励",
+        "rewardKind": "normal"
+      },
+      "archetypeAffinity": {
+        "physical": 29,
+        "spell": 66,
+        "bleed": 60,
+        "shell": 0,
+        "poison": 5,
+        "control": 0
+      },
+      "completedSideTiers": {},
+      "finalSideCompleted": false,
+      "shopTiers": [
+        1,
+        4,
+        5
+      ],
+      "visitedShopTiers": [
+        1,
+        4,
+        5
+      ],
+      "finalShopVisited": false,
+      "shopStock": [],
+      "pendingChoice": null,
+      "guaranteedNextHand": [],
+      "retainedHand": [
+        {
+          "uid": "card_9",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_39",
+          "cardId": "venomIncense"
+        },
+        {
+          "uid": "card_shop_54",
+          "cardId": "bloodDemonLoop"
+        },
+        {
+          "uid": "card_16",
+          "cardId": "warGodStrike"
+        },
+        {
+          "uid": "card_shop_55",
+          "cardId": "bloodOath"
+        },
+        {
+          "uid": "card_14",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_22",
+          "cardId": "bloodDemonLoop"
+        }
+      ],
+      "lastGoldDrop": 35,
+      "hp": 60,
+      "maxHp": 105,
+      "gold": 164,
+      "energy": 5,
+      "maxEnergy": 6,
+      "handLimit": 8,
+      "deckLimit": 30,
+      "deck": [
+        {
+          "uid": "card_1",
+          "cardId": "foxFire"
+        },
+        {
+          "uid": "card_2",
+          "cardId": "flameTalisman"
+        },
+        {
+          "uid": "card_3",
+          "cardId": "thunderCharm"
+        },
+        {
+          "uid": "card_4",
+          "cardId": "thunderCharm"
+        },
+        {
+          "uid": "card_5",
+          "cardId": "attractThunder"
+        },
+        {
+          "uid": "card_6",
+          "cardId": "thunderCall"
+        },
+        {
+          "uid": "card_7",
+          "cardId": "thunderArmy"
+        },
+        {
+          "uid": "card_8",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_9",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_10",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_12",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_14",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_16",
+          "cardId": "warGodStrike"
+        },
+        {
+          "uid": "card_18",
+          "cardId": "thunderCall"
+        },
+        {
+          "uid": "card_22",
+          "cardId": "bloodDemonLoop"
+        },
+        {
+          "uid": "card_25",
+          "cardId": "thunderBloodBase",
+          "acquiredFloor": 7
+        },
+        {
+          "uid": "card_28",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_31",
+          "cardId": "thunderBloodPulse",
+          "acquiredFloor": 9
+        },
+        {
+          "uid": "card_33",
+          "cardId": "thunderBloodPulse",
+          "acquiredFloor": 10
+        },
+        {
+          "uid": "card_36",
+          "cardId": "thunderBloodPulse",
+          "acquiredFloor": 11
+        },
+        {
+          "uid": "card_39",
+          "cardId": "venomIncense"
+        },
+        {
+          "uid": "card_43",
+          "cardId": "thunderBreakArmyBase",
+          "acquiredFloor": 13
+        },
+        {
+          "uid": "card_47",
+          "cardId": "thunderBurst"
+        },
+        {
+          "uid": "card_49",
+          "cardId": "thunderBloodJudgement",
+          "acquiredFloor": 15
+        },
+        {
+          "uid": "card_53",
+          "cardId": "thunderCall"
+        },
+        {
+          "uid": "card_shop_54",
+          "cardId": "bloodDemonLoop"
+        },
+        {
+          "uid": "card_shop_55",
+          "cardId": "bloodOath"
+        },
+        {
+          "uid": "card_58",
+          "cardId": "thunderBladeAwakening",
+          "acquiredFloor": 17
+        },
+        {
+          "uid": "card_62",
+          "cardId": "thunderBloodSovereign",
+          "acquiredFloor": 18
+        },
+        {
+          "uid": "card_65",
+          "cardId": "thunderBloodBreakArmy",
+          "acquiredFloor": 19
+        }
+      ],
+      "relics": [
+        "nineSkyTribulation",
+        "bloodGourd",
+        "inverseScaleArmor"
+      ],
+      "statuses": [
+        {
+          "id": "curse",
+          "stacks": 8,
+          "fresh": 0
+        }
+      ],
+      "combat": null,
+      "rewards": [
+        {
+          "id": "reward_fusion_trigger_22_triggerThreeCalamityTribulation",
+          "type": "card",
+          "value": "triggerThreeCalamityTribulation"
+        },
+        {
+          "id": "reward_card_1_poisonBurst",
+          "type": "card",
+          "value": "poisonBurst"
+        },
+        {
+          "id": "reward_card_2_furySlash",
+          "type": "card",
+          "value": "furySlash"
+        }
+      ],
+      "finished": false,
+      "factionAffinity": {},
+      "trueMartial": true,
+      "trueMartialStyle": "spell",
+      "difficulty": "trueMartial",
+      "rollsUsed": 0,
+      "rollsMax": 5,
+      "mythMastery": {
+        "人间": 2,
+        "昆仑": 2,
+        "妖": 2,
+        "幽冥": 2,
+        "山海": 5,
+        "龙宫": 2,
+        "天庭": 3,
+        "洪荒": 3
+      },
+      "mythStats": {
+        "lastAward": null,
+        "plays": {
+          "天庭": 113.2,
+          "幽冥": 54.6,
+          "妖": 7.2,
+          "山海": 3.6
+        }
+      },
+      "lossStreak": 0,
+      "routeCooldown": false,
+      "bought_spiritJade": true,
+      "bought_greatSpiritJade": true,
+      "firstHeavenlyTriggerPickedFloor": 19,
+      "firstHeavenlyTriggerCardId": "triggerThunderBloodBreakArmy",
+      "firstTripleFusionFloor": 19,
+      "firstTripleFusionCardId": "thunderBloodBreakArmy",
+      "heavenlyTriggerPickCount": 1
+    },
+    "meta": {
+      "soul": 94,
+      "totalRuns": 14,
+      "wins": 8,
+      "lossStreak": 0,
+      "talents": {
+        "body": 5,
+        "purse": 5,
+        "hand": 3,
+        "bloodGourd": 1
+      },
+      "mythMastery": {
+        "人间": 2,
+        "昆仑": 2,
+        "妖": 2,
+        "幽冥": 2,
+        "山海": 5,
+        "龙宫": 2,
+        "天庭": 3,
+        "洪荒": 3
+      },
+      "collectedRelics": [
+        "thunderSeal",
+        "bloodGourd",
+        "jadeRuyi",
+        "ghostLantern",
+        "chaosFragment"
+      ]
+    },
+    "message": "战斗胜利，择一份机缘。"
+  },
+  "action": {
+    "type": "chooseReward",
+    "rewardId": "reward_fusion_trigger_22_triggerThreeCalamityTribulation",
+    "simReason": "reward"
+  },
+  "oldGoldDelta": 0
+}

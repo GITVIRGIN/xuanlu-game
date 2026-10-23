@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <title>先天八卦费用令牌</title>
+  <desc>南上北下、东左西右。自上方顺时针为乾、巽、坎、艮、坤、震、离、兑；初爻朝内，中央留给费用数字。</desc>
+  <circle cx="48" cy="48" r="46" fill="#252117" stroke="#89713f" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="27.5" fill="#1d1b15" stroke="#89713f" stroke-width="1"/>
+  <g stroke="#d6b66c" stroke-width="3.2" stroke-linecap="butt">
+    <!-- Trigram rows run from the outer (top) line to the inner (bottom) line. -->
+    <g id="qian" transform="translate(48 48)"><path d="M-9.5-43H9.5 M-9.5-38H9.5 M-9.5-33H9.5"/></g>
+    <g id="xun" transform="translate(48 48) rotate(45)"><path d="M-9.5-43H9.5 M-9.5-38H9.5 M-9.5-33H-3 M3-33H9.5"/></g>
+    <g id="kan" transform="translate(48 48) rotate(90)"><path d="M-9.5-43H-3 M3-43H9.5 M-9.5-38H9.5 M-9.5-33H-3 M3-33H9.5"/></g>
+    <g id="gen" transform="translate(48 48) rotate(135)"><path d="M-9.5-43H9.5 M-9.5-38H-3 M3-38H9.5 M-9.5-33H-3 M3-33H9.5"/></g>
+    <g id="kun" transform="translate(48 48) rotate(180)"><path d="M-9.5-43H-3 M3-43H9.5 M-9.5-38H-3 M3-38H9.5 M-9.5-33H-3 M3-33H9.5"/></g>
+    <g id="zhen" transform="translate(48 48) rotate(225)"><path d="M-9.5-43H-3 M3-43H9.5 M-9.5-38H-3 M3-38H9.5 M-9.5-33H9.5"/></g>
+    <g id="li" transform="translate(48 48) rotate(270)"><path d="M-9.5-43H9.5 M-9.5-38H-3 M3-38H9.5 M-9.5-33H9.5"/></g>
+    <g id="dui" transform="translate(48 48) rotate(315)"><path d="M-9.5-43H-3 M3-43H9.5 M-9.5-38H9.5 M-9.5-33H9.5"/></g>
+  </g>
+</svg>

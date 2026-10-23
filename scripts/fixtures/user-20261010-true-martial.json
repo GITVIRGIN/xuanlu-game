@@ -1,0 +1,2226 @@
+{
+  "format": "xuanlu-command-replay",
+  "commandVersion": 2,
+  "startRulesVersion": "four-difficulty-c6p1",
+  "source": "newRun",
+  "initialState": {
+    "phase": "martialSelect",
+    "run": {
+      "seed": 458728060,
+      "nextUid": 72,
+      "floor": 15,
+      "goal": {
+        "targetMinutes": "20-25",
+        "main": {
+          "id": "defeatFinalBoss",
+          "title": "击败关底 Boss",
+          "text": "在 18 层击败黑山老妖。"
+        },
+        "special": {
+          "id": "completeXuanlu",
+          "title": "补全玄箓",
+          "text": "在异兆出现的一局内收集 2 枚玄箓残片，可提前完成特殊通关。",
+          "requiredFragments": 2,
+          "chance": 10,
+          "active": false,
+          "fragments": 0,
+          "startingRelics": [
+            "bloodGourd"
+          ]
+        },
+        "completedBy": null
+      },
+      "nodeChoices": [],
+      "currentNode": {
+        "id": "main_15",
+        "type": "main",
+        "tier": 3,
+        "title": "精英怪",
+        "text": "比寻常妖物强上不少。",
+        "rewardText": "丰厚奖励",
+        "rewardKind": "bossPremium"
+      },
+      "archetypeAffinity": {
+        "physical": 4,
+        "spell": 12,
+        "bleed": 11,
+        "shell": 3,
+        "poison": 8,
+        "control": 8
+      },
+      "mythMastery": {
+        "人间": 5,
+        "昆仑": 5,
+        "妖": 5,
+        "幽冥": 5,
+        "山海": 5,
+        "龙宫": 5,
+        "天庭": 5,
+        "洪荒": 5
+      },
+      "mythStats": {
+        "plays": {
+          "洪荒": 35.7,
+          "龙宫": 21.6,
+          "幽冥": 48.5,
+          "天庭": 28.4,
+          "人间": 9,
+          "山海": 10.8,
+          "昆仑": 6.9
+        },
+        "lastAward": null
+      },
+      "lossStreak": 3,
+      "completedSideTiers": {
+        "1": 1,
+        "2": 2
+      },
+      "finalSideCompleted": false,
+      "shopTiers": [
+        1,
+        2
+      ],
+      "visitedShopTiers": [
+        1,
+        2
+      ],
+      "finalShopVisited": false,
+      "shopStock": [],
+      "pendingChoice": null,
+      "guaranteedNextHand": [],
+      "retainedHand": [],
+      "lastGoldDrop": 25,
+      "hp": 0,
+      "maxHp": 117,
+      "gold": 189,
+      "energy": 0,
+      "maxEnergy": 4,
+      "handLimit": 10,
+      "deckLimit": 30,
+      "deck": [
+        {
+          "uid": "card_2",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_3",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_4",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_5",
+          "cardId": "strike"
+        },
+        {
+          "uid": "card_6",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_7",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_8",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_9",
+          "cardId": "guard"
+        },
+        {
+          "uid": "card_10",
+          "cardId": "meditate"
+        },
+        {
+          "uid": "card_13",
+          "cardId": "jiaoScale"
+        },
+        {
+          "uid": "card_shop_14",
+          "cardId": "battleCry"
+        },
+        {
+          "uid": "card_17",
+          "cardId": "miasma"
+        },
+        {
+          "uid": "card_22",
+          "cardId": "bloodNeedle"
+        },
+        {
+          "uid": "card_25",
+          "cardId": "thunderCharm"
+        },
+        {
+          "uid": "card_29",
+          "cardId": "discordCharm"
+        },
+        {
+          "uid": "card_39",
+          "cardId": "underworldPen"
+        },
+        {
+          "uid": "card_50",
+          "cardId": "returnTalisman"
+        },
+        {
+          "uid": "card_54",
+          "cardId": "bloodOath"
+        },
+        {
+          "uid": "card_59",
+          "cardId": "venomIncense"
+        },
+        {
+          "uid": "card_62",
+          "cardId": "nineHeavenTribulation"
+        },
+        {
+          "uid": "card_67",
+          "cardId": "cycleMandate"
+        }
+      ],
+      "relics": [
+        "bloodGourd",
+        "thunderSeal",
+        "jadeRuyi",
+        "ghostLantern",
+        "chaosFragment"
+      ],
+      "statuses": [
+        {
+          "id": "spirit",
+          "stacks": 11,
+          "fresh": 4
+        },
+        {
+          "id": "battleIntent",
+          "stacks": 35,
+          "fresh": 0
+        },
+        {
+          "id": "curse",
+          "stacks": 2,
+          "fresh": 0
+        },
+        {
+          "id": "burn",
+          "stacks": 2,
+          "fresh": 2
+        }
+      ],
+      "combat": null,
+      "rewards": [],
+      "finished": true,
+      "difficulty": "regular",
+      "rollsUsed": 0,
+      "rollsMax": 3,
+      "rulesVersion": "four-difficulty-c6p1",
+      "routeCooldown": false,
+      "pendingPurge": null,
+      "bought_spiritJade": true
+    },
+    "meta": {
+      "soul": 23780,
+      "totalRuns": 752,
+      "wins": 330,
+      "lossStreak": 4,
+      "collectedRelics": [
+        "thunderSeal",
+        "jadeRuyi",
+        "ghostLantern",
+        "bloodGourd",
+        "chaosFragment",
+        "nineSkyTribulation",
+        "venomousCauldron",
+        "inverseScaleArmor",
+        "soulFurnace",
+        "cursedMirror",
+        "bloodContract",
+        "turtleShell",
+        "venomScripture",
+        "asuraHeart",
+        "infernoLotus",
+        "poJunLing"
+      ],
+      "talents": {
+        "body": 5,
+        "purse": 5,
+        "hand": 3,
+        "bloodGourd": 1
+      },
+      "mythMastery": {
+        "人间": 5,
+        "昆仑": 5,
+        "妖": 5,
+        "幽冥": 5,
+        "山海": 5,
+        "龙宫": 5,
+        "天庭": 5,
+        "洪荒": 5
+      }
+    },
+    "message": "你倒在山道上，残箓化作微光。"
+  },
+  "initialFingerprint": "fnv1a32:7d8cc926:2885",
+  "entries": [
+    {
+      "action": {
+        "type": "startTrueMartial",
+        "style": "bleed",
+        "seed": 1791633861457
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:aaa16dc7:2208"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_1"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:bb2f73b0:3458"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_12"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ce1dae04:3683"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_13"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:bb0ef4e3:3769"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_13"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:295a9ace:2705"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_0_bloodFang"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9f78a6d3:2541"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_2"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:00084a4e:3577"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_15"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8b251ea4:3712"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_15"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9bbedfa5:3765"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_15"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8f90916b:3815"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:531750a9:4051"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_16"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:86226273:2846"
+    },
+    {
+      "action": {
+        "type": "rollRewards"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9d494a2b:2845"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_0_bloodFang"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8290cd69:2823"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "shop_1"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a220af15:2876"
+    },
+    {
+      "action": {
+        "type": "buyShopItem",
+        "itemId": "sleevePouch"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cfb7b28a:2923"
+    },
+    {
+      "action": {
+        "type": "leaveShop"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b6c952ef:2720"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_3"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:693ee173:3499"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_18"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ae4c40f2:3634"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_18"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7b25c966:2875"
+    },
+    {
+      "action": {
+        "type": "rollRewards"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ea81f5c8:2877"
+    },
+    {
+      "action": {
+        "type": "rollRewards"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:fa298ea8:2878"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_1_bloodFang"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e5b2b027:2719"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_4"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d50f8620:3577"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_20"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ea60f617:3713"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_20"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:47b12f57:3748"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ca43b8f2:2926"
+    },
+    {
+      "action": {
+        "type": "rollRewards"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e41c19d5:2919"
+    },
+    {
+      "action": {
+        "type": "rollRewards"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cd6a2bf4:2913"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_1_venomFang"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:6c9fbd01:2895"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "side_1"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a976a0d5:3655"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:67faedb1:3751"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1bb2dca7:3893"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:445bd285:3945"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ae750557:4069"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7cb3c8aa:4162"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a17a3e64:4203"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_22"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:48f239ea:4255"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:2e25b100:2914"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_side_gold"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:83eda0a6:2722"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_5"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:760a6a34:3643"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_23"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d428013e:3732"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_17",
+        "targetUid": "enemy_23"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e8181720:3786"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_23"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0f2bc76c:3838"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:6d2bebca:3970"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_23"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7c02820b:4112"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_23"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a890ecdf:3021"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_fusion_route_5_rottenBloodBase"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:c1e7400d:3015"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "side_2"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:867c888e:4259"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:3ababd17:4395"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:3e7f813d:4486"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8956da2c:4557"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:98d6d9f1:4822"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b241d8b9:4875"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:4bba4e84:4925"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_25"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:591322be:4975"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:93d004ee:5175"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_26"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:15b430f7:5261"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_26"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0b6fe1c4:5348"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_26"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:da939e60:5401"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:c546ffcd:5533"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:faab4cfb:5623"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ddb4f1d8:5675"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:91335c7c:5727"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e1c0ce6b:5836"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_17",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:93a84bd4:5887"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:47bb32c6:5939"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:842a39e8:5991"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a2e2f32a:6073"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_27"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cfc60ea7:6112"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ebb9b49d:3090"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_side_gold"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:fce2f410:2903"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_6"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1c9ae537:3987"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_29"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:18b207f2:4123"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_29"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9e10a445:4209"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_29"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:c3d9f61f:4298"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:11878bf0:4491"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_28"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:4bc016a2:4577"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_28"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:118547ea:4665"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_28"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5939d974:4704"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:4fbe0cdc:4891"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_28"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:38d9670e:3137"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_fusion_route_6_rottenBloodBase"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0eb1a182:2982"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_7"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:2fa97bcc:4176"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_31"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:dda41e11:4271"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_31"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:18046057:4323"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_31"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5a34fce1:4375"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:48f9091b:4596"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_31"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:df5ab64e:4738"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_31"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:2e3eab19:4905"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_32"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a6e22914:4994"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:606f0cec:5126"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_32"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9ef04c77:5213"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_1",
+        "targetUid": "enemy_32"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cf14881a:3145"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_2_venomFang"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0fd7898a:2987"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_8"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:fb5d13a8:4234"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:43f678ac:4323"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_33",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ef42aa92:4377"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:38145438:4519"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cc9986aa:4736"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:3796a766:4794"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f5e2a687:4847"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_34"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:63967bea:4900"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a32d4df2:5097"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_35"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e209e343:5186"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_35"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:46ea339a:5272"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_35"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:aaf44499:5361"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f4cbeec9:3137"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_fusion_route_8_venomBloodPulse"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:6303069d:2975"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_9"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:73cc8f6d:4328"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_37"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:4e8c399d:4464"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_36",
+        "targetUid": "enemy_37"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cc571784:4554"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_37"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:3c626ba0:4607"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d1cab0d1:4807"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_37"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8420df6e:4971"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b32dc400:5064"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8fa837b7:5103"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:488cbfd0:5215"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1fa85018:5308"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_33",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:05574ba8:5363"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:27250727:5415"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:90fedeb3:5508"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f0c50c37:5560"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7825099e:5616"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_17",
+        "targetUid": "enemy_38"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:10249efc:5668"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:6b8511b9:3177"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_0_battleCry"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:88d22b67:3012"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_10"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:de14b271:4218"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:154e65b3:4270"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:43d865f5:4321"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:bde06129:4372"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_39",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0fe4834e:4475"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:39e54f27:4567"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5e28753b:4704"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5ce6cdfa:4793"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_36",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f4e6935c:4852"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b4ee3c64:4984"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_40"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e6fed166:3330"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_relic_jadeRuyi"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f8b8f4ec:3128"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_11"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d2cb1513:4429"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:141382c6:4571"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:c4345336:4664"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_21",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8b3182a0:4719"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:43ee5a8d:4943"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_33",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0f7937e5:4995"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:aaecedec:5051"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:fd6f3564:5106"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a19b4cf9:5319"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_41"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:269fd094:5484"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_8",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:31e5682c:5553"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_17",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:62405ca3:5603"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_39",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:3523ac2e:5697"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d6c3568b:5859"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5140b4e5:5943"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_1",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f6102a54:6049"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a2ffb062:6099"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_39",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cb4e4f59:6149"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:803e65f0:6267"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_42"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:4133a2b7:3393"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_card_2_furySlash"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:cfd4b1ab:3377"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "side_3"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0a2254e3:4819"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_33",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:28ff5e43:4907"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_36",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1b3f7cda:4966"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:60925168:5020"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:233a43cb:5374"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7705cc31:5428"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_43",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:378bbd33:5633"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_2",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:24bce2f0:5742"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b54b535f:5962"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:9a04df62:6053"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0e847a7e:6125"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ab11d77e:6176"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_39",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:961b7151:6226"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:f09c109b:6359"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_44"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:011130e0:6524"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:ecf5165f:6614"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:43110053:6666"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8e0e35b4:6858"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_36",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:85b4c446:6949"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_8",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:98abc8fc:7021"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d10c820c:7072"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:5d2b130e:7259"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_17",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:6bd9ca4c:7310"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_10",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b21bd256:7362"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:41b7be1f:7413"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7f7e8d7c:7596"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:0dabb276:7684"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_6",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1eeafb38:7739"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_45"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:7852cd89:7791"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e8af7614:8022"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:93894aa5:8112"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_30",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:b1f02e1b:8203"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_7",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a8481e00:8254"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:e53b6de4:8393"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_5",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:feff248b:8482"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_24",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:377f5a5b:8538"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_39",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:74a7bf17:8589"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_9",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:1102f161:8640"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:fd63e6cc:8752"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_3",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:8125d033:8841"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_4",
+        "targetUid": "enemy_46"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:12e4b9a2:3490"
+    },
+    {
+      "action": {
+        "type": "chooseReward",
+        "rewardId": "reward_tm_blood_rite_bloodPrisonOath"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:110ec025:3227"
+    },
+    {
+      "action": {
+        "type": "chooseNode",
+        "nodeId": "main_12"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:468f6441:4604"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_36",
+        "targetUid": "enemy_47"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:2cb5c6d0:4724"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_19",
+        "targetUid": "enemy_47"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:d41f3f7f:4804"
+    },
+    {
+      "action": {
+        "type": "playCard",
+        "cardUid": "card_14",
+        "targetUid": "enemy_47"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:eca6e1fb:4884"
+    },
+    {
+      "action": {
+        "type": "endTurn"
+      },
+      "accepted": true,
+      "rejection": null,
+      "after": "fnv1a32:a6bd03a9:2887"
+    }
+  ],
+  "result": {
+    "floor": 12,
+    "won": false
+  }
+}
