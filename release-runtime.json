@@ -1,7 +1,7 @@
 {
-  "version": "R19-C9P11",
+  "version": "R20-C1-P1",
   "rulesVersion": "four-difficulty-c9p11",
-  "frozenAt": "2026-10-23",
+  "frozenAt": "2026-12-09",
   "files": [
     {
       "file": "src/app/gameStore.js",
@@ -236,7 +236,7 @@
     {
       "file": "src/core/version.js",
       "bytes": 201,
-      "sha256": "673dfc51ac0be1be043b5c98e21ffa3b11b65d9d80bd6cad0055d78dce83ccbb"
+      "sha256": "b7f358892f085ff0fdc47bf9b38c2a38847027922f327f055d9737923c0521a7"
     },
     {
       "file": "src/styles.css",
@@ -460,8 +460,8 @@
     },
     {
       "file": "public/assets/refactor-r13p1/cards/core-three-atlas.png",
-      "bytes": 2937617,
-      "sha256": "84700bd09cc74f081a338e96b894782002cc244f0bc444f2e748ca0dd56f1a5f"
+      "bytes": 3885851,
+      "sha256": "cb9177000b050d2318b263fbf8f96f9dfe9e1a8b1270515968b560c669b43fac"
     },
     {
       "file": "public/assets/refactor-r14/painted-impact-atlas.png",
@@ -470,48 +470,48 @@
     },
     {
       "file": "public/assets/refactor-r7/enemies/true-martial-atlas.png",
-      "bytes": 3412165,
-      "sha256": "a51006ccc0b58ecac40599bb16af6067c3cf342cce1153aca048567a9518bdf7"
+      "bytes": 3784443,
+      "sha256": "ffb2f09238f083bede56c0e03c9bb1b03ec4ce0a96f74df9c0e6d3688bc33d48"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-01.png",
-      "bytes": 3376734,
-      "sha256": "e099131d568213ea28a82b49a270164d76bb98599066af773d8c46176ef08c7e"
+      "bytes": 4384779,
+      "sha256": "e87b589e81a06f6e4d7472d969613de731bdc18ffbdf86d0532d791b356f0d9f"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-02.png",
-      "bytes": 3395898,
-      "sha256": "dc68cbb3045392ed1a2f1bf64951ebd996108af7343c6fff4b1dc9f0239d8fc0"
+      "bytes": 3848070,
+      "sha256": "a0796ea9c7da086ca08d6678eae4df221b89ea5d92f94a12e525c8da747f644a"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-03.png",
-      "bytes": 3253435,
-      "sha256": "1ab846bf35c98ac44d347fd661fecfa2c6ce7d055ac2eeab702f8f86a4b1ef20"
+      "bytes": 3803048,
+      "sha256": "a2f8fa612adf0ce0499eb7ec21e0ea17ae680807ad5c2d042c4132e85b543d41"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-04.png",
-      "bytes": 3315354,
-      "sha256": "3bccbfbbf7cd44d8ebc13418801c05091f2f1df0bad834ca05f25b5ca6bfbb3a"
+      "bytes": 3880643,
+      "sha256": "c8e2f39ac7cc3b47accee98a2f2ee2c5457dc4ac52b429ad793c5801992d2991"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-05.png",
-      "bytes": 3453679,
-      "sha256": "449aa78d5b8eb33bacbb3b956a47e2425c2107b30b3e52ced29f39137ffbc3e0"
+      "bytes": 3915383,
+      "sha256": "11727f34a0cd6f768b9781f0d7d5a8c305d9c2bdcd411eddb9c8bf21ca4276ad"
     },
     {
       "file": "public/assets/refactor-r9/cards/atlas-06.png",
-      "bytes": 3375909,
-      "sha256": "e5a8cff4bb9f935f2f2129be7bf1e2e59e9f166c6ba2cecb1066c26d886aae53"
+      "bytes": 4198578,
+      "sha256": "d9a452ee88040fe686129b544def35b6300052502ea6e0c5da33e2ab9a358536"
     },
     {
       "file": "public/assets/refactor-r9/cards/echo-bell.png",
-      "bytes": 2783780,
-      "sha256": "de648e06bbacea6085d8ec4dfc1c835ae2648552c430c9ab501752c1e41d4bcb"
+      "bytes": 4282374,
+      "sha256": "15fc5064a02bd2570ab4839c91cfb3f985465fb342e409afcac75c7cd18ea466"
     },
     {
       "file": "public/assets/refactor-r9/cards/xuan-armor-base.png",
-      "bytes": 3116712,
-      "sha256": "fae25e7cdd33a981ddcc4de8e16163a8967a14e3150a8b62f252019fcaa77487"
+      "bytes": 4346159,
+      "sha256": "a51c6d25b0f5b75a7692ecd5a926899f6828032f0cd6e7d9ebe1e1951a7386f2"
     },
     {
       "file": "public/assets/ui-image-r1/card-frame-common.svg",
@@ -895,8 +895,8 @@
     },
     {
       "file": "public/assets/ui-r5/backgrounds/bg_combat_xiaoxitian_hall.png",
-      "bytes": 337972,
-      "sha256": "4bdba6e97f422251e7c0e92e5852261c4cfb1bbcf6ebeb03fc1e25415f5de80a"
+      "bytes": 2193535,
+      "sha256": "337c2896b148e145844be669d7b4309aa696162bd18e1f9aad6c4aaaf367e0f2"
     },
     {
       "file": "public/assets/ui-r5/backgrounds/bg_combat_xiaoxitian_hall_batch2.png",
@@ -925,13 +925,13 @@
     },
     {
       "file": "public/assets/ui-r5/backgrounds/bg_reward_altar.png",
-      "bytes": 2033333,
-      "sha256": "5b3d30b0e1b22be4e8b76529c62373e33d987e3dc7be66b6b11260e5d1053446"
+      "bytes": 1979618,
+      "sha256": "56fcc0ec09e2aa242f1ffb365dc1377636a13fa6c1e5aa99e830a84994d849a7"
     },
     {
       "file": "public/assets/ui-r5/backgrounds/bg_shop_cave.png",
-      "bytes": 337603,
-      "sha256": "e0ac25584dd185d557fc1e56f383d5fa4c4825206350b6aec8c6e64669d66339"
+      "bytes": 2207745,
+      "sha256": "781cc5f7706c633a2bd533712234e5fe3fae3b3b5d36185c932588cab381866f"
     },
     {
       "file": "public/assets/ui-r5/buttons/button_abandon_xxt.png",
@@ -970,63 +970,63 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_armor-blade-guard.png",
-      "bytes": 449975,
-      "sha256": "5fcfd0a41b5566dfbe61bc3b907b5824915a9c332f1157e8b498905944fcc965"
+      "bytes": 667917,
+      "sha256": "5ffca974e916057d8d789368ec912405af1e44b4884205618c76195f8b3ee53a"
     },
     {
       "file": "public/assets/ui-r5/cards/card_armor-breaker.png",
-      "bytes": 552658,
-      "sha256": "6ca1bf014bdc75e08345c10e9aefde0c392f64ef5caad74aa00ad99aba6791cd"
+      "bytes": 715324,
+      "sha256": "4205f7252c6edadc28e1de0bfb273bc1d38ab6dddc64bb2a6f932ad883cb65a5"
     },
     {
       "file": "public/assets/ui-r5/cards/card_army-breaker.png",
-      "bytes": 511835,
-      "sha256": "4217d21c0954c88b4bab89eecf66253fa1b0719c4881e1cee3533f9be6c628ec"
+      "bytes": 653793,
+      "sha256": "cd3c5405743e4ddec745d4cff12ece4234e20bb1a63fba05e1dc4e33b9571fae"
     },
     {
       "file": "public/assets/ui-r5/cards/card_asura-blood.png",
-      "bytes": 561850,
-      "sha256": "e950982d98f5c1d11f824790baadc9b85e7d6b7ee34a55f354409e25d20ac9b7"
+      "bytes": 860047,
+      "sha256": "89ddfd6ac75afd0e0a2841301db760b94e1ef817bbdd9ed3a5c33e4a86294614"
     },
     {
       "file": "public/assets/ui-r5/cards/card_attract-thunder.png",
-      "bytes": 378247,
-      "sha256": "14d68218c86ef463c3211274d11223576a92918ac456b8c19a09e174e8e79ef7"
+      "bytes": 685598,
+      "sha256": "e0032255c5d439d6fb62b7985e517ea1aa8808d82835f2b5b6443e6823fdb15d"
     },
     {
       "file": "public/assets/ui-r5/cards/card_battle-cry.png",
-      "bytes": 483198,
-      "sha256": "daed19e7a6232bce65fa8b32db56bf2a5c02a040ef7b4f688837c980c82a9d22"
+      "bytes": 689115,
+      "sha256": "b0e0946009eafbc89b92c045930fb8b266112424532fc2f7854528b35d482a39"
     },
     {
       "file": "public/assets/ui-r5/cards/card_binding-rope.png",
-      "bytes": 394334,
-      "sha256": "1256ad37d57fd649259dc1d36c09dbe25bdc12d20bf2c6e749c847fe46314237"
+      "bytes": 914864,
+      "sha256": "ea733f027e1b0a98d5a2559cd86f9fa9d4f874a56be0168150b2b983d729c7c0"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-demon-loop.png",
-      "bytes": 446227,
-      "sha256": "1906ca1331f5c78f940da6a1f9a024151529960c7a890b7f29208db6aaa2f271"
+      "bytes": 597990,
+      "sha256": "53b48d93cb542f0315685215b75e4ec9395fe0e08e28c0bc0f6614ad4d29ec43"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-fang.png",
-      "bytes": 388223,
-      "sha256": "bdd1b43d593e28a65761bdaf03af532b86ca896a58d365d2c5fb9ca8492a9456"
+      "bytes": 587463,
+      "sha256": "ab244d973f8afc045c21d2539d7b5547f0fc77b54315922f18d5bdf8833e7a7a"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-monument.png",
-      "bytes": 484357,
-      "sha256": "71a1b87ee69a58f52a23a31adaf3d4f2732e27ac8ae681e19dba80613cd9ef5d"
+      "bytes": 881076,
+      "sha256": "7ffac4f5db786d41eb95a8bab1ac429e813f6b0906e4ee930ce0b4c24edb4d4b"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-needle.png",
-      "bytes": 384566,
-      "sha256": "6c45db042448e264faad01f83dcd4234800d46258d62f6ed51993d20e45d39e9"
+      "bytes": 864815,
+      "sha256": "f26cfaa9d52fe42c633ba74218ef548e8b978cca4db1f9c1c868ed816309f2d4"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-net.png",
-      "bytes": 356126,
-      "sha256": "0c3412b3e709fcf89c0540ff19066770b857a97962894cb61120c85bf5f90d33"
+      "bytes": 628414,
+      "sha256": "e2c4299fb28f4e7e51bb885029dada01205edb6a2e62e2f1fe51d98497b5fc25"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-oath.png",
@@ -1035,18 +1035,18 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-recycle.png",
-      "bytes": 406865,
-      "sha256": "8e8dc00d4b63f75d134d35abd810bfbb61f6c761a4b0c944f695be15145a1a8b"
+      "bytes": 768415,
+      "sha256": "e893d8b5807d3549850a566a78c264a7d1238d7ae661b3afd58a8513627516b6"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-river.png",
-      "bytes": 365726,
-      "sha256": "92084f1e821aa0fe0b9cbe51907ab2616e893e8e51486df6ad0f82da23d2f9df"
+      "bytes": 635052,
+      "sha256": "49776af4fb331cd067f36b1bdf025ebdff8c8246ca78d8eadf0577448bcfc919"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-surge.png",
-      "bytes": 422182,
-      "sha256": "e5bb4de5acd2949d5ba146d0e828de49dae5df83b15872087daa6973453ef9e3"
+      "bytes": 616451,
+      "sha256": "3d9a15cc30702d195f6995a5aa804d690850fddfe58b7e34241b8c8cf4451b10"
     },
     {
       "file": "public/assets/ui-r5/cards/card_blood-venom-bloom.png",
@@ -1055,18 +1055,18 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_bone-dust.png",
-      "bytes": 425440,
-      "sha256": "3d11ead3bfb7b54fa37d3c23f18992fd3895417fadd4cb79ba115d4624886e50"
+      "bytes": 749012,
+      "sha256": "605f6cf21712f55f27fe49a4164630bcc2572a462b838370039ba7ddb954c003"
     },
     {
       "file": "public/assets/ui-r5/cards/card_bone-melt-miasma.png",
-      "bytes": 468657,
-      "sha256": "df63825602e6338e6da6cf7aaddd20a6fd4b25dfc7e322b85b2f475b8783865b"
+      "bytes": 689204,
+      "sha256": "903b663d6a7470f79da59a31b685537c9434bfbdf5c0daa41bc4894813e61c75"
     },
     {
       "file": "public/assets/ui-r5/cards/card_break-armor.png",
-      "bytes": 408201,
-      "sha256": "547399f10158169fe236613eb975dc5af21cdd0aca4e11830368944822990e0a"
+      "bytes": 791070,
+      "sha256": "918fef4e192153f804bf5f0f9dd180a4b2ea45bce291e02fd70019f00ec5ef26"
     },
     {
       "file": "public/assets/ui-r5/cards/card_break-army-thunder-momentum.png",
@@ -1075,28 +1075,28 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_centipede-jar.png",
-      "bytes": 493195,
-      "sha256": "b0d5f9331bfded5b153e4e50a4129706f17f078168ab6fb42543603b734a11c8"
+      "bytes": 670564,
+      "sha256": "09fae0b32968b068419b04621a5b65866f404e95e04169ccb7c8d2d5f36c5779"
     },
     {
       "file": "public/assets/ui-r5/cards/card_chain-blade.png",
-      "bytes": 490558,
-      "sha256": "fa996debea4844d32b3d0b749d187b5e70c4d114fa91e17491ec77d0360f6643"
+      "bytes": 715718,
+      "sha256": "bda7e3c6f3f442f126dc21e03186005e4c1ce62d92d68bec3d92ae81851adadb"
     },
     {
       "file": "public/assets/ui-r5/cards/card_curse-kill.png",
-      "bytes": 508719,
-      "sha256": "2b5f09e6c9ee7f493efc6342d9bc1cb2dda102915fdc2d1b9d2fc3898f2f660f"
+      "bytes": 582129,
+      "sha256": "77f62d4c6048ef94d4615959626f368351dbc5379b34acd665a9fc6450620d5a"
     },
     {
       "file": "public/assets/ui-r5/cards/card_cycle-mandate.png",
-      "bytes": 509096,
-      "sha256": "60c346f32414adb7e99509f95119cd76920a86cf00aca848ef0aa61ff9caf5b4"
+      "bytes": 703861,
+      "sha256": "c5a53d37878ae7fefbcb332df8a36685d3933e17e47948064c3b8a23dc01b6fb"
     },
     {
       "file": "public/assets/ui-r5/cards/card_demon-mirror.png",
-      "bytes": 349182,
-      "sha256": "63d1abc1cfabfd5a059ab66a369e548477a0774bbfaeee45f4bd3b0b58851d41"
+      "bytes": 707421,
+      "sha256": "af8c640aa6795b817455819a551a0e4c1727fcf60c947d4edd77fbf4cc374167"
     },
     {
       "file": "public/assets/ui-r5/cards/card_demon-suppress-xuan-armor.png",
@@ -1105,8 +1105,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_discord-charm.png",
-      "bytes": 395058,
-      "sha256": "fb3457622cfaa9672d020c0d3b60618023da2f5389339ddf284ae7cbe37b59c8"
+      "bytes": 654811,
+      "sha256": "964a201e6513ba60a1204fa92db9bebef89144f2820244d8168b50fae0b91460"
     },
     {
       "file": "public/assets/ui-r5/cards/card_discord-loop.png",
@@ -1125,8 +1125,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_east-bell.png",
-      "bytes": 566094,
-      "sha256": "8d616ee363662836458df1708f8c823a72bfa7ca4bbb5d43202b1fe778549b11"
+      "bytes": 905371,
+      "sha256": "bbcd5e47f4f9e4f2bb7b81d0e760f7f0803650493dc7e8475168e69071e11df5"
     },
     {
       "file": "public/assets/ui-r5/cards/card_echo-bell.png",
@@ -1140,33 +1140,33 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_five-thunder.png",
-      "bytes": 379338,
-      "sha256": "be72e0fb85a2a8574111ce35cb01824f860ecb188d5089b5d11790aaa9d4f4f7"
+      "bytes": 684551,
+      "sha256": "80c05ab38f27e3beebedbca37b5e568800d96370c6212b2d5de67ac984c714b4"
     },
     {
       "file": "public/assets/ui-r5/cards/card_flame-talisman.png",
-      "bytes": 411084,
-      "sha256": "4afd9ab5199b6e062f1cf1c264db241d2c97fef40fac19ff09874e036f11ce6f"
+      "bytes": 920424,
+      "sha256": "36133e06f166f107776e117674ce5af44251e0823345fca0798311bb2b155341"
     },
     {
       "file": "public/assets/ui-r5/cards/card_fox-fire.png",
-      "bytes": 375497,
-      "sha256": "b785d330e176c510f53ba590f1d658f8549931c65b1b3fe00dd256a338e0bea4"
+      "bytes": 689427,
+      "sha256": "1ac0460a671a94fd33acebda166cc4ce4283c8e8afea59a4ef08e531b971b31e"
     },
     {
       "file": "public/assets/ui-r5/cards/card_fury-slash.png",
-      "bytes": 534240,
-      "sha256": "4d5a2f6270c58d95c0b9bb550cd0bbb54f6cc328de5dc43db432a068f6f6a1a1"
+      "bytes": 744127,
+      "sha256": "51ef7372916b1e78c0fabb303db8a14e45ce89d5c6707f40b8dba64c92c61152"
     },
     {
       "file": "public/assets/ui-r5/cards/card_gather-ash.png",
-      "bytes": 547069,
-      "sha256": "0a2cd2b6349c9eb02f14be02e6ba2d43c4e59d69c44b67be31661a14630a6c7d"
+      "bytes": 576922,
+      "sha256": "00d6fedd849bbc8cc28592dfc1a27cd0d1771b78c709de77507131536e9881fb"
     },
     {
       "file": "public/assets/ui-r5/cards/card_ghost-needle.png",
-      "bytes": 385789,
-      "sha256": "dfa38432b6f9867480345db99d418a294efff7ce6680434e257d7a0794f3fd07"
+      "bytes": 625113,
+      "sha256": "5079c58e38bd6fd17ad2e384018dcfefa642152833eea52fef1678653e4837ee"
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-forbidden-array.png",
@@ -1175,8 +1175,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-forbidden-base.png",
-      "bytes": 355725,
-      "sha256": "23f9ba57c8ba7bcb2882b2552fcb15727512df83357802dd7af07b48e0c53eb9"
+      "bytes": 777231,
+      "sha256": "e696eade03b835b6ed6d6a1f7c8adb81b84c1654e49a267599d8290a3264fb82"
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-forbidden-detonation.png",
@@ -1190,8 +1190,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-king.png",
-      "bytes": 525642,
-      "sha256": "5f9b6bb490205c0a9cf309f630cb095b0f7de5e683bec46323db0936d54d5d7f"
+      "bytes": 729885,
+      "sha256": "b152e6e8a60a6460527adf31d4c8d127efdbb2d9d724baeac037e02667766963"
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-lock-pulse.png",
@@ -1200,93 +1200,93 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_gu-prison-command.png",
-      "bytes": 410498,
-      "sha256": "619b38cb49c42a52f47d829b5766757ad99a3baa38d3659ad7a9a7b5c8fb5399"
+      "bytes": 658384,
+      "sha256": "ec986cdc2691cfdb9c7e9b794d835849daff297872eebe24510e43799265fab1"
     },
     {
       "file": "public/assets/ui-r5/cards/card_guard.png",
-      "bytes": 401876,
-      "sha256": "f576f2829d750cf6d2e6d3d72aacf25e459ddfe5751da9c05bc2690604c25a6b"
+      "bytes": 905751,
+      "sha256": "d9f93d49fa26ffecad0c1c61d195562d73d41d4ce9425621545e1750e7d8c2e9"
     },
     {
       "file": "public/assets/ui-r5/cards/card_heavenly-discord.png",
-      "bytes": 578788,
-      "sha256": "92e522e9e86e32d8318ed56bc02bcc3b257e3ef90f22145da54bf404b4f0bdfa"
+      "bytes": 703799,
+      "sha256": "dbd0781eafe60305b46652e5eb403e2a2630c9a5d8a2fffd6d5b06546b8c6294"
     },
     {
       "file": "public/assets/ui-r5/cards/card_heavy-slash.png",
-      "bytes": 497166,
-      "sha256": "e8c1c6ebe408ce7e6817d436e55baad5101bb834bf53b457536779f7111bafe7"
+      "bytes": 856689,
+      "sha256": "c22fdc8a464ceaa1699d1ebba25f040737f1f8c8f574367897ac941084be4592"
     },
     {
       "file": "public/assets/ui-r5/cards/card_hidden-archive.png",
-      "bytes": 540876,
-      "sha256": "67f7a63c197b513591e8554f324c57428247e409b90e330277631480952975d1"
+      "bytes": 865467,
+      "sha256": "ea1b5934e6ec7e5317f19cca7b96ec93b5478eeab62d5b7ff2db89c33ea9158c"
     },
     {
       "file": "public/assets/ui-r5/cards/card_immovable-vajra.png",
-      "bytes": 371003,
-      "sha256": "778ac6ee828bdcb690ab2dc66ddd549d5faf1292ea90fef3cd473c54c36010ff"
+      "bytes": 699888,
+      "sha256": "52e5ff9eab9b85478edfda8e7057f6575667f9acd188916bb85c0a9f28b9f779"
     },
     {
       "file": "public/assets/ui-r5/cards/card_jiao-scale.png",
-      "bytes": 413907,
-      "sha256": "9b11afb7e8a1968b9c7fb72defff7463686ca918939608251e82d9b6217ff6e8"
+      "bytes": 683706,
+      "sha256": "828722271083c6b3f57c5ce6c2184957e9ec54c9bacf728dfee1c17e61c87433"
     },
     {
       "file": "public/assets/ui-r5/cards/card_karma-curse.png",
-      "bytes": 523904,
-      "sha256": "b4802d395294994cdf39a0a5af8489c224042b993c24b726cabe682a77511124"
+      "bytes": 642341,
+      "sha256": "539b2975a6c96d000b76afd5000c6282367e81c796daa0042f31b170f94663a0"
     },
     {
       "file": "public/assets/ui-r5/cards/card_killing-intent.png",
-      "bytes": 482053,
-      "sha256": "dc0ac81b1b7dcfba7f524d6e6c65754f730ea5b407a5ae2eaacf13e2ee986987"
+      "bytes": 643805,
+      "sha256": "340f7563aa24887c605eb8bf808dfec13429864abc83a5af94f1fb7b2100b58f"
     },
     {
       "file": "public/assets/ui-r5/cards/card_kunlun-breath.png",
-      "bytes": 373445,
-      "sha256": "1907a5b085a087caf8331d5a17f67d1fa89d0d2ad413fb089dddb862d2f0348a"
+      "bytes": 860811,
+      "sha256": "6529f7db688d4e1b1dcbe7e6dcb3bdcf0701b3b4f46a779c7bd97dc86fd31ab3"
     },
     {
       "file": "public/assets/ui-r5/cards/card_meditate.png",
-      "bytes": 393061,
-      "sha256": "f88f50d30fea8cfffa2fed4ea27d5541c01389fd0f3571245c9d837e5aa5b7a3"
+      "bytes": 870936,
+      "sha256": "5af72b0e343e9840250c75a18f859f6bf4f3c441cf78672584dcea7428b61a60"
     },
     {
       "file": "public/assets/ui-r5/cards/card_miasma.png",
-      "bytes": 395542,
-      "sha256": "cfde654d7b1ca3a042ecfa70d3f3f6e39d594595a87cd636a0b09706a63488dc"
+      "bytes": 774309,
+      "sha256": "3043fff27af483b097d8325623f63c640b12252734c100868c3956ca0e3c956c"
     },
     {
       "file": "public/assets/ui-r5/cards/card_mirror-mind.png",
-      "bytes": 504104,
-      "sha256": "b66bb186b6c8ada835daf19afb57ca49b1e2c16eded2f7f28c7e6dbc76851fb2"
+      "bytes": 689577,
+      "sha256": "63f4232db4904648385d653655c7392f164d3d2800339c8d9e3c6412d01202b0"
     },
     {
       "file": "public/assets/ui-r5/cards/card_mountain-echo.png",
-      "bytes": 520196,
-      "sha256": "797505a7b177fdca947f2f9035e6e725813aa584ef55f2ea895f6d8d6727daf5"
+      "bytes": 753761,
+      "sha256": "3b1ca7b7201f70c1398b8b55818ad1fe82351823725d7ed5a50fbfe8cd59db12"
     },
     {
       "file": "public/assets/ui-r5/cards/card_nine-heaven-tribulation.png",
-      "bytes": 508843,
-      "sha256": "dc5e331b0d1d415102ab55e644017e2368975df57e19493b0230a68915f7428b"
+      "bytes": 675535,
+      "sha256": "942b49b4feb3298dc2232c420f10e57955da05f7c3667f03b4de4f14bd5c171a"
     },
     {
       "file": "public/assets/ui-r5/cards/card_numbing-thorn.png",
-      "bytes": 422447,
-      "sha256": "56aadc67ed0e2a2b96a2ce90a7026c4042537622d67e987234e91215f8add461"
+      "bytes": 605135,
+      "sha256": "9ec4898fe07778a55517c697c58278403999ce1709e71c1c87580a9a5031f972"
     },
     {
       "file": "public/assets/ui-r5/cards/card_nuwa-stone.png",
-      "bytes": 542312,
-      "sha256": "8e89948a342433aa683bebd64ddb896cfc81645771bd160c7733c100174974f7"
+      "bytes": 756299,
+      "sha256": "a63e0fdd515dfc1b4935be96c62571b8970da8b573c3dc1713fb5339c127201d"
     },
     {
       "file": "public/assets/ui-r5/cards/card_pangu-mark.png",
-      "bytes": 560312,
-      "sha256": "102ddbacc3963825cefe97d335ab3441b7918d8bf906db13ab79b2705eb5039d"
+      "bytes": 753248,
+      "sha256": "290ea6c4bd349de58ea6607e1afb529d78e277b4f9fe443f0552a1ba2a9f1946"
     },
     {
       "file": "public/assets/ui-r5/cards/card_poison-burst.png",
@@ -1295,28 +1295,28 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_poison-powder.png",
-      "bytes": 421234,
-      "sha256": "b8e5c3154ccc79204b2156b9984b7e9f59c52e38a214f053639d59bfda2fc1b6"
+      "bytes": 626014,
+      "sha256": "50e8e2adba52a8c9b2200691fdb9b285fb0d97951467f417418498270171325d"
     },
     {
       "file": "public/assets/ui-r5/cards/card_prison-shell-rebound.png",
-      "bytes": 455957,
-      "sha256": "428c8dd7031cc3e6a5561e2a730e9bb538eb7ce5aec090694476937909305b25"
+      "bytes": 726186,
+      "sha256": "ac859d327bb7ea201a226cdac82a0f5751b9b7003a4dfc472b7b562f951c2936"
     },
     {
       "file": "public/assets/ui-r5/cards/card_prison-turtle-base.png",
-      "bytes": 391223,
-      "sha256": "e01e7a6f01559d2bd0c3bb5ac9c9ed3ef73c6c6819df086d86cb0d41315bfe66"
+      "bytes": 763379,
+      "sha256": "643c3c086159f9bffcf74eb8c8da385f14fd1bcc3cd83ed6f48873d46dea2544"
     },
     {
       "file": "public/assets/ui-r5/cards/card_prison-turtle-counter.png",
-      "bytes": 484963,
-      "sha256": "f031bc09d65b3e9996bde3fbaca2323e62f4783bd740e9dacc7d4784916e05e2"
+      "bytes": 799314,
+      "sha256": "ee46ab977761ee88590ed335cf7aafc7cf42ffbcb2a18cf934bde12d9c0ce4d3"
     },
     {
       "file": "public/assets/ui-r5/cards/card_prison-turtle-sovereign.png",
-      "bytes": 464864,
-      "sha256": "b8b2b05f519240a71d20f649d908db1f6053bb416ca8922ede3a6ca550abe0f3"
+      "bytes": 913600,
+      "sha256": "aa4a0cf0449f585f327de76e083a33d1a1f5f5a93eca9f7e6bda423d3fa6122b"
     },
     {
       "file": "public/assets/ui-r5/cards/card_prison-xuan-turtle.png",
@@ -1325,23 +1325,23 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_ready-stance.png",
-      "bytes": 517727,
-      "sha256": "e6d64e106d68e2fbaa2cf3202b081d357aeec29110b08a367628fbed12069c02"
+      "bytes": 909337,
+      "sha256": "3f21bcf33c72ce5c8838ad89fd3f8a91a571f6393509dae9002a30d83b64ff9c"
     },
     {
       "file": "public/assets/ui-r5/cards/card_reflect-art.png",
-      "bytes": 402107,
-      "sha256": "ebb6ea9c77404125910f21a83b80cdb5a21911ca2b3e894d7d31d5df98987bb0"
+      "bytes": 771658,
+      "sha256": "97a5cb8875e48646a533f7d90018b3ce63a021d03d1226f449b4b66919806524"
     },
     {
       "file": "public/assets/ui-r5/cards/card_return-talisman.png",
-      "bytes": 499438,
-      "sha256": "2fdfce0c948703dc1f095d735f47c58eaccce2819079faf40566f69acffa15f4"
+      "bytes": 837729,
+      "sha256": "7990943db1eaec778e6bd029746d13c537e272f1b879629d1b2eb0cf732aebdf"
     },
     {
       "file": "public/assets/ui-r5/cards/card_rotten-blood-base.png",
-      "bytes": 353845,
-      "sha256": "c8bc284bbbab253db36b5a3d0249b6cc0734c118c198d6e1d5d61d1115be54e8"
+      "bytes": 664671,
+      "sha256": "d1b7b5a5ca9feb1ba87159faad15c750c25f8bf06530c534632b55a8de3abb29"
     },
     {
       "file": "public/assets/ui-r5/cards/card_rotten-blood-gu-prison.png",
@@ -1365,8 +1365,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_shan-hai-call.png",
-      "bytes": 605580,
-      "sha256": "b23c2eb459d7c50c37a4c40d868af164d2c0b1bb5039957117a49ec26ef3741f"
+      "bytes": 885945,
+      "sha256": "1263f11b479f6a04d97d1fcd976ea87cf5c2c9655dea443b0e7df446812ee35e"
     },
     {
       "file": "public/assets/ui-r5/cards/card_shell-tap.png",
@@ -1375,43 +1375,43 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_sky-shell-mandate.png",
-      "bytes": 574994,
-      "sha256": "a6d63c5fa2b1831645350738037dfa1de200b37f41a4532f279e8b9b0a4d1e83"
+      "bytes": 891389,
+      "sha256": "7de358ef7fbcaad9aeeef5dd87935ca6a6dd31c058fb444291b5b4249d5ff8a0"
     },
     {
       "file": "public/assets/ui-r5/cards/card_soft-bone-smoke.png",
-      "bytes": 422263,
-      "sha256": "2b0afe47d0f711ae4dacfe296bab037d5adcd6f4b1e6674cb9be6321520a8b60"
+      "bytes": 610632,
+      "sha256": "33125aaf397d36ddc674b389871c24e21b6238211a10895dd1092ef88e627312"
     },
     {
       "file": "public/assets/ui-r5/cards/card_star-fall.png",
-      "bytes": 496647,
-      "sha256": "d091de572848462185aa331531361c0852f6d23b5bd85c2164e7e8a5d917361c"
+      "bytes": 751888,
+      "sha256": "759db8b04dc8b8f46eb58dfac067465095cafe58621fa61c2c08fa8b1fffa5e9"
     },
     {
       "file": "public/assets/ui-r5/cards/card_stasis-charm.png",
-      "bytes": 458235,
-      "sha256": "8713887f1a93739897c62663d2a9fc7a89617cca5f87c2505c7a187e36f0b91e"
+      "bytes": 909123,
+      "sha256": "8d88f102dcc4efa940430ba690ae75539c930c8ec2534def4f0a5cbe8d5d9f8a"
     },
     {
       "file": "public/assets/ui-r5/cards/card_stone-shell.png",
-      "bytes": 369763,
-      "sha256": "f750e6111cd641e51f33cebd56c7e2ad1aa80e5db3e4f7057c6c0a3472a04d22"
+      "bytes": 727530,
+      "sha256": "ecde5c37300f43a6277bc1ff05c505fc511be87d05e49c62e586682487dfe787"
     },
     {
       "file": "public/assets/ui-r5/cards/card_strike.png",
-      "bytes": 422608,
-      "sha256": "35c1590d06e9d7da0df06e751bc90cfc0429a04c8caa73f1eb9cb525a26b0418"
+      "bytes": 879959,
+      "sha256": "e02ef65f8858048d59630244ac51c4cf3d56f8986f1479897375bf0a75abba27"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thorn-mail.png",
-      "bytes": 404416,
-      "sha256": "8ee676e624bfc7c8bd0eb44d666bc072658804341289863b1b3d2c271fc772d4"
+      "bytes": 703004,
+      "sha256": "2620d8f20e66a646507f81e69775300a7ad546d96edf0c083f15da993764255b"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thousand-venom.png",
-      "bytes": 472807,
-      "sha256": "264ad09a524340543c7fc4d331fab6d18323b6c85ad06fc1183801c46f6a9ed7"
+      "bytes": 638230,
+      "sha256": "9960f19a696c9bd0a9c964954f2df4f3934cb77e5011df0e36a194ad983be176"
     },
     {
       "file": "public/assets/ui-r5/cards/card_three-calamity-blood-venom-tribulation.png",
@@ -1420,18 +1420,18 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-army.png",
-      "bytes": 538011,
-      "sha256": "c8c001626b92ac8d053aae9bd91a3709e48b8ede98c18c197280025da93b1086"
+      "bytes": 802527,
+      "sha256": "1eab902f664fb162a9835201118017b69b317e7ea262efc08d7b0b8e595a6b52"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-blade-awakening.png",
-      "bytes": 377883,
-      "sha256": "7f4b8462b590c84793fe67dfd75a45134ed85646c7a95c705dc1b3c84547f6d7"
+      "bytes": 730996,
+      "sha256": "2d1dcd29f83721d459ed01a12ba5102623af6d7a558361203d336cd6732f6357"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-blood-base.png",
-      "bytes": 390533,
-      "sha256": "742515f3aa6887d240fa1d2355e9677f70844226cd8690b4cce109120e31c890"
+      "bytes": 895364,
+      "sha256": "b2582e0c989c142dfdb08ae8a073d9ff07163f7ad9fadf5d2800d2fd74dd2749"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-blood-break-army.png",
@@ -1440,8 +1440,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-blood-chain.png",
-      "bytes": 476593,
-      "sha256": "0978421eaccde885e213210cb9d0f67d8a633b3e2c578ecebf30f15e876b4129"
+      "bytes": 717448,
+      "sha256": "70f950cf659b5215c8b41c137a89c461ee594fe73aae9f95afe53b9c713930aa"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-blood-execution.png",
@@ -1465,23 +1465,23 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-break-army-base.png",
-      "bytes": 454723,
-      "sha256": "8e0bd33243db9c2e1ec2b408e5e26d5cd0be1ab3d0bf793b4fe1e539918f01fa"
+      "bytes": 902784,
+      "sha256": "7efe2b99a1733c0f241862a59ed278d442761a9008f4da3d7209ea212a60c0b5"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-break-army.png",
-      "bytes": 398514,
-      "sha256": "4976235eb747de8a56ba9e00679b61338cdc4122f372b0a2fbef82a36ec7fc34"
+      "bytes": 904571,
+      "sha256": "46ecd5432f74a520f8321c63bf92f7346806de4b2ea3755ee9039ebb1d5fedaa"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-burst.png",
-      "bytes": 512417,
-      "sha256": "ff9effef6cebb8596a04e66063852b36fb6c7d4695d59d905970034380ec42a9"
+      "bytes": 770964,
+      "sha256": "0dad03e964e84f13b65802ae36e3e91356bddc867a03d7efc8be047d0713d8f5"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-call.png",
-      "bytes": 435800,
-      "sha256": "66ba816ad03e0fab9255016ad16d3749803e097295d9f48c78b76f5075427a52"
+      "bytes": 766738,
+      "sha256": "3e8aca2e9c1013ae0e2205b0258d339d3c4251ebd59c10494b6f0bbcd2ee9d51"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-charm.png",
@@ -1495,8 +1495,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-pool.png",
-      "bytes": 469974,
-      "sha256": "4b6ec61cf9c4638c7397c7ce50499bd8a1e1377069a8494c907a10960e3131aa"
+      "bytes": 662542,
+      "sha256": "addb4902641922d4bf283c316240bc15d6edabac5a0ca44f0a61f52522104b5c"
     },
     {
       "file": "public/assets/ui-r5/cards/card_thunder-war-god-slash.png",
@@ -1505,13 +1505,13 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_tiangang-break.png",
-      "bytes": 535328,
-      "sha256": "88a573af1344bc5a6f6bda03605868ffb3ea5e09af0006c27d3d98fb807c76e7"
+      "bytes": 890069,
+      "sha256": "804a7fd8c05595a8a5e12844811f19b7b21bbb6dd091aade2949e9ed81bf6082"
     },
     {
       "file": "public/assets/ui-r5/cards/card_trace-cutter.png",
-      "bytes": 487667,
-      "sha256": "130c0feff164234a2cc6884c70432b450dcbe6bea83ad975809bbbffd904f89c"
+      "bytes": 698925,
+      "sha256": "89665645b27452ff5adecd3cd3727a0753e9c372ff8fc35c7f60773fc3b21e7e"
     },
     {
       "file": "public/assets/ui-r5/cards/card_trigger-demon-suppress-armor.png",
@@ -1545,8 +1545,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_turtle-crush.png",
-      "bytes": 415847,
-      "sha256": "9d78e26743bf2ca6fe63e1d91aac76977992254f7712efb465d5cf16fd01e7cc"
+      "bytes": 687582,
+      "sha256": "54866eeb281adb15736439e825fd5306489ffbde0371a2cf41ca870d2b70150d"
     },
     {
       "file": "public/assets/ui-r5/cards/card_turtle-seal-guard.png",
@@ -1555,8 +1555,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_underworld-pen.png",
-      "bytes": 505633,
-      "sha256": "9c6e39484b410bb292ca0c792dbd3be09ff5b5d261d0a2fa9c441791cdd038e5"
+      "bytes": 652724,
+      "sha256": "9214d4871518ed1c2f65b185fe6e48fee99d102e22a69e445a5c3cbde7aac2b9"
     },
     {
       "file": "public/assets/ui-r5/cards/card_venom-blood-pulse.png",
@@ -1565,8 +1565,8 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_venom-fang.png",
-      "bytes": 411665,
-      "sha256": "7c5e0a99259bf4cd04ef5099c6ddb1299376303f8b11734dcd1ea933f6d01e7c"
+      "bytes": 720574,
+      "sha256": "d6457afda7845371ce6f2a0b3688894dcb8c53945c6d5015a280c564d9baaef0"
     },
     {
       "file": "public/assets/ui-r5/cards/card_venom-incense.png",
@@ -1575,13 +1575,13 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_war-god-strike.png",
-      "bytes": 549527,
-      "sha256": "2899af8160c1f0ac37a107daf44c269ba2356fb291924e4bc2c4e1c6c7bbd306"
+      "bytes": 887259,
+      "sha256": "9f24ef83f4fd31d3d2f8c67889f1c7efef9bfd12d1038fdc99eebd083d770846"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xingtian-cleave.png",
-      "bytes": 470347,
-      "sha256": "ccedb212ea76958e10f0d83fe5d83ff765c0fad7f85f8cf445682fd158c8241d"
+      "bytes": 671646,
+      "sha256": "2230d281237dcc52a48e6e30fc57dbf84356089111f531547e1a2bc3001df78b"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-armor-base.png",
@@ -1590,23 +1590,23 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-armor-break-army.png",
-      "bytes": 459095,
-      "sha256": "681165762cf7c5fea15264f7ad1d9df434727fc77fc8a4ff5d5fc2084afd5128"
+      "bytes": 745471,
+      "sha256": "dec5368dd108df08b00aecc045c87d3869d79884c18d6e0910acbd22a9fdd955"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-armor-god-break.png",
-      "bytes": 466872,
-      "sha256": "4257664b25229e992994284132b15f2862a16a16df05fe284d0672bf6a994997"
+      "bytes": 731800,
+      "sha256": "14ee88ac4a004362741f1e399bfa50a0c39a10240227c61c004fd6518aae1f2f"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-armor-sovereign.png",
-      "bytes": 462825,
-      "sha256": "edab971f7b9903e11ddf8e937703a0095792b0b5f902662d73bd6cc45fa6ff36"
+      "bytes": 852390,
+      "sha256": "d780a7edc16e9b0aebac3d08b43a194bf66053751de68e4964d0896773fce6b1"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-armor-war-momentum.png",
-      "bytes": 446370,
-      "sha256": "cb2f600c01be1d463e6c06579dcf5729f63a7f6f63a384104b0d6fb332b62795"
+      "bytes": 729648,
+      "sha256": "a5ac67b7bd51ef605621f3d69632460ca745e72475ada9972743434ca96a0916"
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuan-gu-prison-suppress.png",
@@ -1620,13 +1620,13 @@
     },
     {
       "file": "public/assets/ui-r5/cards/card_xuanwu-prison.png",
-      "bytes": 523432,
-      "sha256": "fcdd291d148c7adbb1bfcffa70c1d0e42a70d4d014a26cc8ee27401e29227398"
+      "bytes": 732800,
+      "sha256": "0984a990bdf02d1ad7872a8291e727ea0c3ccc991cca23fe7bc1ab054136e45d"
     },
     {
       "file": "public/assets/ui-r5/cards/card_yellow-charm.png",
-      "bytes": 380464,
-      "sha256": "03b4426c7bb4e6c5048f4e15d1d22866d1bddb3a5a5072bf6e3b7cd20537bf04"
+      "bytes": 722812,
+      "sha256": "4f336631574e0bd334f68fc1adacabae74f3fd3788dada32de9283142a0baca1"
     },
     {
       "file": "public/assets/ui-r5/effects/effect_attack_impact_mural_crack_r5_256.png",
@@ -1640,8 +1640,8 @@
     },
     {
       "file": "public/assets/ui-r5/effects/effect_battleIntent_large.png",
-      "bytes": 181445,
-      "sha256": "4c5fbd0d91ca2d4322feb581cf11d967fd0028d2371ffb1726b2ff28fcca8fad"
+      "bytes": 680740,
+      "sha256": "487383ee7e03f7ce2f9ece053c6d21f2cf32fbeaaf6ccf9905266ee6fbb590f4"
     },
     {
       "file": "public/assets/ui-r5/effects/effect_bind_icon.png",
@@ -1960,8 +1960,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_blackMountain_battle.png",
-      "bytes": 345473,
-      "sha256": "0230b1f8c41c7f05c26fa5784a6963ec670adb27a7435a5b0aa45cde0dc7f0b6"
+      "bytes": 718565,
+      "sha256": "2e1cdf649994c8a1abad87ae2dfd51718b9789dfc079289ec4f32f014f7725a3"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_blackMountain_portrait.png",
@@ -1970,8 +1970,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_foxYao_battle.png",
-      "bytes": 392420,
-      "sha256": "9eab0e4ab9a65ff04db9b86cfbe1773669d3f5eb193c124a07e366fb40d3126e"
+      "bytes": 823432,
+      "sha256": "2f192b1cea22161d12c7f31a252ba6e6218fdc7b9aceab71cc6b66aa144c984f"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_foxYao_portrait.png",
@@ -1980,8 +1980,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_guiJiang_battle.png",
-      "bytes": 369240,
-      "sha256": "82086d9d02a23f890e1138a7f8deaacbe2dd91c63c292cac82f0cb49c05ce8aa"
+      "bytes": 762917,
+      "sha256": "90fbd356e6705f7383467ff3a7dbfc0d872a3c70e4d2dbc37f3c48b486f86ff6"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_guiJiang_portrait.png",
@@ -1990,8 +1990,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_ironCorpse_battle.png",
-      "bytes": 373080,
-      "sha256": "4296adb5557121d36365203cea7a3f66589f3320b1642e99f7ebaaffe6349a59"
+      "bytes": 755885,
+      "sha256": "80f05a8204c0c6211bc771746138b58ba74d7c0406f02e1f34044fbe3af88447"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_ironCorpse_portrait.png",
@@ -2000,8 +2000,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_littleYao_battle.png",
-      "bytes": 401757,
-      "sha256": "2a65f4525c572147f0641a1c9af928404dcee11f254d99b4cbe1382af6a48552"
+      "bytes": 803999,
+      "sha256": "0e62918ec20f400c08d15bfc299cb70914b5bb7972a38eabf95f00cc0bbe7990"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_littleYao_portrait.png",
@@ -2010,8 +2010,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_moZun_battle.png",
-      "bytes": 366361,
-      "sha256": "927365534ecaf704a942dc0f2daf8db5c87a773c609841ad5d4f44db808ada7f"
+      "bytes": 704574,
+      "sha256": "8ac91a665656fa3e23c2224eefa1a4df4356c9887ace5517183825ebf49d2fb5"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_moZun_portrait.png",
@@ -2020,8 +2020,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_panGuan_battle.png",
-      "bytes": 355781,
-      "sha256": "d62ab551a22e5e36e38e3cc95f33ebd8f1afafe355c0135b6e97029f42317029"
+      "bytes": 817984,
+      "sha256": "93e1b2ead5eb9ba24a3dd96dcf3079e8f7ab56d76483c14f887cc20ccaf5392b"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_panGuan_portrait.png",
@@ -2030,8 +2030,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_shanJun_battle.png",
-      "bytes": 400015,
-      "sha256": "31c42bd24b4802c6f6fba5a9cd4dc78667b9822a0af97eedd70ac215081781dc"
+      "bytes": 820155,
+      "sha256": "6a721f2e11dfa44dd4cc42a72376d28f95fc84c7f4e4b134c25a6cb4fc8d6993"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_shanJun_portrait.png",
@@ -2040,8 +2040,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_shanxiao_battle.png",
-      "bytes": 391386,
-      "sha256": "d2af54ffbd23badb1bff26a77cedae8241b9714672b7c2f2451550d6fe303997"
+      "bytes": 807027,
+      "sha256": "75bebd27f88bfd358d2416ef9f417d8fa9ae5eb3399d3100a5695a62d12ee3fa"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_shanxiao_portrait.png",
@@ -2050,8 +2050,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_waterGhost_battle.png",
-      "bytes": 398025,
-      "sha256": "72f88a6030aa9004277c892a31f16390e3307ebf46582e6f57cb2c6561e7d8e5"
+      "bytes": 761181,
+      "sha256": "7fb050aa826bd1fb495ca418ae5691a8ba8dd2dae2a8da449df93acdf4fe77fc"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_waterGhost_portrait.png",
@@ -2060,8 +2060,8 @@
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_yaoJiang_battle.png",
-      "bytes": 396361,
-      "sha256": "c8e8fa81e290e2f64ec2d3deed56f3f81d1a426ba3c972bb910ed78063dcbb60"
+      "bytes": 784570,
+      "sha256": "32e1f89e85cc32fce787319c7f6ba582c36f7c2c36212e8d3b771af8d8b58b79"
     },
     {
       "file": "public/assets/ui-r5/enemies/enemy_yaoJiang_portrait.png",
@@ -2195,48 +2195,48 @@
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_01_shanmenwai_initial_runtime_candidate_1920x1080.png",
-      "bytes": 2297833,
-      "sha256": "8dcb45ab7da60eab4abc156159b0062c0d92859a70cbff0ed130e8625d7cfbdb"
+      "bytes": 5395245,
+      "sha256": "3006d80779f93e015f62d41a2f2f0e8c8ec3815d8bf4320d530fb5c2ab5fe295"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_02_shanjian_gudao_runtime_candidate_1920x1080.png",
-      "bytes": 2240298,
-      "sha256": "577a70a2b9e2c3a9eee940f90792cd43f77fae4cb3c2206fb1c04796c4266773"
+      "bytes": 5574076,
+      "sha256": "059755768dc0d210845b24a1c8ccb0ae2298990e0ddfd287ab330824713e9ff8"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_03_duanya_zhandao_runtime_candidate_1920x1080.png",
-      "bytes": 2126152,
-      "sha256": "6aa1a5b5cfab8f6b5c50630f7c3de1cfb49a6937312ed2503bad9975359500f8"
+      "bytes": 5579618,
+      "sha256": "faa2f3203741c46214ff89a6c294d895121a14aa85376f148c365a353cf1c00e"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_04_yaoqi_miman_runtime_candidate_1920x1080.png",
-      "bytes": 1910207,
-      "sha256": "49e7ce0a2510042913a1a966a4fc5d73962185b42ccd7522f2e2851ad99f9382"
+      "bytes": 3669342,
+      "sha256": "51aad56c6221780da8c8311f454da6769bc34b56282d0d08cefaf43668fd1532"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_05_gumiao_yizhi_runtime_candidate_1920x1080.png",
-      "bytes": 2011650,
-      "sha256": "adc6ac9ac0f2db4174306c21e0547126794726715a9d3bf60875eb5ac1aa4f5a"
+      "bytes": 4252230,
+      "sha256": "e65d48e97ea68505947fda3b6cabd664f474e73e23d8899be1927859dd743049"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_06_xuankong_guantai_runtime_candidate_1920x1080.png",
-      "bytes": 2078921,
-      "sha256": "453a49a1bc2bf35dce6fffc132f4119ca1d231682478d758e01472103967d68a"
+      "bytes": 5125755,
+      "sha256": "22594cd8bf17d735b683365ebe9e7bba654452b06ce1cf40b26544f578ce2f61"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_07_lingquan_mijing_runtime_candidate_1920x1080.png",
-      "bytes": 2152193,
-      "sha256": "792dc65fa238d0bdc16a421b1b29bdc25f78c837ccb986fe2e66e93de35fab54"
+      "bytes": 4320251,
+      "sha256": "24031fe18c710f2bbec61b465aa3cb66aacc92232aba2baaf5e6a33db6d401cf"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_08_tianxiang_yibian_runtime_candidate_1920x1080.png",
-      "bytes": 1775686,
-      "sha256": "fac3476f310487c2502cefc0dfdc8decece650ff1036f829e030e95a83ea7add"
+      "bytes": 5181212,
+      "sha256": "33da4fe6d3068175a10dc7e30eab8fe9428149db3a841fc551be45c5da14b203"
     },
     {
       "file": "public/assets/ui-r5/map-backgrounds/map_stage_bg_09_yougu_mizong_runtime_candidate_1920x1080.png",
-      "bytes": 1849034,
-      "sha256": "201e1eed9546888592c0ae6125932c9cd00f0fda567d64ac91e8d997d8b2a6fe"
+      "bytes": 4228846,
+      "sha256": "de3d4f86f16c01838e0bee803b9d10af7bc0d4323016892f8981e002e0912e0b"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_battle_log_scroll.png",
@@ -2245,13 +2245,13 @@
     },
     {
       "file": "public/assets/ui-r5/panels/panel_battle_log_scroll_r5_refined.png",
-      "bytes": 403889,
-      "sha256": "fbf1e825aa54de87498a5c631382ce726340fa64fc5f6e912bcc4b7bac94c722"
+      "bytes": 449907,
+      "sha256": "97c368cc6d953ade3ca4d5cb76e6c1259f77b6dfddd54da8a4ef7788539f70e7"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_card_reward.png",
-      "bytes": 6908,
-      "sha256": "647c7d9d94929dcf8866f21c151c33a684c2cd2a761cac493ead570b974befa5"
+      "bytes": 853758,
+      "sha256": "b09e15aaf72ecf9a66f1daaaa67d3c97531361d0c192491f9ba394a8c5c0bfdc"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_card_text_parchment.png",
@@ -2265,18 +2265,18 @@
     },
     {
       "file": "public/assets/ui-r5/panels/panel_enemy_niche.png",
-      "bytes": 508051,
-      "sha256": "a5d9ec2a02a56a59db8c6d499f014a1e459b04cd376a7b49003078711692eb54"
+      "bytes": 677528,
+      "sha256": "db91bb2c29f9e56bb901f947d5751f83f8af236ba1941364ef2c385e9d28ee29"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_enemy_niche_selected.png",
-      "bytes": 508332,
-      "sha256": "099ac317d0efd4710e6469927b756fc535c82aa5224b6244ed313c94abcdd03b"
+      "bytes": 594409,
+      "sha256": "e6efd166132516919bf1ccf5c8250981ba5b61852365e6d3013b66ea5f8aaab6"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_enemy_standee_motif.png",
-      "bytes": 48806,
-      "sha256": "c024d1bb0e1faa1508be301aef734d8a0e61c4d8d03b757028b05c10e2eda73d"
+      "bytes": 56650,
+      "sha256": "5db58084b3e2f0cac7d2ed9dc531862fe37e6e0a936d51ef856589f9edaa8bb4"
     },
     {
       "file": "public/assets/ui-r5/panels/panel_hand_area_card_slots.png",
